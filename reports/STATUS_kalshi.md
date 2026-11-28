@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-11-28 08:33 UTC
+Stand: 2026-11-28 20:23 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -14,19 +14,18 @@ Stand: 2026-11-28 08:33 UTC
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | reversion | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| random_control | 12.68 | -74.6 % | 12.25 | 2.32 | 2 | 13 | 0.0 % | 73.7 % | bis 2026-12-04 |
+| random_control | 12.25 | -75.5 % | 12.25 | 0.00 | 0 | 15 | 0.0 % | 74.6 % | bis 2026-12-04 |
 
 ## Offene Positionen
 
-| Strategie | Markt | Seite | Anteile | Preis | Einsatz (€) | seit |
-|---|---|---|---|---|---|---|
-| random_control | Will the maximum temperature be 59-60° on Nov 27, 2026? — 59° to 60° | YES | 38.58 | 0.030 | 1.24 | 2026-11-27 |
-| random_control | Will the maximum temperature be 81-82° on Nov 27, 2026? — 81° to 82° | NO | 9.51 | 0.106 | 1.08 | 2026-11-27 |
+Keine offenen Positionen.
 
 ## Zuletzt aufgelöst
 
 | Strategie | Markt | Seite | Ergebnis | Gewinn (€) |
 |---|---|---|---|---|
+| random_control | Will the maximum temperature be 59-60° on Nov 27, 2026? — 59° to 60° | YES | NO | -1.24 |
+| random_control | Will the maximum temperature be 81-82° on Nov 27, 2026? — 81° to 82° | NO | YES | -1.08 |
 | random_control | Will the maximum temperature be 56-57° on Nov 26, 2026? — 56° to 57° | YES | NO | -1.52 |
 | random_control | Will the maximum temperature be 46-47° on Nov 26, 2026? — 46° to 47° | YES | NO | -1.49 |
 | random_control | Will the maximum temperature be 60-61° on Nov 26, 2026? — 60° to 61° | YES | NO | -1.44 |
@@ -43,13 +42,13 @@ Stand: 2026-11-28 08:33 UTC
 
 ## Letzter Zyklus
 
-- gescannt: 48
-- handelbar: 1
-- Signale: 0
+- gescannt: 84
+- handelbar: 16
+- Signale: 3
 - gekauft: 0 (–)
-- abgerechnet: 0
+- abgerechnet: 2
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (41); zu kurz vor Ende (6)
+- häufigste Ablehnungsgründe: zu wenig Volumen (68); Spread zu groß (2); nur 4.98 Anteile ≤ 0.98 erreichbar (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
