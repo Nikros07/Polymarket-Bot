@@ -1,11 +1,52 @@
-# Platzhalter, wird im nächsten Commit gefüllt.
+# Kalshi-Runde 3 (docs/HYPOTHESEN.md, H9–H12): einmalige Bestätigung auf frischen Märkten.
+# Läuft bei einem Push, der .github/fresh-trigger ändert (Kalshi ist lokal gesperrt).
+# Nur Papier/Forschung: kein Secret, kein Wallet, keine Orders.
 name: paperbot-fresh
+
 on:
   push:
     branches: [claude/project-thread-xjti6g]
     paths: [".github/fresh-trigger"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: paperbot-fresh
+  cancel-in-progress: false
+
 jobs:
-  noop:
+  confirm:
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     steps:
-      - run: echo ok
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements-paperbot.txt
+      - run: pip install -r requirements-paperbot.txt
+      - run: python -m pytest tests -q
+      - name: Frische Daten laden und einmal bestätigen
+        run: |
+          test -f results/r3_selection.json
+          python -m paperbot.backtest.round3 confirm 2>&1 | tee results/r3_confirm.log
+      - name: Ergebnisse in den Zweig committen
+        if: always()
+        run: |
+          git config --global user.name "paperbot"
+          git config --global user.email "paperbot@users.noreply.github.com"
+          git add -A -- results
+          git diff --staged --quiet && exit 0
+          git commit -q -m "Runde 3: Bestätigung auf frischen Kalshi-Daten $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          for i in 1 2 3; do
+            if git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:refs/heads/$GITHUB_REF_NAME"; then
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          exit 1
