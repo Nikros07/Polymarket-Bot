@@ -297,6 +297,21 @@ nur noch zum **Auswählen** dienen, nicht zum Bestätigen.
   [0,70; 0,95] verlor aber −14 % In-Sample. Ehrlich offen.
 - **Abbruch:** wie H1.
 
+### Nachtrag 2026-11-30: Auswahl auf den alten Daten (Runde 3)
+
+Festgeschrieben in `results/r3_selection.json`, bevor frische Daten geladen wurden:
+
+- **H9:** keine Variante (3 bzw. 4 Trades). Nur 33 von 1.143 alten Märkten
+  haben ein vorab feststehendes Ende; die meisten Kalshi-Märkte dürfen früher
+  schließen. Planungsfehler: Das hätte vor der Registrierung geprüft werden
+  müssen. H9 bleibt ohne Urteil; die frischen Zahlen stehen nur explorativ im
+  Bericht.
+- **H10:** `ruhig_90_98` (einzige Variante; alt −2,2 %, Intervall über null).
+- **H11:** keine Variante, **kein einziges Signal**. Die Summe der YES-Mitten
+  lag im Mittel bei 1,017 (308 Event-Zeitpunkte); nach Spread und Gebühr kam
+  keine Seite auf 3 Punkte Vorteil. Echte Arbitrage: 0.
+- **H12:** `unterkonf_55_80` (alt −3,7 %; `unterkonf_60_85` −5,7 %).
+
 ## Nicht per Backtest prüfbar
 
 - **LLM-Prognose (bestehende 10-Agenten-Pipeline):** Ein Sprachmodell kennt
