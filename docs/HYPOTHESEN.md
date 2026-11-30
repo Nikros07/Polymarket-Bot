@@ -312,6 +312,24 @@ Festgeschrieben in `results/r3_selection.json`, bevor frische Daten geladen wurd
   keine Seite auf 3 Punkte Vorteil. Echte Arbitrage: 0.
 - **H12:** `unterkonf_55_80` (alt −3,7 %; `unterkonf_60_85` −5,7 %).
 
+### Nachtrag 2026-11-30: Ergebnis Runde 3 auf frischen Daten
+
+Lauf `paperbot-fresh` (1.493 breite und 1.344 Wettermärkte, eröffnet ab 2026-10-28),
+Bericht `results/BACKTEST_kalshi_r3.md`. Einmal geprüft, nichts nachjustiert.
+
+- **H10 verworfen:** −8,4 % (95 %: −14,7 % bis −2,2 %, n = 197, 89 Events). Der Vorteil
+  aus der explorativen Kategorietabelle war Zufall der kleinen Stichprobe.
+- **H12 verworfen:** −14,8 % (−20,4 % bis −9,1 %, n = 672, 342 Events).
+- **H9, H11 nicht prüfbar** (auf alten Daten keine Variante mit ≥ 30 Trades). Explorativ,
+  ohne Urteil: H9 n = 10/25, Ø −4 %/+3 %, Intervalle über null; H11 3 bzw. 0 Trades.
+  Ø Summe der YES-Mitten 1,016, 0 echte Arbitrage bei 444 Event-Zeitpunkten.
+- **Kontrollen:** `zufall@` und `immer_yes@` bei H10 liegen wegen Außenseiter-Käufen
+  (YES zu kleinen Preisen) bei +43 % bzw. +66 % mit riesigen Intervallen
+  (−11 % bis +176 %). Sie sind für diese Band-Strategie kaum aussagekräftig, ändern
+  aber das Urteil nicht, weil die Strategien selbst negativ sind.
+- Alle vier Kalshi-Ideen der Runde 3 liefern damit keinen belegten Vorteil. 7 weitere
+  Varianten im Register (`kalshi_r3`).
+
 ## Nicht per Backtest prüfbar
 
 - **LLM-Prognose (bestehende 10-Agenten-Pipeline):** Ein Sprachmodell kennt
