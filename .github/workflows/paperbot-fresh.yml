@@ -1,0 +1,11 @@
+# Platzhalter, wird im nächsten Commit gefüllt.
+name: paperbot-fresh
+on:
+  push:
+    branches: [claude/project-thread-xjti6g]
+    paths: [".github/fresh-trigger"]
+jobs:
+  noop:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
