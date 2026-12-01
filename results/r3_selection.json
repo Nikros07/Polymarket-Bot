@@ -1,0 +1,92 @@
+{
+ "erstellt": "2026-11-30T21:06:41+00:00",
+ "daten": {
+  "broad": 1143,
+  "weather": 924
+ },
+ "hypothesen": {
+  "H9": {
+   "varianten": [
+    {
+     "variante": "endspurt_1d_80_95",
+     "n": 3,
+     "mean": 0.053598729300305153,
+     "ci_lo": 0.009394433997212006,
+     "ci_hi": 0.09202136430597126,
+     "p_value": 0.0001999600079984003,
+     "hit_rate": 1.0
+    },
+    {
+     "variante": "endspurt_2d_65_90",
+     "n": 4,
+     "mean": 0.1315886648236984,
+     "ci_lo": 0.06754063327479196,
+     "ci_hi": 0.24076294786833238,
+     "p_value": 0.0001999600079984003,
+     "hit_rate": 1.0
+    }
+   ],
+   "gewählt": null
+  },
+  "H10": {
+   "varianten": [
+    {
+     "variante": "ruhig_90_98",
+     "n": 288,
+     "mean": -0.021653221825097765,
+     "ci_lo": -0.06055055551120811,
+     "ci_hi": 0.009635379501425513,
+     "p_value": 0.905618876224755,
+     "hit_rate": 0.9375
+    }
+   ],
+   "gewählt": "ruhig_90_98"
+  },
+  "H11": {
+   "varianten": [
+    {
+     "variante": "eventsumme_03",
+     "n": 0,
+     "mean": NaN,
+     "ci_lo": NaN,
+     "ci_hi": NaN,
+     "p_value": NaN,
+     "hit_rate": NaN
+    },
+    {
+     "variante": "eventsumme_06",
+     "n": 0,
+     "mean": NaN,
+     "ci_lo": NaN,
+     "ci_hi": NaN,
+     "p_value": NaN,
+     "hit_rate": NaN
+    }
+   ],
+   "gewählt": null
+  },
+  "H12": {
+   "varianten": [
+    {
+     "variante": "unterkonf_60_85",
+     "n": 630,
+     "mean": -0.05740802875472207,
+     "ci_lo": -0.11876093378823165,
+     "ci_hi": -0.0006961062191627072,
+     "p_value": 0.9762047590481904,
+     "hit_rate": 0.7206349206349206
+    },
+    {
+     "variante": "unterkonf_55_80",
+     "n": 586,
+     "mean": -0.03730825846027739,
+     "ci_lo": -0.0966616682227273,
+     "ci_hi": 0.016762401651224383,
+     "p_value": 0.9038192361527695,
+     "hit_rate": 0.689419795221843
+    }
+   ],
+   "gewählt": "unterkonf_55_80"
+  }
+ }
+}

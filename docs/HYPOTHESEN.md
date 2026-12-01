@@ -211,6 +211,125 @@ was als ausführbarer Kauf zählt:
 - Ein verworfenes oder nicht prüfbares H8-Modell wird live nur als
   Papier-Vorwärtstest mit Warnung genutzt bzw. gelöscht.
 
+## Kalshi-Runde 3 (eingetragen 2026-11-30, 21:30 UTC, vor jedem Test dieser Ideen)
+
+Anlass: H5–H8 sind verworfen bzw. nicht prüfbar. Die alten Kalshi-Daten
+(1.143 breite Märkte, 924 Wettermärkte, eröffnet bis 2026-10-23) sind
+**vollständig gesehen**: Ihr Out-of-Sample-Teil wurde für H5–H8 benutzt, und die
+Kalibrierungs- und Kategorie-Tabellen daraus sind bekannt. Sie dürfen deshalb
+nur noch zum **Auswählen** dienen, nicht zum Bestätigen.
+
+### Regeln für Runde 3
+
+- **Auswahl:** je Hypothese genau eine Variante auf dem **ganzen** alten
+  Datensatz (höchster Ø Ertrag nach Kosten, mindestens 30 Trades). Die Wahl wird
+  in `results/r3_selection.json` committet, **bevor** frische Daten geladen werden.
+- **Bestätigung:** einmal auf **frischen** Kalshi-Märkten, die am oder nach dem
+  **2026-10-28 00:00 UTC eröffnet** und bis zum Lauf abgerechnet wurden. Diese
+  Märkte hat niemand angesehen. Geladen und geprüft auf GitHub Actions
+  (Kalshi ist lokal und in der Cloud-Umgebung gesperrt).
+- **Frische breite Stichprobe (H9, H10, H12):** dieselben 13 Kategorien wie in
+  der Kalshi-Runde; je Kategorie höchstens 150 Serien in SHA-256-Reihenfolge,
+  je Serie die neuesten abgerechneten Märkte (ein Abruf, bis 200), davon nur
+  eröffnet ≥ Stichtag, Volumen ≥ 1.000, Laufzeit ≥ 2 Tage, Ergebnis yes/no;
+  höchstens 30 je Serie (gleichmäßig über die Zeit), 600 je Kategorie.
+  **Bekannte Schwäche:** In einem Monat lösen sich vor allem kurze Märkte auf;
+  lange Märkte fehlen in der frischen Stichprobe.
+- **Frische Wetter-Events (H11):** alle Events der 7 Serien aus H8 mit Datum
+  ≥ 2026-10-29, ohne Ausdünnung.
+- **Kosten wie Kalshi-Runde:** echter Briefkurs + Taker-Gebühr, Spread > 10 Cent
+  oder Kurs älter als 2 Kerzenperioden = nicht handelbar; Bootstrap über Events.
+- **Mehrfachtests:** 7 Varianten (H9: 2, H10: 1, H11: 2, H12: 2). Bonferroni
+  α = 0,05 / 7. Register `results/trials.json`, Schlüssel `kalshi_r3`.
+- **Urteil:** „bestätigt“ nur bei Ø > 0, untere 95-%-Grenze > 0 und p ≤ 0,05/7
+  mit mindestens 30 Trades auf den frischen Daten. Weniger Trades = „nicht
+  prüfbar“, kein Urteil. Kontrollen (Zufallsseite, immer YES) wie bisher.
+
+### H9: Endspurt (Zeit bis zur Auflösung)
+
+- **Idee:** Page & Clemen (2013): Prognosemärkte sind kurz vor der Auflösung gut
+  kalibriert, weit davor zu nah an 50 %. Geprüft wird die kurze Seite: Kauf des
+  Favoriten nur kurz vor dem vorab bekannten Ende.
+- **Nur Märkte mit vorher feststehendem Ende** (sonst sieht die Strategie kein Ende).
+- **Varianten:** Ende in ≤ 1 Tag und Favorit im Band [0,80; 0,95];
+  Ende in ≤ 2 Tagen und Favorit im Band [0,65; 0,90].
+- **Erwartung:** kein Vorteil nach Kosten (gut kalibriert = Gebühr frisst alles).
+- **Abbruch:** wie H1.
+
+### H10: Favoriten nur in „ruhigen“ Kategorien
+
+- **Idee:** Die explorative H5-Kategorietabelle (Out-of-Sample 2026-10-27) zeigte
+  Gewinne in Sports, Financials, Economics und Mentions, Verluste in Politik.
+  Das war ausdrücklich **keine** Auswahl. Hier wird genau diese Auswahl vorab
+  festgelegt und auf frischen Daten bestätigt oder verworfen.
+- **Variante (eine):** Favorit im Band [0,90; 0,98], nur Kategorien sports,
+  financials, economics, mentions.
+- **Erwartung:** sehr wahrscheinlich Zufall der kleinen Stichprobe (n = 55, 100 %
+  Treffer); erwartet: kein bestätigter Vorteil.
+- **Abbruch:** wie H1.
+
+### H11: Summen-Fehler verwandter Märkte (Wetter-Events)
+
+- **Idee:** Die Temperatur-Spannen eines Wetter-Events schließen sich aus und
+  decken alles ab; genau eine löst YES aus. Die YES-Mittelkurse sollten sich zu 1
+  summieren. Weicht die Summe ab, wird jeder Kurs auf die Summe normiert
+  (q_i = Mitte_i / Σ Mitte). Kauf der Seite, deren normierte Wahrscheinlichkeit
+  den Kaufpreis (Briefkurs + Gebühr) um mindestens die Mindest-Edge übersteigt.
+- **Kein Blick in die Zukunft:** zur Entscheidungszeit t nur der letzte Kurs ≤ t
+  jedes Geschwister-Marktes; fehlt bei einem Geschwister ein gültiger, nicht
+  veralteter Kurs, wird nicht gehandelt.
+- **Raster:** 24 h ab Markteröffnung + 6 h (wie H8), erstes Signal je Markt.
+- **Varianten:** Mindest-Edge 3 bzw. 6 Prozentpunkte.
+- **Nebenbei (keine Hypothese, kein Urteil):** Anzahl Rasterzeitpunkte mit echter
+  Arbitrage (Σ YES-Brief + Gebühren < 1 oder Σ NO-Brief + Gebühren < n − 1).
+- **Erwartung:** kein Vorteil; die Abweichung der Summe ist meist die Marge der
+  Market Maker.
+- **Abbruch:** wie H1.
+
+### H12: Unterkonfidenz breit (Erweiterung von H6)
+
+- **Idee:** Le (2026) fand die Unterkonfidenz (Favorit zu billig im Mittelfeld)
+  vor allem in Politik. H6 war mangels Politik-Märkten nicht prüfbar. H12 prüft
+  dieselbe Idee über alle Kategorien.
+- **Varianten:** Favorit mit Mittelkurs in [0,60; 0,85] bzw. [0,55; 0,80].
+- **Erwartung:** vor Kosten leicht positiv, nach Briefkurs und Gebühr nahe null.
+  Die alte Kalibrierungstabelle (gesehen) deutet auf einen Vorteil hin; H5 mit
+  [0,70; 0,95] verlor aber −14 % In-Sample. Ehrlich offen.
+- **Abbruch:** wie H1.
+
+### Nachtrag 2026-11-30: Auswahl auf den alten Daten (Runde 3)
+
+Festgeschrieben in `results/r3_selection.json`, bevor frische Daten geladen wurden:
+
+- **H9:** keine Variante (3 bzw. 4 Trades). Nur 33 von 1.143 alten Märkten
+  haben ein vorab feststehendes Ende; die meisten Kalshi-Märkte dürfen früher
+  schließen. Planungsfehler: Das hätte vor der Registrierung geprüft werden
+  müssen. H9 bleibt ohne Urteil; die frischen Zahlen stehen nur explorativ im
+  Bericht.
+- **H10:** `ruhig_90_98` (einzige Variante; alt −2,2 %, Intervall über null).
+- **H11:** keine Variante, **kein einziges Signal**. Die Summe der YES-Mitten
+  lag im Mittel bei 1,017 (308 Event-Zeitpunkte); nach Spread und Gebühr kam
+  keine Seite auf 3 Punkte Vorteil. Echte Arbitrage: 0.
+- **H12:** `unterkonf_55_80` (alt −3,7 %; `unterkonf_60_85` −5,7 %).
+
+### Nachtrag 2026-11-30: Ergebnis Runde 3 auf frischen Daten
+
+Lauf `paperbot-fresh` (1.493 breite und 1.344 Wettermärkte, eröffnet ab 2026-10-28),
+Bericht `results/BACKTEST_kalshi_r3.md`. Einmal geprüft, nichts nachjustiert.
+
+- **H10 verworfen:** −8,4 % (95 %: −14,7 % bis −2,2 %, n = 197, 89 Events). Der Vorteil
+  aus der explorativen Kategorietabelle war Zufall der kleinen Stichprobe.
+- **H12 verworfen:** −14,8 % (−20,4 % bis −9,1 %, n = 672, 342 Events).
+- **H9, H11 nicht prüfbar** (auf alten Daten keine Variante mit ≥ 30 Trades). Explorativ,
+  ohne Urteil: H9 n = 10/25, Ø −4 %/+3 %, Intervalle über null; H11 3 bzw. 0 Trades.
+  Ø Summe der YES-Mitten 1,016, 0 echte Arbitrage bei 444 Event-Zeitpunkten.
+- **Kontrollen:** `zufall@` und `immer_yes@` bei H10 liegen wegen Außenseiter-Käufen
+  (YES zu kleinen Preisen) bei +43 % bzw. +66 % mit riesigen Intervallen
+  (−11 % bis +176 %). Sie sind für diese Band-Strategie kaum aussagekräftig, ändern
+  aber das Urteil nicht, weil die Strategien selbst negativ sind.
+- Alle vier Kalshi-Ideen der Runde 3 liefern damit keinen belegten Vorteil. 7 weitere
+  Varianten im Register (`kalshi_r3`).
+
 ## Nicht per Backtest prüfbar
 
 - **LLM-Prognose (bestehende 10-Agenten-Pipeline):** Ein Sprachmodell kennt
