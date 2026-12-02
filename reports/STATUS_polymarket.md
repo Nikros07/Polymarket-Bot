@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-01 03:18 UTC
+Stand: 2026-12-02 03:07 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,39 +8,43 @@ Stand: 2026-12-01 03:18 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 52.14 | +4.3 % | 33.63 | 17.43 | 4 | 8 | 62.5 % | 12.6 % | – |
+| momentum | 52.17 | +4.3 % | 34.47 | 16.87 | 4 | 9 | 66.7 % | 12.6 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 46.11 | -7.8 % | 31.23 | 14.50 | 3 | 3 | 66.7 % | 9.5 % | – |
-| random_control | 42.48 | -15.0 % | 25.02 | 16.91 | 4 | 4 | 50.0 % | 26.3 % | – |
-| reversion | 25.52 | -49.0 % | 11.24 | 11.06 | 5 | 13 | 15.4 % | 51.4 % | – |
+| favorite | 46.13 | -7.7 % | 31.54 | 14.39 | 3 | 4 | 75.0 % | 9.5 % | – |
+| random_control | 45.44 | -9.1 % | 26.36 | 15.77 | 4 | 5 | 60.0 % | 26.3 % | – |
+| reversion | 25.87 | -48.3 % | 14.16 | 8.89 | 4 | 15 | 20.0 % | 51.4 % | – |
 
 ## Offene Positionen
 
 | Strategie | Markt | Seite | Anteile | Preis | Einsatz (€) | seit |
 |---|---|---|---|---|---|---|
 | favorite | Strait of Hormuz traffic returns to normal by November 30? | NO | 5.00 | 0.958 | 4.80 | 2026-11-09 |
-| favorite | US-Iran Final Nuclear Deal by November 30, 2026? | NO | 5.00 | 0.958 | 4.80 | 2026-11-09 |
 | favorite | Will there be no change in Fed interest rates after the December 2026… | NO | 5.00 | 0.979 | 4.90 | 2026-11-18 |
+| favorite | Will the Fed increase interest rates by 25 bps after the December 202… | YES | 5.00 | 0.935 | 4.69 | 2026-12-02 |
 | momentum | Israel x Iran ceasefire continues through November 30? | YES | 5.00 | 0.800 | 4.03 | 2026-11-09 |
 | momentum | Israel x Iran ceasefire continues through December 15? | YES | 5.48 | 0.720 | 3.99 | 2026-11-09 |
 | momentum | Will Bitcoin dip to $55,000 by December 31, 2026? | YES | 6.81 | 0.683 | 4.70 | 2026-11-20 |
-| momentum | Will Bitcoin reach $70,000 in November? | NO | 5.00 | 0.940 | 4.71 | 2026-11-20 |
+| momentum | Will the average Ornn H100 rental price in December 2026 be above $3.… | NO | 8.04 | 0.510 | 4.15 | 2026-12-02 |
 | reversion | Will Bitcoin dip to $55,000 by December 31, 2026? | NO | 5.99 | 0.330 | 2.00 | 2026-11-20 |
-| reversion | Will Bitcoin dip to $55,000 in November? | NO | 5.00 | 0.444 | 2.25 | 2026-11-20 |
-| reversion | Will Bitcoin reach $65,000 in November? | YES | 9.42 | 0.210 | 1.99 | 2026-11-20 |
 | reversion | AI bubble burst in 2026? | NO | 6.35 | 0.378 | 2.43 | 2026-11-21 |
 | reversion | Will Jensen Huang publicly testify before Congress by December 31, 20… | NO | 29.77 | 0.080 | 2.39 | 2026-11-24 |
+| reversion | Will the average Ornn H100 rental price in December 2026 be above $3.… | YES | 5.39 | 0.380 | 2.07 | 2026-12-02 |
 | random_control | Strait of Hormuz traffic returns to normal by November 30? | NO | 5.00 | 0.958 | 4.80 | 2026-11-09 |
-| random_control | US-Iran Final Nuclear Deal by November 30, 2026? | NO | 5.00 | 0.958 | 4.80 | 2026-11-09 |
 | random_control | Will there be no change in Fed interest rates after the December 2026… | YES | 169.13 | 0.022 | 3.72 | 2026-11-18 |
 | random_control | Will the Fed increase interest rates by 50+ bps after the December 20… | YES | 162.78 | 0.022 | 3.59 | 2026-11-26 |
+| random_control | Will the Fed increase interest rates by 25 bps after the December 202… | NO | 55.23 | 0.066 | 3.66 | 2026-12-02 |
 
 ## Zuletzt aufgelöst
 
 | Strategie | Markt | Seite | Ergebnis | Gewinn (€) |
 |---|---|---|---|---|
+| favorite | US-Iran Final Nuclear Deal by November 30, 2026? | NO | NO | +0.20 |
+| momentum | Will Bitcoin reach $70,000 in November? | NO | NO | +0.29 |
+| reversion | Will Bitcoin dip to $55,000 in November? | NO | NO | +2.75 |
+| reversion | Will Bitcoin reach $65,000 in November? | YES | NO | -1.99 |
+| random_control | US-Iran Final Nuclear Deal by November 30, 2026? | NO | NO | +0.20 |
 | momentum | Will the price of Bitcoin be between $60,000 and $62,000 on November … | YES | NO | -4.41 |
 | momentum | Jensen Huang admits to another affair with a woman by December 31? | YES | YES | +1.27 |
 | random_control | Israel x Iran ceasefire continues through November 22? | YES | YES | +0.43 |
@@ -51,21 +55,16 @@ Stand: 2026-12-01 03:18 UTC
 | reversion | Will Carlos Alcaraz win the 2026 Nitto ATP Finals? | NO | YES | -2.42 |
 | reversion | Will the price of Bitcoin be above $58,000 on November 21? | YES | YES | +2.16 |
 | momentum | Will Bitcoin dip to $60,000 in November? | YES | YES | +4.98 |
-| momentum | Will Bitcoin dip to $60,000 by December 31, 2026? | YES | YES | +1.61 |
-| favorite | Will Anthropic IPO by November 30, 2026? | YES | YES | +0.25 |
-| random_control | Will Anthropic IPO by November 30, 2026? | YES | YES | +0.25 |
-| favorite | Israel x Iran ceasefire continues through November 15? | YES | YES | +0.24 |
-| momentum | Israel x Iran ceasefire continues through November 15? | YES | YES | +0.24 |
 
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 73
-- Signale: 53
-- gekauft: 0 (–)
-- abgerechnet: 0
+- handelbar: 103
+- Signale: 80
+- gekauft: 4 (favorite:3215008:YES@0.935, random_control:3215008:NO@0.066, reversion:7276616:YES@0.380, momentum:7276617:NO@0.510)
+- abgerechnet: 5
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (63); Kategorie-Grenze erreicht (unbekannt) (51); zu kurz vor Ende (45); unklare Auflösung (Stichwort) (14); zu wenig Liquidität (5); Preis über Höchstpreis (2)
+- häufigste Ablehnungsgründe: Kategorie-Grenze erreicht (unbekannt) (73); Ende zu weit weg (58); zu kurz vor Ende (25); unklare Auflösung (Stichwort) (11); Preis über Höchstpreis (3); zu wenig Liquidität (2); kein Enddatum (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
