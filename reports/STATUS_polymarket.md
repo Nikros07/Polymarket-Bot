@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-02 03:07 UTC
+Stand: 2026-12-02 03:44 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-02 03:07 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 52.17 | +4.3 % | 34.47 | 16.87 | 4 | 9 | 66.7 % | 12.6 % | – |
+| momentum | 51.70 | +3.4 % | 34.47 | 16.87 | 4 | 9 | 66.7 % | 12.6 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 46.13 | -7.7 % | 31.54 | 14.39 | 3 | 4 | 75.0 % | 9.5 % | – |
-| random_control | 45.44 | -9.1 % | 26.36 | 15.77 | 4 | 5 | 60.0 % | 26.3 % | – |
-| reversion | 25.87 | -48.3 % | 14.16 | 8.89 | 4 | 15 | 20.0 % | 51.4 % | – |
+| favorite | 46.12 | -7.8 % | 31.54 | 14.39 | 3 | 4 | 75.0 % | 9.5 % | – |
+| random_control | 45.80 | -8.4 % | 26.36 | 15.77 | 4 | 5 | 60.0 % | 26.3 % | – |
+| reversion | 26.16 | -47.7 % | 14.16 | 8.89 | 4 | 15 | 20.0 % | 51.4 % | – |
 
 ## Offene Positionen
 
@@ -59,12 +59,12 @@ Stand: 2026-12-02 03:07 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 103
-- Signale: 80
-- gekauft: 4 (favorite:3215008:YES@0.935, random_control:3215008:NO@0.066, reversion:7276616:YES@0.380, momentum:7276617:NO@0.510)
-- abgerechnet: 5
+- handelbar: 100
+- Signale: 73
+- gekauft: 0 (–)
+- abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Kategorie-Grenze erreicht (unbekannt) (73); Ende zu weit weg (58); zu kurz vor Ende (25); unklare Auflösung (Stichwort) (11); Preis über Höchstpreis (3); zu wenig Liquidität (2); kein Enddatum (1)
+- häufigste Ablehnungsgründe: Kategorie-Grenze erreicht (unbekannt) (72); Ende zu weit weg (60); zu kurz vor Ende (27); unklare Auflösung (Stichwort) (11); Preis über Höchstpreis (1); zu wenig Liquidität (1); kein Enddatum (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
