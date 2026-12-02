@@ -1,19 +1,18 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1796095116,
+   "ts": 1796180844,
    "source": "kalshi",
    "enabled": true,
    "scanned": 84,
-   "eligible": 1,
-   "signals": 1,
+   "eligible": 0,
+   "signals": 0,
    "opened": [],
    "settled": [],
    "waiting": [],
    "skipped": {
-    "zu kurz vor Ende": 22,
-    "nur 4.98 Anteile ≤ 0.98 erreichbar": 1,
-    "zu wenig Volumen": 61
+    "zu kurz vor Ende": 26,
+    "zu wenig Volumen": 58
    },
    "errors": [],
    "warnings": [
@@ -22,7 +21,7 @@
    "paused": [
     "random_control"
    ],
-   "arb_checked": 1,
+   "arb_checked": 0,
    "arb_found": []
   }
  },
@@ -383,6 +382,10 @@
     ],
     [
      1796095116,
+     50.0
+    ],
+    [
+     1796180844,
      50.0
     ]
    ],
@@ -1218,6 +1221,10 @@
     ],
     [
      1796095116,
+     50.0
+    ],
+    [
+     1796180844,
      50.0
     ]
    ],
@@ -2354,6 +2361,10 @@
     ],
     [
      1796095116,
+     12.247966499520835
+    ],
+    [
+     1796180844,
      12.247966499520835
     ]
    ],

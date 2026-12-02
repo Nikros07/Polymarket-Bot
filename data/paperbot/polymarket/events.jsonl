@@ -72,3 +72,12 @@
 {"ts": 1795769313, "strategy": "momentum", "event": "settle", "market_id": "6989178", "outcome": 1, "payout": 5.64, "pnl": 1.269891354623999}
 {"ts": 1795769313, "strategy": "momentum", "event": "open", "market_id": "7203506", "side": "YES", "shares": 8.37, "avg_price": 0.52, "fee": 0.054317951999999864, "signal_price": 0.5, "signal_prob": null, "reason": "Momentum +0.21 in 3 Tagen"}
 {"ts": 1795814891, "strategy": "momentum", "event": "settle", "market_id": "7203506", "outcome": 0, "payout": 0.0, "pnl": -4.406717951999999}
+{"ts": 1796180664, "strategy": "favorite", "event": "settle", "market_id": "3491438", "outcome": 0, "payout": 5.0, "pnl": 0.20036347799999987}
+{"ts": 1796180664, "strategy": "favorite", "event": "open", "market_id": "3215008", "side": "YES", "shares": 5.0, "avg_price": 0.9350000000000002, "fee": 0.014206156250000102, "signal_price": 0.9355, "signal_prob": null, "reason": "Favorit YES zu 0.935"}
+{"ts": 1796180664, "strategy": "momentum", "event": "settle", "market_id": "7018707", "outcome": 0, "payout": 5.0, "pnl": 0.28674600000000083}
+{"ts": 1796180664, "strategy": "momentum", "event": "open", "market_id": "7276617", "side": "NO", "shares": 8.04, "avg_price": 0.51, "fee": 0.05123449799999979, "signal_price": 0.5449999999999999, "signal_prob": null, "reason": "Momentum -0.12 in 3 Tagen"}
+{"ts": 1796180664, "strategy": "reversion", "event": "settle", "market_id": "6507392", "outcome": 0, "payout": 5.0, "pnl": 2.752598096}
+{"ts": 1796180664, "strategy": "reversion", "event": "settle", "market_id": "7150681", "outcome": 0, "payout": 0.0, "pnl": -1.9946091689999998}
+{"ts": 1796180664, "strategy": "reversion", "event": "open", "market_id": "7276616", "side": "YES", "shares": 5.39, "avg_price": 0.38, "fee": 0.02412779599999995, "signal_price": 0.375, "signal_prob": null, "reason": "Gegenbewegung auf -0.15 in 1 Tagen"}
+{"ts": 1796180664, "strategy": "random_control", "event": "settle", "market_id": "3491438", "outcome": 0, "payout": 5.0, "pnl": 0.20036347799999987}
+{"ts": 1796180664, "strategy": "random_control", "event": "open", "market_id": "3215008", "side": "NO", "shares": 55.23, "avg_price": 0.066, "fee": 0.01123517379599977, "signal_price": 0.0645, "signal_prob": null, "reason": "Zufallsseite (Zeitpunkt von favorite)"}
