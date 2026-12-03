@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-03 07:54 UTC
+Stand: 2026-12-03 08:25 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-03 07:54 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 53.48 | +7.0 % | 35.16 | 17.15 | 4 | 10 | 70.0 % | 12.6 % | – |
+| momentum | 53.88 | +7.8 % | 30.85 | 21.46 | 5 | 10 | 70.0 % | 12.6 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | favorite | 46.25 | -7.5 % | 31.54 | 14.39 | 3 | 4 | 75.0 % | 9.5 % | – |
-| random_control | 41.77 | -16.5 % | 26.36 | 15.77 | 4 | 5 | 60.0 % | 27.3 % | – |
-| reversion | 23.07 | -53.9 % | 14.16 | 8.89 | 4 | 15 | 20.0 % | 54.1 % | – |
+| random_control | 41.58 | -16.8 % | 26.36 | 15.77 | 4 | 5 | 60.0 % | 27.6 % | – |
+| reversion | 22.96 | -54.1 % | 14.16 | 8.89 | 4 | 15 | 20.0 % | 54.3 % | – |
 
 ## Offene Positionen
 
@@ -27,6 +27,7 @@ Stand: 2026-12-03 07:54 UTC
 | momentum | Will Bitcoin dip to $55,000 by December 31, 2026? | YES | 6.81 | 0.683 | 4.70 | 2026-11-20 |
 | momentum | Will the average Ornn H100 rental price in December 2026 be above $3.… | NO | 8.04 | 0.510 | 4.15 | 2026-12-02 |
 | momentum | Will the price of Bitcoin be above $56,000 on December 3? | NO | 9.28 | 0.459 | 4.31 | 2026-12-03 |
+| momentum | Will the average Ornn H100 rental price in December 2026 be above $3.… | NO | 5.85 | 0.730 | 4.31 | 2026-12-03 |
 | reversion | Will Bitcoin dip to $55,000 by December 31, 2026? | NO | 5.99 | 0.330 | 2.00 | 2026-11-20 |
 | reversion | AI bubble burst in 2026? | NO | 6.35 | 0.378 | 2.43 | 2026-11-21 |
 | reversion | Will Jensen Huang publicly testify before Congress by December 31, 20… | NO | 29.77 | 0.080 | 2.39 | 2026-11-24 |
@@ -59,12 +60,12 @@ Stand: 2026-12-03 07:54 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 116
-- Signale: 106
-- gekauft: 1 (momentum:7372249:NO@0.459)
-- abgerechnet: 1
+- handelbar: 118
+- Signale: 104
+- gekauft: 1 (momentum:7276615:NO@0.730)
+- abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Kategorie-Grenze erreicht (unbekannt) (97); Ende zu weit weg (62); zu kurz vor Ende (11); unklare Auflösung (Stichwort) (11); Mindestgröße über Obergrenze pro Markt (6); Preis über Höchstpreis (1); Spread zu groß (1)
+- häufigste Ablehnungsgründe: Kategorie-Grenze erreicht (unbekannt) (89); Ende zu weit weg (61); zu kurz vor Ende (11); Mindestgröße über Obergrenze pro Markt (11); unklare Auflösung (Stichwort) (10); Spread zu groß (2); Preis über Höchstpreis (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
