@@ -81,3 +81,5 @@
 {"ts": 1796180664, "strategy": "reversion", "event": "open", "market_id": "7276616", "side": "YES", "shares": 5.39, "avg_price": 0.38, "fee": 0.02412779599999995, "signal_price": 0.375, "signal_prob": null, "reason": "Gegenbewegung auf -0.15 in 1 Tagen"}
 {"ts": 1796180664, "strategy": "random_control", "event": "settle", "market_id": "3491438", "outcome": 0, "payout": 5.0, "pnl": 0.20036347799999987}
 {"ts": 1796180664, "strategy": "random_control", "event": "open", "market_id": "3215008", "side": "NO", "shares": 55.23, "avg_price": 0.066, "fee": 0.01123517379599977, "signal_price": 0.0645, "signal_prob": null, "reason": "Zufallsseite (Zeitpunkt von favorite)"}
+{"ts": 1796284270, "strategy": "momentum", "event": "settle", "market_id": "3902370", "outcome": 1, "payout": 5.0, "pnl": 0.968}
+{"ts": 1796284270, "strategy": "momentum", "event": "open", "market_id": "7372249", "side": "NO", "shares": 9.28, "avg_price": 0.45915862427916104, "fee": 0.052903476726536953, "signal_price": 0.4115, "signal_prob": null, "reason": "Momentum -0.31 in 3 Tagen"}
