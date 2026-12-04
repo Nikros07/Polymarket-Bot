@@ -91,3 +91,6 @@
 {"ts": 1796371435, "strategy": "reversion", "event": "settle", "market_id": "6994508", "outcome": 1, "payout": 0.0, "pnl": -2.3903642880000002}
 {"ts": 1796371435, "strategy": "reversion", "event": "settle", "market_id": "701501", "outcome": 1, "payout": 0.0, "pnl": -1.9985524185000003}
 {"ts": 1796371435, "strategy": "reversion", "event": "pause", "until": 1796976235}
+{"ts": 1796417994, "strategy": "momentum", "event": "settle", "market_id": "1339767", "outcome": 1, "payout": 5.1, "pnl": 0.28267588643999986}
+{"ts": 1796417994, "strategy": "momentum", "event": "open", "market_id": "701503", "side": "YES", "shares": 24.56, "avg_price": 0.2, "fee": 0.03929599999999976, "signal_price": 0.2015, "signal_prob": null, "reason": "Momentum +0.17 in 3 Tagen"}
+{"ts": 1796417994, "strategy": "random_control", "event": "pause", "until": 1797022794}
