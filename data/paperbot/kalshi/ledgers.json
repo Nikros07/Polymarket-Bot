@@ -1,20 +1,21 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1796418165,
+   "ts": 1796419095,
    "source": "kalshi",
    "enabled": true,
    "scanned": 84,
-   "eligible": 22,
+   "eligible": 23,
    "signals": 5,
    "opened": [],
    "settled": [],
    "waiting": [],
    "skipped": {
-    "nur 4.98 Anteile ≤ 0.98 erreichbar": 3,
-    "nur 4.90 Anteile ≤ 0.98 erreichbar": 1,
-    "Spread zu groß": 1,
-    "zu wenig Volumen": 62
+    "Spread zu groß": 2,
+    "nur 4.96 Anteile ≤ 0.98 erreichbar": 1,
+    "Preis über Höchstpreis": 1,
+    "nur 4.98 Anteile ≤ 0.98 erreichbar": 1,
+    "zu wenig Volumen": 61
    },
    "errors": [],
    "warnings": [
@@ -23,7 +24,7 @@
    "paused": [
     "random_control"
    ],
-   "arb_checked": 22,
+   "arb_checked": 23,
    "arb_found": []
   }
  },
@@ -413,6 +414,10 @@
     [
      1796418165,
      50.0
+    ],
+    [
+     1796419095,
+     50.0
     ]
    ],
    "marks": {
@@ -891,17 +896,17 @@
     "KXHIGHDEN-26DEC03-B45.5": 0.025,
     "KXHIGHDEN-26DEC03-T41": 0.005,
     "KXHIGHNY-26DEC04-B56.5": 0.005,
-    "KXHIGHNY-26DEC04-B60.5": 0.04,
-    "KXHIGHNY-26DEC04-B58.5": 0.95,
-    "KXHIGHLAX-26DEC04-B63.5": 0.055,
-    "KXHIGHLAX-26DEC04-B67.5": 0.035,
+    "KXHIGHNY-26DEC04-B60.5": 0.08,
+    "KXHIGHNY-26DEC04-B58.5": 0.905,
+    "KXHIGHLAX-26DEC04-B63.5": 0.07,
+    "KXHIGHLAX-26DEC04-B67.5": 0.02,
     "KXHIGHNY-26DEC04-T56": 0.005,
-    "KXHIGHLAX-26DEC04-B65.5": 0.915,
+    "KXHIGHLAX-26DEC04-B65.5": 0.925,
     "KXHIGHLAX-26DEC04-B69.5": 0.005,
     "KXHIGHNY-26DEC04-B62.5": 0.005,
     "KXHIGHMIA-26DEC04-B84.5": 0.995,
     "KXHIGHLAX-26DEC04-T70": 0.005,
-    "KXHIGHCHI-26DEC04-T58": 0.625,
+    "KXHIGHCHI-26DEC04-T58": 0.615,
     "KXHIGHPHIL-26DEC04-B60.5": 0.005,
     "KXHIGHAUS-26DEC04-B80.5": 0.005,
     "KXHIGHDEN-26DEC04-T51": 0.015,
@@ -909,9 +914,10 @@
     "KXHIGHDEN-26DEC04-B46.5": 0.005,
     "KXHIGHMIA-26DEC04-B86.5": 0.005,
     "KXHIGHPHIL-26DEC04-B62.5": 0.995,
-    "KXHIGHAUS-26DEC04-B84.5": 0.375,
+    "KXHIGHAUS-26DEC04-B84.5": 0.16,
     "KXHIGHPHIL-26DEC04-B64.5": 0.005,
-    "KXHIGHAUS-26DEC04-B86.5": 0.015
+    "KXHIGHAUS-26DEC04-B86.5": 0.005,
+    "KXHIGHDEN-26DEC04-B48.5": 0.895
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -1301,6 +1307,10 @@
     [
      1796418165,
      50.0
+    ],
+    [
+     1796419095,
+     50.0
     ]
    ],
    "marks": {
@@ -1779,17 +1789,17 @@
     "KXHIGHDEN-26DEC03-B45.5": 0.025,
     "KXHIGHDEN-26DEC03-T41": 0.005,
     "KXHIGHNY-26DEC04-B56.5": 0.005,
-    "KXHIGHNY-26DEC04-B60.5": 0.04,
-    "KXHIGHNY-26DEC04-B58.5": 0.95,
-    "KXHIGHLAX-26DEC04-B63.5": 0.055,
-    "KXHIGHLAX-26DEC04-B67.5": 0.035,
+    "KXHIGHNY-26DEC04-B60.5": 0.08,
+    "KXHIGHNY-26DEC04-B58.5": 0.905,
+    "KXHIGHLAX-26DEC04-B63.5": 0.07,
+    "KXHIGHLAX-26DEC04-B67.5": 0.02,
     "KXHIGHNY-26DEC04-T56": 0.005,
-    "KXHIGHLAX-26DEC04-B65.5": 0.915,
+    "KXHIGHLAX-26DEC04-B65.5": 0.925,
     "KXHIGHLAX-26DEC04-B69.5": 0.005,
     "KXHIGHNY-26DEC04-B62.5": 0.005,
     "KXHIGHMIA-26DEC04-B84.5": 0.995,
     "KXHIGHLAX-26DEC04-T70": 0.005,
-    "KXHIGHCHI-26DEC04-T58": 0.625,
+    "KXHIGHCHI-26DEC04-T58": 0.615,
     "KXHIGHPHIL-26DEC04-B60.5": 0.005,
     "KXHIGHAUS-26DEC04-B80.5": 0.005,
     "KXHIGHDEN-26DEC04-T51": 0.015,
@@ -1797,9 +1807,10 @@
     "KXHIGHDEN-26DEC04-B46.5": 0.005,
     "KXHIGHMIA-26DEC04-B86.5": 0.005,
     "KXHIGHPHIL-26DEC04-B62.5": 0.995,
-    "KXHIGHAUS-26DEC04-B84.5": 0.375,
+    "KXHIGHAUS-26DEC04-B84.5": 0.16,
     "KXHIGHPHIL-26DEC04-B64.5": 0.005,
-    "KXHIGHAUS-26DEC04-B86.5": 0.015
+    "KXHIGHAUS-26DEC04-B86.5": 0.005,
+    "KXHIGHDEN-26DEC04-B48.5": 0.895
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -2490,6 +2501,10 @@
     [
      1796418165,
      12.247966499520835
+    ],
+    [
+     1796419095,
+     12.247966499520835
     ]
    ],
    "marks": {
@@ -2953,17 +2968,17 @@
     "KXHIGHDEN-26DEC03-B45.5": 0.025,
     "KXHIGHDEN-26DEC03-T41": 0.005,
     "KXHIGHNY-26DEC04-B56.5": 0.005,
-    "KXHIGHNY-26DEC04-B60.5": 0.04,
-    "KXHIGHNY-26DEC04-B58.5": 0.95,
-    "KXHIGHLAX-26DEC04-B63.5": 0.055,
-    "KXHIGHLAX-26DEC04-B67.5": 0.035,
+    "KXHIGHNY-26DEC04-B60.5": 0.08,
+    "KXHIGHNY-26DEC04-B58.5": 0.905,
+    "KXHIGHLAX-26DEC04-B63.5": 0.07,
+    "KXHIGHLAX-26DEC04-B67.5": 0.02,
     "KXHIGHNY-26DEC04-T56": 0.005,
-    "KXHIGHLAX-26DEC04-B65.5": 0.915,
+    "KXHIGHLAX-26DEC04-B65.5": 0.925,
     "KXHIGHLAX-26DEC04-B69.5": 0.005,
     "KXHIGHNY-26DEC04-B62.5": 0.005,
     "KXHIGHMIA-26DEC04-B84.5": 0.995,
     "KXHIGHLAX-26DEC04-T70": 0.005,
-    "KXHIGHCHI-26DEC04-T58": 0.625,
+    "KXHIGHCHI-26DEC04-T58": 0.615,
     "KXHIGHPHIL-26DEC04-B60.5": 0.005,
     "KXHIGHAUS-26DEC04-B80.5": 0.005,
     "KXHIGHDEN-26DEC04-T51": 0.015,
@@ -2971,9 +2986,10 @@
     "KXHIGHDEN-26DEC04-B46.5": 0.005,
     "KXHIGHMIA-26DEC04-B86.5": 0.005,
     "KXHIGHPHIL-26DEC04-B62.5": 0.995,
-    "KXHIGHAUS-26DEC04-B84.5": 0.375,
+    "KXHIGHAUS-26DEC04-B84.5": 0.16,
     "KXHIGHPHIL-26DEC04-B64.5": 0.005,
-    "KXHIGHAUS-26DEC04-B86.5": 0.015
+    "KXHIGHAUS-26DEC04-B86.5": 0.005,
+    "KXHIGHDEN-26DEC04-B48.5": 0.895
    },
    "paused_until": 1796420639,
    "kill_reset_ts": 1795682417
