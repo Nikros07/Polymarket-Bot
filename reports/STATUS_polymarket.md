@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-04 21:02 UTC
+Stand: 2026-12-04 21:18 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-04 21:02 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 61.91 | +23.8 % | 37.43 | 22.24 | 5 | 13 | 76.9 % | 12.6 % | – |
+| momentum | 62.36 | +24.7 % | 37.43 | 22.24 | 5 | 13 | 76.9 % | 12.6 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | favorite | 46.27 | -7.5 % | 31.54 | 14.39 | 3 | 4 | 75.0 % | 9.5 % | – |
-| random_control | 39.51 | -21.0 % | 26.36 | 15.77 | 4 | 5 | 60.0 % | 31.2 % | bis 2026-12-11 |
-| reversion | 20.92 | -58.2 % | 14.16 | 4.50 | 2 | 17 | 17.6 % | 58.3 % | bis 2026-12-11 |
+| random_control | 39.34 | -21.3 % | 26.36 | 15.77 | 4 | 5 | 60.0 % | 31.5 % | bis 2026-12-11 |
+| reversion | 20.91 | -58.2 % | 14.16 | 4.50 | 2 | 17 | 17.6 % | 58.4 % | bis 2026-12-11 |
 
 ## Offene Positionen
 
@@ -58,12 +58,12 @@ Stand: 2026-12-04 21:02 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 102
-- Signale: 49
-- gekauft: 1 (momentum:701503:YES@0.200)
-- abgerechnet: 1
+- handelbar: 104
+- Signale: 48
+- gekauft: 0 (–)
+- abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (59); Kategorie-Grenze erreicht (unbekannt) (45); zu kurz vor Ende (32); unklare Auflösung (Stichwort) (6); Preis über Höchstpreis (2); Spread zu groß (1); zu wenig Liquidität (1)
+- häufigste Ablehnungsgründe: Ende zu weit weg (59); Kategorie-Grenze erreicht (unbekannt) (44); zu kurz vor Ende (30); unklare Auflösung (Stichwort) (6); Spread zu groß (2); Preis über Höchstpreis (2); zu wenig Liquidität (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
