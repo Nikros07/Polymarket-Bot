@@ -84,3 +84,10 @@
 {"ts": 1796284270, "strategy": "momentum", "event": "settle", "market_id": "3902370", "outcome": 1, "payout": 5.0, "pnl": 0.968}
 {"ts": 1796284270, "strategy": "momentum", "event": "open", "market_id": "7372249", "side": "NO", "shares": 9.28, "avg_price": 0.45915862427916104, "fee": 0.052903476726536953, "signal_price": 0.4115, "signal_prob": null, "reason": "Momentum -0.31 in 3 Tagen"}
 {"ts": 1796286129, "strategy": "momentum", "event": "open", "market_id": "7276615", "side": "NO", "shares": 5.85, "avg_price": 0.73, "fee": 0.04208577750000005, "signal_price": 0.725, "signal_prob": null, "reason": "Momentum -0.12 in 3 Tagen"}
+{"ts": 1796371435, "strategy": "momentum", "event": "settle", "market_id": "701501", "outcome": 1, "payout": 6.81, "pnl": 2.1106939912079365}
+{"ts": 1796371435, "strategy": "momentum", "event": "settle", "market_id": "7372249", "outcome": 0, "payout": 9.28, "pnl": 4.966104489962848}
+{"ts": 1796371435, "strategy": "momentum", "event": "open", "market_id": "701502", "side": "YES", "shares": 9.04, "avg_price": 0.529, "fee": 0.059575910172000306, "signal_price": 0.502, "signal_prob": null, "reason": "Momentum +0.41 in 3 Tagen"}
+{"ts": 1796371435, "strategy": "momentum", "event": "open", "market_id": "1339767", "side": "YES", "shares": 5.1, "avg_price": 0.942, "fee": 0.013124113560000249, "signal_price": 0.9135, "signal_prob": null, "reason": "Momentum +0.67 in 3 Tagen"}
+{"ts": 1796371435, "strategy": "reversion", "event": "settle", "market_id": "6994508", "outcome": 1, "payout": 0.0, "pnl": -2.3903642880000002}
+{"ts": 1796371435, "strategy": "reversion", "event": "settle", "market_id": "701501", "outcome": 1, "payout": 0.0, "pnl": -1.9985524185000003}
+{"ts": 1796371435, "strategy": "reversion", "event": "pause", "until": 1796976235}
