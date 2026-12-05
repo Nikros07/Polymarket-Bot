@@ -1,30 +1,25 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1796419095,
+   "ts": 1796458002,
    "source": "kalshi",
    "enabled": true,
-   "scanned": 84,
-   "eligible": 23,
-   "signals": 5,
+   "scanned": 48,
+   "eligible": 0,
+   "signals": 0,
    "opened": [],
    "settled": [],
    "waiting": [],
    "skipped": {
-    "Spread zu groß": 2,
-    "nur 4.96 Anteile ≤ 0.98 erreichbar": 1,
-    "Preis über Höchstpreis": 1,
-    "nur 4.98 Anteile ≤ 0.98 erreichbar": 1,
-    "zu wenig Volumen": 61
+    "zu kurz vor Ende": 6,
+    "zu wenig Volumen": 42
    },
    "errors": [],
    "warnings": [
     "weather: kein Wettermodell – erst `backtest --source kalshi` (kauft nichts)"
    ],
-   "paused": [
-    "random_control"
-   ],
-   "arb_checked": 23,
+   "paused": [],
+   "arb_checked": 0,
    "arb_found": []
   }
  },
@@ -417,6 +412,10 @@
     ],
     [
      1796419095,
+     50.0
+    ],
+    [
+     1796458002,
      50.0
     ]
    ],
@@ -1310,6 +1309,10 @@
     ],
     [
      1796419095,
+     50.0
+    ],
+    [
+     1796458002,
      50.0
     ]
    ],
@@ -2505,6 +2508,10 @@
     [
      1796419095,
      12.247966499520835
+    ],
+    [
+     1796458002,
+     12.247966499520835
     ]
    ],
    "marks": {
@@ -2991,8 +2998,8 @@
     "KXHIGHAUS-26DEC04-B86.5": 0.005,
     "KXHIGHDEN-26DEC04-B48.5": 0.895
    },
-   "paused_until": 1796420639,
-   "kill_reset_ts": 1795682417
+   "paused_until": null,
+   "kill_reset_ts": 1796458002
   }
  }
 }
