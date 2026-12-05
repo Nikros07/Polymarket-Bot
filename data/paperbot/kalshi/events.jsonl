@@ -34,3 +34,5 @@
 {"ts": 1795897405, "strategy": "random_control", "event": "settle", "market_id": "KXHIGHLAX-26NOV27-B81.5", "outcome": 1, "payout": 0.0, "pnl": -1.0782085189434656}
 {"ts": 1795897405, "strategy": "random_control", "event": "settle", "market_id": "KXHIGHNY-26NOV27-B59.5", "outcome": 0, "payout": 0.0, "pnl": -1.2374}
 {"ts": 1796458002, "strategy": "random_control", "event": "resume"}
+{"ts": 1796503500, "strategy": "random_control", "event": "open", "market_id": "KXHIGHLAX-26DEC05-B69.5", "side": "YES", "shares": 22.71, "avg_price": 0.04, "fee": 0.07, "signal_price": 0.035, "signal_prob": null, "reason": "Zufallsseite (Zeitpunkt von favorite)"}
+{"ts": 1796503500, "strategy": "random_control", "event": "open", "market_id": "KXHIGHNY-26DEC05-B67.5", "side": "YES", "shares": 24.46, "avg_price": 0.03657485197113803, "fee": 0.07, "signal_price": 0.025, "signal_prob": null, "reason": "Zufallsseite (Zeitpunkt von favorite)"}

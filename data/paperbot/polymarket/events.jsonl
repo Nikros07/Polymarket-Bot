@@ -96,3 +96,4 @@
 {"ts": 1796417994, "strategy": "random_control", "event": "pause", "until": 1797022794}
 {"ts": 1796457816, "strategy": "momentum", "event": "settle", "market_id": "701502", "outcome": 1, "payout": 9.04, "pnl": 4.198264089827998}
 {"ts": 1796457816, "strategy": "momentum", "event": "open", "market_id": "1339768", "side": "YES", "shares": 9.15, "avg_price": 0.58, "fee": 0.06463925999999973, "signal_price": 0.5775, "signal_prob": null, "reason": "Momentum +0.53 in 3 Tagen"}
+{"ts": 1796503326, "strategy": "momentum", "event": "open", "market_id": "1144471", "side": "YES", "shares": 12.52, "avg_price": 0.4495208594945249, "fee": 0.06963291229800238, "signal_price": 0.458, "signal_prob": null, "reason": "Momentum +0.44 in 3 Tagen"}
