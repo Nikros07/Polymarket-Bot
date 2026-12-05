@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-05 08:34 UTC
+Stand: 2026-12-05 20:45 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-05 08:34 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 67.13 | +34.3 % | 41.10 | 22.77 | 5 | 14 | 78.6 % | 12.6 % | – |
+| momentum | 71.32 | +42.6 % | 35.40 | 28.47 | 6 | 14 | 78.6 % | 12.6 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | favorite | 46.27 | -7.5 % | 31.54 | 14.39 | 3 | 4 | 75.0 % | 9.5 % | – |
-| random_control | 38.59 | -22.8 % | 26.36 | 15.77 | 4 | 5 | 60.0 % | 32.9 % | bis 2026-12-11 |
-| reversion | 20.30 | -59.4 % | 14.16 | 4.50 | 2 | 17 | 17.6 % | 59.6 % | bis 2026-12-11 |
+| random_control | 38.35 | -23.3 % | 26.36 | 15.77 | 4 | 5 | 60.0 % | 33.3 % | bis 2026-12-11 |
+| reversion | 20.15 | -59.7 % | 14.16 | 4.50 | 2 | 17 | 17.6 % | 59.9 % | bis 2026-12-11 |
 
 ## Offene Positionen
 
@@ -28,6 +28,7 @@ Stand: 2026-12-05 08:34 UTC
 | momentum | Will the average Ornn H100 rental price in December 2026 be above $3.… | NO | 5.85 | 0.730 | 4.31 | 2026-12-03 |
 | momentum | Will Bitcoin dip to $35,000 by December 31, 2026? | YES | 24.56 | 0.200 | 4.95 | 2026-12-04 |
 | momentum | Will Bitcoin dip to $40,000 by December 31, 2026? | YES | 9.15 | 0.580 | 5.37 | 2026-12-05 |
+| momentum | Will Satoshi move any Bitcoin in 2026? | YES | 12.52 | 0.450 | 5.70 | 2026-12-05 |
 | reversion | AI bubble burst in 2026? | NO | 6.35 | 0.378 | 2.43 | 2026-11-21 |
 | reversion | Will the average Ornn H100 rental price in December 2026 be above $3.… | YES | 5.39 | 0.380 | 2.07 | 2026-12-02 |
 | random_control | Strait of Hormuz traffic returns to normal by November 30? | NO | 5.00 | 0.958 | 4.80 | 2026-11-09 |
@@ -58,12 +59,12 @@ Stand: 2026-12-05 08:34 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 112
-- Signale: 55
-- gekauft: 0 (–)
+- handelbar: 103
+- Signale: 49
+- gekauft: 1 (momentum:1144471:YES@0.450)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (62); Kategorie-Grenze erreicht (unbekannt) (54); zu kurz vor Ende (13); unklare Auflösung (Stichwort) (10); zu wenig Liquidität (2); kein Enddatum (1); Spread zu groß (1)
+- häufigste Ablehnungsgründe: Ende zu weit weg (55); Kategorie-Grenze erreicht (unbekannt) (42); zu kurz vor Ende (37); Preis über Höchstpreis (4); unklare Auflösung (Stichwort) (3); Spread zu groß (2); kein Enddatum (1); zu wenig Liquidität (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
