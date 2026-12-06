@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-05 21:00 UTC
+Stand: 2026-12-06 07:53 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-05 21:00 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 71.62 | +43.2 % | 35.40 | 28.47 | 6 | 14 | 78.6 % | 12.6 % | – |
+| momentum | 64.98 | +30.0 % | 35.40 | 28.47 | 6 | 14 | 78.6 % | 12.6 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 46.27 | -7.5 % | 31.54 | 14.39 | 3 | 4 | 75.0 % | 9.5 % | – |
-| random_control | 38.32 | -23.4 % | 26.36 | 15.77 | 4 | 5 | 60.0 % | 33.3 % | bis 2026-12-11 |
-| reversion | 20.16 | -59.7 % | 14.16 | 4.50 | 2 | 17 | 17.6 % | 59.9 % | bis 2026-12-11 |
+| favorite | 46.30 | -7.4 % | 31.54 | 14.39 | 3 | 4 | 75.0 % | 9.5 % | – |
+| random_control | 37.87 | -24.3 % | 26.36 | 15.77 | 4 | 5 | 60.0 % | 34.1 % | bis 2026-12-11 |
+| reversion | 19.59 | -60.8 % | 14.16 | 4.50 | 2 | 17 | 17.6 % | 61.0 % | bis 2026-12-11 |
 
 ## Offene Positionen
 
@@ -59,12 +59,12 @@ Stand: 2026-12-05 21:00 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 105
+- handelbar: 111
 - Signale: 50
 - gekauft: 0 (–)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (52); Kategorie-Grenze erreicht (unbekannt) (42); zu kurz vor Ende (37); unklare Auflösung (Stichwort) (4); Preis über Höchstpreis (4); Spread zu groß (4); kein Enddatum (1); zu wenig Liquidität (1)
+- häufigste Ablehnungsgründe: Ende zu weit weg (55); Kategorie-Grenze erreicht (unbekannt) (46); zu kurz vor Ende (20); unklare Auflösung (Stichwort) (11); Spread zu groß (3); zu wenig Liquidität (3); Preis über Höchstpreis (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
