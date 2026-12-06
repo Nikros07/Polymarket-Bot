@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-06 20:47 UTC
+Stand: 2026-12-06 21:01 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -14,7 +14,7 @@ Stand: 2026-12-06 20:47 UTC
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | reversion | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| random_control | 9.53 | -80.9 % | 7.93 | 2.37 | 3 | 17 | 0.0 % | 80.3 % | – |
+| random_control | 9.06 | -81.9 % | 7.20 | 3.11 | 4 | 17 | 0.0 % | 81.2 % | – |
 
 ## Offene Positionen
 
@@ -23,6 +23,7 @@ Stand: 2026-12-06 20:47 UTC
 | random_control | Will the maximum temperature be 76-77° on Dec 6, 2026? — 76° to 77° | YES | 19.57 | 0.039 | 0.82 | 2026-12-06 |
 | random_control | Will the maximum temperature be 74-75° on Dec 6, 2026? — 74° to 75° | NO | 14.77 | 0.050 | 0.79 | 2026-12-06 |
 | random_control | Will the maximum temperature be 56-57° on Dec 6, 2026? — 56° to 57° | YES | 8.92 | 0.080 | 0.76 | 2026-12-06 |
+| random_control | Will the maximum temperature be 31-32° on Dec 6, 2026? — 31° to 32° | NO | 7.57 | 0.090 | 0.73 | 2026-12-06 |
 
 ## Zuletzt aufgelöst
 
@@ -47,12 +48,12 @@ Stand: 2026-12-06 20:47 UTC
 ## Letzter Zyklus
 
 - gescannt: 84
-- handelbar: 18
+- handelbar: 21
 - Signale: 6
-- gekauft: 3 (random_control:KXHIGHAUS-26DEC06-B76.5:YES@0.039, random_control:KXHIGHAUS-26DEC06-B74.5:NO@0.050, random_control:KXHIGHNY-26DEC06-B56.5:YES@0.080)
-- abgerechnet: 2
+- gekauft: 1 (random_control:KXHIGHDEN-26DEC06-B31.5:NO@0.090)
+- abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (66); nur 4.98 Anteile ≤ 0.98 erreichbar (2); Spread zu groß (1)
+- häufigste Ablehnungsgründe: zu wenig Volumen (63); Preis über Höchstpreis (1); nur 4.98 Anteile ≤ 0.98 erreichbar (1); nur 4.94 Anteile ≤ 0.98 erreichbar (1); nur 4.95 Anteile ≤ 0.98 erreichbar (1); Kategorie-Grenze erreicht (climate and weather) (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
