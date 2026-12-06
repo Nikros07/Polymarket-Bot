@@ -1,18 +1,18 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1796543591,
+   "ts": 1796545259,
    "source": "kalshi",
    "enabled": true,
-   "scanned": 54,
+   "scanned": 48,
    "eligible": 3,
    "signals": 0,
    "opened": [],
    "settled": [],
    "waiting": [],
    "skipped": {
-    "zu kurz vor Ende": 6,
-    "zu wenig Volumen": 45
+    "zu kurz vor Ende": 5,
+    "zu wenig Volumen": 40
    },
    "errors": [],
    "warnings": [
@@ -433,6 +433,10 @@
     [
      1796543591,
      50.0
+    ],
+    [
+     1796545259,
+     50.0
     ]
    ],
    "marks": {
@@ -949,9 +953,9 @@
     "KXHIGHNY-26DEC05-B69.5": 0.005,
     "KXHIGHPHIL-26DEC05-T68": 0.99,
     "KXHIGHPHIL-26DEC05-B68.5": 0.005,
-    "KXHIGHAUS-26DEC06-B76.5": 0.24,
-    "KXHIGHLAX-26DEC06-B69.5": 0.275,
-    "KXHIGHAUS-26DEC06-B74.5": 0.72
+    "KXHIGHAUS-26DEC06-B76.5": 0.22,
+    "KXHIGHLAX-26DEC06-B69.5": 0.375,
+    "KXHIGHAUS-26DEC06-B74.5": 0.735
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -1365,6 +1369,10 @@
     [
      1796543591,
      50.0
+    ],
+    [
+     1796545259,
+     50.0
     ]
    ],
    "marks": {
@@ -1881,9 +1889,9 @@
     "KXHIGHNY-26DEC05-B69.5": 0.005,
     "KXHIGHPHIL-26DEC05-T68": 0.99,
     "KXHIGHPHIL-26DEC05-B68.5": 0.005,
-    "KXHIGHAUS-26DEC06-B76.5": 0.24,
-    "KXHIGHLAX-26DEC06-B69.5": 0.275,
-    "KXHIGHAUS-26DEC06-B74.5": 0.72
+    "KXHIGHAUS-26DEC06-B76.5": 0.22,
+    "KXHIGHLAX-26DEC06-B69.5": 0.375,
+    "KXHIGHAUS-26DEC06-B74.5": 0.735
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -2638,6 +2646,10 @@
     [
      1796543591,
      10.663095620306798
+    ],
+    [
+     1796545259,
+     10.663095620306798
     ]
    ],
    "marks": {
@@ -3139,9 +3151,9 @@
     "KXHIGHNY-26DEC05-B69.5": 0.005,
     "KXHIGHPHIL-26DEC05-T68": 0.99,
     "KXHIGHPHIL-26DEC05-B68.5": 0.005,
-    "KXHIGHAUS-26DEC06-B76.5": 0.24,
-    "KXHIGHLAX-26DEC06-B69.5": 0.275,
-    "KXHIGHAUS-26DEC06-B74.5": 0.72
+    "KXHIGHAUS-26DEC06-B76.5": 0.22,
+    "KXHIGHLAX-26DEC06-B69.5": 0.375,
+    "KXHIGHAUS-26DEC06-B74.5": 0.735
    },
    "paused_until": null,
    "kill_reset_ts": 1796458002
