@@ -1,19 +1,14 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1796696482,
+   "ts": 1796697697,
    "source": "kalshi",
    "enabled": true,
    "scanned": 84,
    "eligible": 4,
    "signals": 0,
    "opened": [],
-   "settled": [
-    "random_control:KXHIGHAUS-26DEC06-B74.5",
-    "random_control:KXHIGHAUS-26DEC06-B76.5",
-    "random_control:KXHIGHDEN-26DEC06-B31.5",
-    "random_control:KXHIGHNY-26DEC06-B56.5"
-   ],
+   "settled": [],
    "waiting": [],
    "skipped": {
     "zu kurz vor Ende": 23,
@@ -463,6 +458,10 @@
     ],
     [
      1796696482,
+     50.0
+    ],
+    [
+     1796697697,
      50.0
     ]
    ],
@@ -1441,6 +1440,10 @@
     ],
     [
      1796696482,
+     50.0
+    ],
+    [
+     1796697697,
      50.0
     ]
    ],
@@ -2840,6 +2843,10 @@
     ],
     [
      1796696482,
+     7.198738596483655
+    ],
+    [
+     1796697697,
      7.198738596483655
     ]
    ],
