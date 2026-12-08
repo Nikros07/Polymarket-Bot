@@ -43,3 +43,7 @@
 {"ts": 1796590015, "strategy": "random_control", "event": "open", "market_id": "KXHIGHNY-26DEC06-B56.5", "side": "YES", "shares": 8.92, "avg_price": 0.08, "fee": 0.05, "signal_price": 0.07500000000000001, "signal_prob": null, "reason": "Zufallsseite (Zeitpunkt von favorite)"}
 {"ts": 1796590908, "strategy": "random_control", "event": "open", "market_id": "KXHIGHDEN-26DEC06-B31.5", "side": "NO", "shares": 7.57, "avg_price": 0.09, "fee": 0.05, "signal_price": 0.07999999999999996, "signal_prob": null, "reason": "Zufallsseite (Zeitpunkt von favorite)"}
 {"ts": 1796632713, "strategy": "random_control", "event": "pause", "until": 1797237513}
+{"ts": 1796696482, "strategy": "random_control", "event": "settle", "market_id": "KXHIGHAUS-26DEC06-B74.5", "outcome": 1, "payout": 0.0, "pnl": -0.7885000000000001}
+{"ts": 1796696482, "strategy": "random_control", "event": "settle", "market_id": "KXHIGHAUS-26DEC06-B76.5", "outcome": 0, "payout": 0.0, "pnl": -0.8228070238231417}
+{"ts": 1796696482, "strategy": "random_control", "event": "settle", "market_id": "KXHIGHDEN-26DEC06-B31.5", "outcome": 1, "payout": 0.0, "pnl": -0.7313000000000001}
+{"ts": 1796696482, "strategy": "random_control", "event": "settle", "market_id": "KXHIGHNY-26DEC06-B56.5", "outcome": 0, "payout": 0.0, "pnl": -0.7636000000000001}
