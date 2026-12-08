@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-08 02:21 UTC
+Stand: 2026-12-08 02:41 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-08 02:21 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 59.79 | +19.6 % | 35.40 | 28.47 | 6 | 14 | 78.6 % | 17.5 % | – |
+| momentum | 59.78 | +19.6 % | 35.40 | 28.47 | 6 | 14 | 78.6 % | 17.5 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 46.33 | -7.3 % | 31.54 | 14.39 | 3 | 4 | 75.0 % | 9.5 % | – |
-| random_control | 37.07 | -25.9 % | 26.36 | 15.77 | 4 | 5 | 60.0 % | 35.5 % | bis 2026-12-11 |
-| reversion | 19.62 | -60.8 % | 14.16 | 4.50 | 2 | 17 | 17.6 % | 61.0 % | bis 2026-12-11 |
+| favorite | 46.35 | -7.3 % | 31.54 | 14.39 | 3 | 4 | 75.0 % | 9.5 % | – |
+| random_control | 36.68 | -26.6 % | 26.36 | 15.77 | 4 | 5 | 60.0 % | 36.1 % | bis 2026-12-11 |
+| reversion | 19.67 | -60.7 % | 14.16 | 4.50 | 2 | 17 | 17.6 % | 61.0 % | bis 2026-12-11 |
 
 ## Offene Positionen
 
@@ -59,12 +59,12 @@ Stand: 2026-12-08 02:21 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 86
-- Signale: 37
+- handelbar: 85
+- Signale: 38
 - gekauft: 0 (–)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (66); Kategorie-Grenze erreicht (unbekannt) (34); zu kurz vor Ende (33); unklare Auflösung (Stichwort) (12); zu wenig Liquidität (3); Spread zu groß (2); Preis über Höchstpreis (1)
+- häufigste Ablehnungsgründe: Ende zu weit weg (68); Kategorie-Grenze erreicht (unbekannt) (35); zu kurz vor Ende (30); unklare Auflösung (Stichwort) (13); zu wenig Liquidität (4); Spread zu groß (2); Preis über Höchstpreis (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
