@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-08 18:50 UTC
+Stand: 2026-12-08 19:11 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -44,11 +44,11 @@ Keine offenen Positionen.
 
 - gescannt: 84
 - handelbar: 14
-- Signale: 2
+- Signale: 3
 - gekauft: 0 (–)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (70); nur 4.94 Anteile ≤ 0.98 erreichbar (1); nur 4.98 Anteile ≤ 0.98 erreichbar (1)
+- häufigste Ablehnungsgründe: zu wenig Volumen (70); nur 4.98 Anteile ≤ 0.98 erreichbar (3)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
