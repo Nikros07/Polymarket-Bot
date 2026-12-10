@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-10 03:24 UTC
+Stand: 2026-12-10 03:49 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-10 03:24 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 57.75 | +15.5 % | 35.40 | 28.47 | 6 | 14 | 78.6 % | 19.4 % | – |
+| momentum | 57.73 | +15.5 % | 35.40 | 28.47 | 6 | 14 | 78.6 % | 19.4 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 46.53 | -6.9 % | 32.22 | 14.32 | 3 | 7 | 85.7 % | 9.5 % | – |
+| favorite | 46.46 | -7.1 % | 32.22 | 14.32 | 3 | 7 | 85.7 % | 9.5 % | – |
 | random_control | 31.36 | -37.3 % | 31.36 | 0.00 | 0 | 9 | 44.4 % | 45.4 % | bis 2026-12-11 |
-| reversion | 19.41 | -61.2 % | 14.16 | 4.50 | 2 | 17 | 17.6 % | 64.5 % | bis 2026-12-11 |
+| reversion | 19.47 | -61.1 % | 14.16 | 4.50 | 2 | 17 | 17.6 % | 64.5 % | bis 2026-12-11 |
 
 ## Offene Positionen
 
@@ -55,12 +55,12 @@ Stand: 2026-12-10 03:24 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 99
-- Signale: 46
-- gekauft: 2 (favorite:665374:NO@0.972, favorite:5262639:NO@0.912)
-- abgerechnet: 5
+- handelbar: 101
+- Signale: 45
+- gekauft: 0 (–)
+- abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (73); Kategorie-Grenze erreicht (unbekannt) (41); zu kurz vor Ende (21); unklare Auflösung (Stichwort) (7); Preis über Höchstpreis (2); Spread zu groß (1)
+- häufigste Ablehnungsgründe: Ende zu weit weg (74); Kategorie-Grenze erreicht (unbekannt) (44); zu kurz vor Ende (17); unklare Auflösung (Stichwort) (8); Preis über Höchstpreis (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
