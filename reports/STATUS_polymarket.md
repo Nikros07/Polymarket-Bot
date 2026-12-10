@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-10 23:10 UTC
+Stand: 2026-12-10 23:39 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,11 +8,11 @@ Stand: 2026-12-10 23:10 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 59.79 | +19.6 % | 35.40 | 28.47 | 6 | 14 | 78.6 % | 19.4 % | – |
+| momentum | 59.53 | +19.1 % | 35.40 | 28.47 | 6 | 14 | 78.6 % | 19.4 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 46.96 | -6.1 % | 32.36 | 14.60 | 3 | 8 | 87.5 % | 9.5 % | – |
+| favorite | 46.98 | -6.0 % | 32.36 | 14.60 | 3 | 8 | 87.5 % | 9.5 % | – |
 | random_control | 31.36 | -37.3 % | 31.36 | 0.00 | 0 | 9 | 44.4 % | 45.4 % | bis 2026-12-11 |
 | reversion | 17.24 | -65.5 % | 14.16 | 4.50 | 2 | 17 | 17.6 % | 65.7 % | bis 2026-12-11 |
 
@@ -55,22 +55,22 @@ Stand: 2026-12-10 23:10 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 68
-- Signale: 19
-- gekauft: 1 (favorite:6367369:YES@0.971)
-- abgerechnet: 1
+- handelbar: 65
+- Signale: 20
+- gekauft: 0 (–)
+- abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (62); zu kurz vor Ende (54); Kategorie-Grenze erreicht (unbekannt) (17); unklare Auflösung (Stichwort) (14); zu wenig Liquidität (2); Preis über Höchstpreis (1)
+- häufigste Ablehnungsgründe: Ende zu weit weg (67); zu kurz vor Ende (53); Kategorie-Grenze erreicht (unbekannt) (19); unklare Auflösung (Stichwort) (13); zu wenig Liquidität (2); Preis über Höchstpreis (1)
 - Fehler:
-  - Historie 663583: HTTP 410 bei https://clob.polymarket.com/prices-history?market=10991849228756847439673778874175365458450913336396982752046655649803657501964&startTs=1796252891&endTs=1796944091&fidelity=60
-  - Historie 1144471: HTTP 410 bei https://clob.polymarket.com/prices-history?market=112007327373263623178671509828927834172092799802464528122988153704237637965568&startTs=1796252891&endTs=1796944091&fidelity=60
-  - Historie 665374: HTTP 410 bei https://clob.polymarket.com/prices-history?market=55115078421062885512539156303747803058407616201213034911037320915726138659123&startTs=1796252891&endTs=1796944091&fidelity=60
-  - Historie 678414: HTTP 410 bei https://clob.polymarket.com/prices-history?market=28161183422242370392388296744035422249088647252796713903067039294971789722479&startTs=1796252891&endTs=1796944091&fidelity=60
-  - Historie 6367369: HTTP 410 bei https://clob.polymarket.com/prices-history?market=93084542653903465705097722251702388177039110219347202699614283932478739842221&startTs=1796252891&endTs=1796944091&fidelity=60
-  - Historie 559651: HTTP 410 bei https://clob.polymarket.com/prices-history?market=32338220190071351435772801779725302244575775216413325951443816017994629993401&startTs=1796252891&endTs=1796944091&fidelity=60
-  - Historie 701503: HTTP 410 bei https://clob.polymarket.com/prices-history?market=19830138103155427354579425893303398904208550475895360582465715721785944321950&startTs=1796252891&endTs=1796944091&fidelity=60
-  - Historie 6364436: HTTP 410 bei https://clob.polymarket.com/prices-history?market=106618226234420575464925687803810655149328378581404930412306724975458754634939&startTs=1796252891&endTs=1796944091&fidelity=60
-  - Historie 3344896: HTTP 410 bei https://clob.polymarket.com/prices-history?market=92236355226322305716244377000237661574346302448831021376624543950411128658779&startTs=1796252891&endTs=1796944091&fidelity=60
-  - Historie 560317: HTTP 410 bei https://clob.polymarket.com/prices-history?market=350977769852917329387037893294763093471844346281449484439085576212613048126&startTs=1796252891&endTs=1796944091&fidelity=60
+  - Historie 663583: HTTP 410 bei https://clob.polymarket.com/prices-history?market=10991849228756847439673778874175365458450913336396982752046655649803657501964&startTs=1796254631&endTs=1796945831&fidelity=60
+  - Historie 1144471: HTTP 410 bei https://clob.polymarket.com/prices-history?market=112007327373263623178671509828927834172092799802464528122988153704237637965568&startTs=1796254631&endTs=1796945831&fidelity=60
+  - Historie 665374: HTTP 410 bei https://clob.polymarket.com/prices-history?market=55115078421062885512539156303747803058407616201213034911037320915726138659123&startTs=1796254631&endTs=1796945831&fidelity=60
+  - Historie 678414: HTTP 410 bei https://clob.polymarket.com/prices-history?market=28161183422242370392388296744035422249088647252796713903067039294971789722479&startTs=1796254631&endTs=1796945831&fidelity=60
+  - Historie 6367369: HTTP 410 bei https://clob.polymarket.com/prices-history?market=93084542653903465705097722251702388177039110219347202699614283932478739842221&startTs=1796254631&endTs=1796945831&fidelity=60
+  - Historie 559651: HTTP 410 bei https://clob.polymarket.com/prices-history?market=32338220190071351435772801779725302244575775216413325951443816017994629993401&startTs=1796254631&endTs=1796945831&fidelity=60
+  - Historie 701503: HTTP 410 bei https://clob.polymarket.com/prices-history?market=19830138103155427354579425893303398904208550475895360582465715721785944321950&startTs=1796254631&endTs=1796945831&fidelity=60
+  - Historie 6364436: HTTP 410 bei https://clob.polymarket.com/prices-history?market=106618226234420575464925687803810655149328378581404930412306724975458754634939&startTs=1796254631&endTs=1796945831&fidelity=60
+  - Historie 560317: HTTP 410 bei https://clob.polymarket.com/prices-history?market=350977769852917329387037893294763093471844346281449484439085576212613048126&startTs=1796254631&endTs=1796945831&fidelity=60
+  - Historie 3399468: HTTP 410 bei https://clob.polymarket.com/prices-history?market=34732988886981510167874389845708832808627284379840131351229635795767825787404&startTs=1796254631&endTs=1796945831&fidelity=60
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
