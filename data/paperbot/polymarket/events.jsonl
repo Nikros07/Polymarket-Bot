@@ -100,3 +100,10 @@
 {"ts": 1796816536, "strategy": "favorite", "event": "settle", "market_id": "3501951", "outcome": 0, "payout": 5.0, "pnl": 0.20036347799999987}
 {"ts": 1796816536, "strategy": "favorite", "event": "open", "market_id": "1144471", "side": "NO", "shares": 5.0, "avg_price": 0.974, "fee": 0.006166394000000075, "signal_price": 0.973, "signal_prob": null, "reason": "Favorit NO zu 0.973"}
 {"ts": 1796816536, "strategy": "random_control", "event": "settle", "market_id": "3501951", "outcome": 0, "payout": 5.0, "pnl": 0.20036347799999987}
+{"ts": 1796872885, "strategy": "favorite", "event": "settle", "market_id": "3215007", "outcome": 0, "payout": 5.0, "pnl": 0.09996818475000069}
+{"ts": 1796872885, "strategy": "favorite", "event": "settle", "market_id": "3215008", "outcome": 1, "payout": 5.0, "pnl": 0.3107938437499991}
+{"ts": 1796872885, "strategy": "favorite", "event": "open", "market_id": "665374", "side": "NO", "shares": 5.0, "avg_price": 0.9719999999999999, "fee": 0.006613488000000166, "signal_price": 0.971, "signal_prob": null, "reason": "Favorit NO zu 0.971"}
+{"ts": 1796872885, "strategy": "favorite", "event": "open", "market_id": "5262639", "side": "NO", "shares": 5.0, "avg_price": 0.9120000000000001, "fee": 0.018298367999999843, "signal_price": 0.917, "signal_prob": null, "reason": "Favorit NO zu 0.917"}
+{"ts": 1796872885, "strategy": "random_control", "event": "settle", "market_id": "3215007", "outcome": 0, "payout": 0.0, "pnl": -3.7248629011879997}
+{"ts": 1796872885, "strategy": "random_control", "event": "settle", "market_id": "3215008", "outcome": 1, "payout": 0.0, "pnl": -3.656415173796}
+{"ts": 1796872885, "strategy": "random_control", "event": "settle", "market_id": "3215009", "outcome": 0, "payout": 0.0, "pnl": -3.5850126119279997}
