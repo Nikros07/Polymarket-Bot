@@ -1,18 +1,17 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1796874556,
+   "ts": 1796944226,
    "source": "kalshi",
    "enabled": true,
    "scanned": 84,
-   "eligible": 1,
+   "eligible": 23,
    "signals": 0,
    "opened": [],
    "settled": [],
    "waiting": [],
    "skipped": {
-    "zu kurz vor Ende": 24,
-    "zu wenig Volumen": 59
+    "zu wenig Volumen": 61
    },
    "errors": [],
    "warnings": [
@@ -21,7 +20,7 @@
    "paused": [
     "random_control"
    ],
-   "arb_checked": 1,
+   "arb_checked": 23,
    "arb_found": []
   }
  },
@@ -487,6 +486,10 @@
     [
      1796874556,
      50.0
+    ],
+    [
+     1796944226,
+     50.0
     ]
    ],
    "marks": {
@@ -1047,7 +1050,29 @@
     "KXHIGHNY-26DEC09-B50.5": 0.665,
     "KXHIGHLAX-26DEC09-B72.5": 0.055,
     "KXHIGHMIA-26DEC09-B85.5": 0.595,
-    "KXHIGHLAX-26DEC10-T80": 0.22
+    "KXHIGHLAX-26DEC10-T80": 0.995,
+    "KXHIGHNY-26DEC10-B51.5": 0.005,
+    "KXHIGHNY-26DEC10-B49.5": 0.995,
+    "KXHIGHLAX-26DEC10-B79.5": 0.005,
+    "KXHIGHLAX-26DEC10-B77.5": 0.005,
+    "KXHIGHNY-26DEC10-B53.5": 0.005,
+    "KXHIGHCHI-26DEC10-B44.5": 0.005,
+    "KXHIGHMIA-26DEC10-B87.5": 0.995,
+    "KXHIGHMIA-26DEC10-B85.5": 0.005,
+    "KXHIGHAUS-26DEC10-B66.5": 0.005,
+    "KXHIGHCHI-26DEC10-B42.5": 0.005,
+    "KXHIGHLAX-26DEC10-B75.5": 0.005,
+    "KXHIGHMIA-26DEC10-B89.5": 0.005,
+    "KXHIGHCHI-26DEC10-B46.5": 0.995,
+    "KXHIGHNY-26DEC10-T49": 0.005,
+    "KXHIGHDEN-26DEC10-T55": 0.995,
+    "KXHIGHMIA-26DEC10-B83.5": 0.005,
+    "KXHIGHDEN-26DEC10-B54.5": 0.005,
+    "KXHIGHAUS-26DEC10-B70.5": 0.005,
+    "KXHIGHCHI-26DEC10-B40.5": 0.005,
+    "KXHIGHAUS-26DEC10-B68.5": 0.995,
+    "KXHIGHCHI-26DEC10-T40": 0.005,
+    "KXHIGHLAX-26DEC10-B73.5": 0.005
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -1513,6 +1538,10 @@
     [
      1796874556,
      50.0
+    ],
+    [
+     1796944226,
+     50.0
     ]
    ],
    "marks": {
@@ -2073,7 +2102,29 @@
     "KXHIGHNY-26DEC09-B50.5": 0.665,
     "KXHIGHLAX-26DEC09-B72.5": 0.055,
     "KXHIGHMIA-26DEC09-B85.5": 0.595,
-    "KXHIGHLAX-26DEC10-T80": 0.22
+    "KXHIGHLAX-26DEC10-T80": 0.995,
+    "KXHIGHNY-26DEC10-B51.5": 0.005,
+    "KXHIGHNY-26DEC10-B49.5": 0.995,
+    "KXHIGHLAX-26DEC10-B79.5": 0.005,
+    "KXHIGHLAX-26DEC10-B77.5": 0.005,
+    "KXHIGHNY-26DEC10-B53.5": 0.005,
+    "KXHIGHCHI-26DEC10-B44.5": 0.005,
+    "KXHIGHMIA-26DEC10-B87.5": 0.995,
+    "KXHIGHMIA-26DEC10-B85.5": 0.005,
+    "KXHIGHAUS-26DEC10-B66.5": 0.005,
+    "KXHIGHCHI-26DEC10-B42.5": 0.005,
+    "KXHIGHLAX-26DEC10-B75.5": 0.005,
+    "KXHIGHMIA-26DEC10-B89.5": 0.005,
+    "KXHIGHCHI-26DEC10-B46.5": 0.995,
+    "KXHIGHNY-26DEC10-T49": 0.005,
+    "KXHIGHDEN-26DEC10-T55": 0.995,
+    "KXHIGHMIA-26DEC10-B83.5": 0.005,
+    "KXHIGHDEN-26DEC10-B54.5": 0.005,
+    "KXHIGHAUS-26DEC10-B70.5": 0.005,
+    "KXHIGHCHI-26DEC10-B40.5": 0.005,
+    "KXHIGHAUS-26DEC10-B68.5": 0.995,
+    "KXHIGHCHI-26DEC10-T40": 0.005,
+    "KXHIGHLAX-26DEC10-B73.5": 0.005
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -2960,6 +3011,10 @@
     [
      1796874556,
      7.198738596483655
+    ],
+    [
+     1796944226,
+     7.198738596483655
     ]
    ],
    "marks": {
@@ -3499,7 +3554,29 @@
     "KXHIGHNY-26DEC09-B50.5": 0.665,
     "KXHIGHLAX-26DEC09-B72.5": 0.055,
     "KXHIGHMIA-26DEC09-B85.5": 0.595,
-    "KXHIGHLAX-26DEC10-T80": 0.22
+    "KXHIGHLAX-26DEC10-T80": 0.995,
+    "KXHIGHNY-26DEC10-B51.5": 0.005,
+    "KXHIGHNY-26DEC10-B49.5": 0.995,
+    "KXHIGHLAX-26DEC10-B79.5": 0.005,
+    "KXHIGHLAX-26DEC10-B77.5": 0.005,
+    "KXHIGHNY-26DEC10-B53.5": 0.005,
+    "KXHIGHCHI-26DEC10-B44.5": 0.005,
+    "KXHIGHMIA-26DEC10-B87.5": 0.995,
+    "KXHIGHMIA-26DEC10-B85.5": 0.005,
+    "KXHIGHAUS-26DEC10-B66.5": 0.005,
+    "KXHIGHCHI-26DEC10-B42.5": 0.005,
+    "KXHIGHLAX-26DEC10-B75.5": 0.005,
+    "KXHIGHMIA-26DEC10-B89.5": 0.005,
+    "KXHIGHCHI-26DEC10-B46.5": 0.995,
+    "KXHIGHNY-26DEC10-T49": 0.005,
+    "KXHIGHDEN-26DEC10-T55": 0.995,
+    "KXHIGHMIA-26DEC10-B83.5": 0.005,
+    "KXHIGHDEN-26DEC10-B54.5": 0.005,
+    "KXHIGHAUS-26DEC10-B70.5": 0.005,
+    "KXHIGHCHI-26DEC10-B40.5": 0.005,
+    "KXHIGHAUS-26DEC10-B68.5": 0.995,
+    "KXHIGHCHI-26DEC10-T40": 0.005,
+    "KXHIGHLAX-26DEC10-B73.5": 0.005
    },
    "paused_until": 1797237513,
    "kill_reset_ts": 1796458002
