@@ -20,7 +20,7 @@ from dataclasses import dataclass, field
 from typing import Dict, List, Optional, Sequence
 
 from paperbot.arbitrage import ArbOpportunity, append_opportunities, check_pair
-from paperbot.broker import simulate_buy
+from paperbot.broker import rounding_reserve, simulate_buy
 from paperbot.config import AMBIGUOUS_KEYWORDS, BotConfig
 from paperbot.data.base import DataError, MarketDataClient
 from paperbot.fees import fee_model_for
@@ -296,7 +296,11 @@ def _try_open(client, cfg, fee, led: Ledger, m: Market, sig, books, now, report)
     if decision.stake <= 0:
         report.skipped[decision.reason] += 1
         return
-    result = simulate_buy(book, decision.stake, side=sig.side, market_id=m.market_id, ts=now,
+    # Den Rundungs-Cent obendrauf geben: Sonst kommt ein Einsatz von genau der Mindestgröße
+    # (5 Anteile) nur auf 4,98 Anteile und wird abgelehnt. Das blockierte live jeden
+    # Favoriten-Kauf und ließ die Zufallskontrolle nur Außenseiter kaufen (Lauf bis 2026-12-09).
+    budget = min(decision.stake + rounding_reserve(fee), led.cash)
+    result = simulate_buy(book, budget, side=sig.side, market_id=m.market_id, ts=now,
                           fee=fee, category=m.category, min_shares=cfg.min_order_shares,
                           max_price=cfg.max_price)
     if result.fill is None:

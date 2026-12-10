@@ -182,3 +182,35 @@ def test_serve_stops_after_max_attempts_even_if_all_fail(monkeypatch, tmp_path):
         raise RuntimeError("kaputt")
     monkeypatch.setattr(serve, "run_one", fail)
     assert serve.serve("kalshi", interval_min=0.001, port=0, max_cycles=2) == 0
+
+
+# ── Mindestgröße trotz Rundungs-Cent (Befund Live-Betrieb 2026-12-09) ─────
+
+def test_kalshi_favorite_at_min_size_is_bought(tmp_path):
+    """Live wurde jeder Favorit (Preis ~0,95, Einsatz = genau 5 Anteile) mit „nur 4,98 Anteile“
+    abgelehnt, weil der Broker den Rundungs-Cent vom Einsatz abzog."""
+    from paperbot.data.kalshi import parse_orderbook
+    from paperbot.engine import run_cycle
+    from paperbot.ledger import LedgerStore
+
+    m = _m(market_id="KXHIGHNY-26DEC10-T40", closed=False, outcome=None, active=True,
+           accepting_orders=True, volume=50_000, liquidity=50_000, last_price=0.05,
+           yes_bid=0.04, yes_ask=0.05, end_ts=T0 + DAY, category="climate and weather")
+
+    class Client:
+        source = "kalshi"
+        def list_open_markets(self, limit=200): return [m]
+        def get_market(self, mid): return m
+        def price_history(self, *a): return []
+        def book(self, market, side):
+            raw = {"orderbook_fp": {"yes_dollars": [["0.04", "900"]], "no_dollars": [["0.95", "900"]]}}
+            return parse_orderbook(raw, market.market_id, side)
+
+    cfg = BotConfig(state_dir=tmp_path, report_dir=tmp_path, arb_scan=False)
+    report = run_cycle(Client(), cfg, now_ts=T0 + HOUR,
+                       strategies=[FavoriteStrategy(0.90, 0.98, name="favorite")])
+    assert report.opened == ["favorite:KXHIGHNY-26DEC10-T40:NO@0.960"], dict(report.skipped)
+    led = LedgerStore(tmp_path).load(["favorite"], cfg.bankroll)["favorite"]
+    pos = led.open_positions()[0]
+    assert pos.shares >= cfg.min_order_shares
+    assert led.cash >= 0 and pos.cost <= cfg.bankroll

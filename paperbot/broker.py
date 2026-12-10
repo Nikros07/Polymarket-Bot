@@ -15,6 +15,12 @@ from paperbot.fees import FeeModel
 from paperbot.models import Book, Fill
 
 
+def rounding_reserve(fee: FeeModel) -> float:
+    """Betrag, den simulate_buy für die Gebühren-Aufrundung vom Budget zurückhält.
+    Wer eine Mindestgröße kaufen will, muss ihn zum Budget dazugeben (engine._try_open)."""
+    return 0.01 if fee.kind == "kalshi" else 0.0
+
+
 @dataclass(frozen=True)
 class FillResult:
     fill: Optional[Fill]
@@ -28,7 +34,7 @@ def simulate_buy(book: Book, budget: float, *, side: str, market_id: str, ts: in
         return FillResult(None, "Budget 0")
     # Kalshi rundet die Gebühr je Order auf den Cent auf: diesen Cent vorher zurücklegen,
     # sonst können die Kosten das Budget (und damit das Bargeld) knapp übersteigen.
-    remaining = budget - (0.01 if fee.kind == "kalshi" else 0.0)
+    remaining = budget - rounding_reserve(fee)
     shares = notional = fee_total = 0.0
     for level in book.asks:
         if level.price > max_price:
