@@ -109,3 +109,4 @@
 {"ts": 1796872885, "strategy": "random_control", "event": "settle", "market_id": "3215009", "outcome": 0, "payout": 0.0, "pnl": -3.5850126119279997}
 {"ts": 1796944091, "strategy": "favorite", "event": "settle", "market_id": "5262639", "outcome": 0, "payout": 5.0, "pnl": 0.42170163199999955}
 {"ts": 1796944091, "strategy": "favorite", "event": "open", "market_id": "6367369", "side": "YES", "shares": 5.0, "avg_price": 0.9709999999999999, "fee": 0.006835597250000047, "signal_price": 0.9685, "signal_prob": null, "reason": "Favorit YES zu 0.969"}
+{"ts": 1797002706, "strategy": "reversion", "event": "resume"}
