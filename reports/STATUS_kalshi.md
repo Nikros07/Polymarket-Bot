@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-10 23:39 UTC
+Stand: 2026-12-11 15:27 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -9,16 +9,18 @@ Stand: 2026-12-10 23:39 UTC
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
-| favorite | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | reversion | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
+| favorite | 49.95 | -0.1 % | 45.37 | 4.63 | 1 | 0 | – | 0.1 % | – |
 | random_control | 7.20 | -85.6 % | 7.20 | 0.00 | 0 | 21 | 0.0 % | 85.1 % | bis 2026-12-14 |
 
 ## Offene Positionen
 
-Keine offenen Positionen.
+| Strategie | Markt | Seite | Anteile | Preis | Einsatz (€) | seit |
+|---|---|---|---|---|---|---|
+| favorite | Will the maximum temperature be 73-74° on Dec 11, 2026? — 73° to 74° | NO | 5.00 | 0.920 | 4.63 | 2026-12-11 |
 
 ## Zuletzt aufgelöst
 
@@ -43,12 +45,12 @@ Keine offenen Positionen.
 ## Letzter Zyklus
 
 - gescannt: 84
-- handelbar: 23
-- Signale: 0
-- gekauft: 0 (–)
+- handelbar: 8
+- Signale: 1
+- gekauft: 1 (favorite:KXHIGHLAX-26DEC11-B73.5:NO@0.920)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (61)
+- häufigste Ablehnungsgründe: zu wenig Volumen (76)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
