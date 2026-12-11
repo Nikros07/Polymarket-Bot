@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-11 15:27 UTC
+Stand: 2026-12-11 15:54 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-11 15:27 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 61.52 | +23.0 % | 35.40 | 28.47 | 6 | 14 | 78.6 % | 19.4 % | – |
+| momentum | 60.89 | +21.8 % | 35.40 | 28.47 | 6 | 14 | 78.6 % | 19.4 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 47.08 | -5.8 % | 32.36 | 14.60 | 3 | 8 | 87.5 % | 9.5 % | – |
+| favorite | 47.06 | -5.9 % | 32.36 | 14.60 | 3 | 8 | 87.5 % | 9.5 % | – |
 | random_control | 31.36 | -37.3 % | 31.36 | 0.00 | 0 | 9 | 44.4 % | 45.4 % | bis 2026-12-11 |
-| reversion | 16.89 | -66.2 % | 14.16 | 4.50 | 2 | 17 | 17.6 % | 66.4 % | – |
+| reversion | 16.91 | -66.2 % | 14.16 | 4.50 | 2 | 17 | 17.6 % | 66.4 % | – |
 
 ## Offene Positionen
 
@@ -56,21 +56,21 @@ Stand: 2026-12-11 15:27 UTC
 
 - gescannt: 200
 - handelbar: 83
-- Signale: 24
+- Signale: 23
 - gekauft: 0 (–)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (82); zu kurz vor Ende (26); Kategorie-Grenze erreicht (unbekannt) (23); unklare Auflösung (Stichwort) (7); zu wenig Liquidität (2); Preis über Höchstpreis (1)
+- häufigste Ablehnungsgründe: Ende zu weit weg (82); zu kurz vor Ende (27); Kategorie-Grenze erreicht (unbekannt) (23); unklare Auflösung (Stichwort) (6); zu wenig Liquidität (2)
 - Fehler:
-  - Historie 678416: HTTP 410 bei https://clob.polymarket.com/prices-history?market=89576274136595202327975910079635847102293810595609428633134997662847357374694&startTs=1796311506&endTs=1797002706&fidelity=60
-  - Historie 703257: HTTP 410 bei https://clob.polymarket.com/prices-history?market=107505882767731489358349912513945399560393482969656700824895970500493757150417&startTs=1796311506&endTs=1797002706&fidelity=60
-  - Historie 678414: HTTP 410 bei https://clob.polymarket.com/prices-history?market=28161183422242370392388296744035422249088647252796713903067039294971789722479&startTs=1796311506&endTs=1797002706&fidelity=60
-  - Historie 701503: HTTP 410 bei https://clob.polymarket.com/prices-history?market=19830138103155427354579425893303398904208550475895360582465715721785944321950&startTs=1796311506&endTs=1797002706&fidelity=60
-  - Historie 1144471: HTTP 410 bei https://clob.polymarket.com/prices-history?market=112007327373263623178671509828927834172092799802464528122988153704237637965568&startTs=1796311506&endTs=1797002706&fidelity=60
-  - Historie 663583: HTTP 410 bei https://clob.polymarket.com/prices-history?market=10991849228756847439673778874175365458450913336396982752046655649803657501964&startTs=1796311506&endTs=1797002706&fidelity=60
-  - Historie 6364436: HTTP 410 bei https://clob.polymarket.com/prices-history?market=106618226234420575464925687803810655149328378581404930412306724975458754634939&startTs=1796311506&endTs=1797002706&fidelity=60
-  - Historie 559651: HTTP 410 bei https://clob.polymarket.com/prices-history?market=32338220190071351435772801779725302244575775216413325951443816017994629993401&startTs=1796311506&endTs=1797002706&fidelity=60
-  - Historie 1057883: HTTP 410 bei https://clob.polymarket.com/prices-history?market=13433573766910980267981622064090484781359464703732825845886677588040916221533&startTs=1796311506&endTs=1797002706&fidelity=60
-  - Historie 1339768: HTTP 410 bei https://clob.polymarket.com/prices-history?market=4255890554350661695724949176183233033027635903850796430457642328613772591960&startTs=1796311506&endTs=1797002706&fidelity=60
+  - Historie 678416: HTTP 410 bei https://clob.polymarket.com/prices-history?market=89576274136595202327975910079635847102293810595609428633134997662847357374694&startTs=1796313151&endTs=1797004351&fidelity=60
+  - Historie 678414: HTTP 410 bei https://clob.polymarket.com/prices-history?market=28161183422242370392388296744035422249088647252796713903067039294971789722479&startTs=1796313151&endTs=1797004351&fidelity=60
+  - Historie 703257: HTTP 410 bei https://clob.polymarket.com/prices-history?market=107505882767731489358349912513945399560393482969656700824895970500493757150417&startTs=1796313151&endTs=1797004351&fidelity=60
+  - Historie 701503: HTTP 410 bei https://clob.polymarket.com/prices-history?market=19830138103155427354579425893303398904208550475895360582465715721785944321950&startTs=1796313151&endTs=1797004351&fidelity=60
+  - Historie 1144471: HTTP 410 bei https://clob.polymarket.com/prices-history?market=112007327373263623178671509828927834172092799802464528122988153704237637965568&startTs=1796313151&endTs=1797004351&fidelity=60
+  - Historie 663583: HTTP 410 bei https://clob.polymarket.com/prices-history?market=10991849228756847439673778874175365458450913336396982752046655649803657501964&startTs=1796313151&endTs=1797004351&fidelity=60
+  - Historie 6364436: HTTP 410 bei https://clob.polymarket.com/prices-history?market=106618226234420575464925687803810655149328378581404930412306724975458754634939&startTs=1796313151&endTs=1797004351&fidelity=60
+  - Historie 559651: HTTP 410 bei https://clob.polymarket.com/prices-history?market=32338220190071351435772801779725302244575775216413325951443816017994629993401&startTs=1796313151&endTs=1797004351&fidelity=60
+  - Historie 1057883: HTTP 410 bei https://clob.polymarket.com/prices-history?market=13433573766910980267981622064090484781359464703732825845886677588040916221533&startTs=1796313151&endTs=1797004351&fidelity=60
+  - Historie 1339768: HTTP 410 bei https://clob.polymarket.com/prices-history?market=4255890554350661695724949176183233033027635903850796430457642328613772591960&startTs=1796313151&endTs=1797004351&fidelity=60
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
