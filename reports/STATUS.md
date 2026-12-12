@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-12 09:49 UTC
+Stand: 2026-12-12 10:00 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -49,8 +49,8 @@ Stand: 2026-12-12 09:49 UTC
 
 - gescannt: 42
 - handelbar: 3
-- Signale: 1
-- gekauft: 1 (favorite:KXHIGHNY-26DEC12-B50.5:NO@0.960)
+- Signale: 0
+- gekauft: 0 (–)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
 - häufigste Ablehnungsgründe: zu wenig Volumen (39)
