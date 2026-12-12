@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-11 15:54 UTC
+Stand: 2026-12-12 09:48 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-11 15:54 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 60.89 | +21.8 % | 35.40 | 28.47 | 6 | 14 | 78.6 % | 19.4 % | – |
+| momentum | 57.30 | +14.6 % | 35.40 | 28.47 | 6 | 14 | 78.6 % | 20.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 47.06 | -5.9 % | 32.36 | 14.60 | 3 | 8 | 87.5 % | 9.5 % | – |
-| random_control | 31.36 | -37.3 % | 31.36 | 0.00 | 0 | 9 | 44.4 % | 45.4 % | bis 2026-12-11 |
-| reversion | 16.91 | -66.2 % | 14.16 | 4.50 | 2 | 17 | 17.6 % | 66.4 % | – |
+| favorite | 47.09 | -5.8 % | 32.36 | 14.60 | 3 | 8 | 87.5 % | 9.5 % | – |
+| random_control | 31.18 | -37.6 % | 21.33 | 10.03 | 4 | 9 | 44.4 % | 45.7 % | – |
+| reversion | 18.24 | -63.5 % | 14.16 | 4.50 | 2 | 17 | 17.6 % | 66.4 % | – |
 
 ## Offene Positionen
 
@@ -31,6 +31,10 @@ Stand: 2026-12-11 15:54 UTC
 | momentum | Will Satoshi move any Bitcoin in 2026? | YES | 12.52 | 0.450 | 5.70 | 2026-12-05 |
 | reversion | AI bubble burst in 2026? | NO | 6.35 | 0.378 | 2.43 | 2026-11-21 |
 | reversion | Will the average Ornn H100 rental price in December 2026 be above $3.… | YES | 5.39 | 0.380 | 2.07 | 2026-12-02 |
+| random_control | Will THE ONE (1win) Win the PGL Major Singapore 2026? | YES | 36.24 | 0.069 | 2.51 | 2026-12-12 |
+| random_control | Will Bitcoin dip to $35,000 by December 31, 2026? | YES | 25.49 | 0.098 | 2.51 | 2026-12-12 |
+| random_control | Will Nicolás Maduro be the leader of Venezuela end of 2026? | NO | 55.44 | 0.045 | 2.51 | 2026-12-12 |
+| random_control | Will Delcy Rodríguez be the leader of Venezuela end of 2026? | YES | 62.43 | 0.040 | 2.50 | 2026-12-12 |
 
 ## Zuletzt aufgelöst
 
@@ -55,22 +59,22 @@ Stand: 2026-12-11 15:54 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 83
-- Signale: 23
-- gekauft: 0 (–)
+- handelbar: 106
+- Signale: 51
+- gekauft: 4 (random_control:6684998:YES@0.069, random_control:701503:YES@0.098, random_control:1105744:NO@0.045, random_control:1105742:YES@0.040)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (82); zu kurz vor Ende (27); Kategorie-Grenze erreicht (unbekannt) (23); unklare Auflösung (Stichwort) (6); zu wenig Liquidität (2)
+- häufigste Ablehnungsgründe: Ende zu weit weg (74); Kategorie-Grenze erreicht (unbekannt) (32); zu kurz vor Ende (10); Mindestgröße über Obergrenze pro Markt (9); unklare Auflösung (Stichwort) (9); Preis über Höchstpreis (4); Spread zu groß (2); zu wenig Liquidität (1)
 - Fehler:
-  - Historie 678416: HTTP 410 bei https://clob.polymarket.com/prices-history?market=89576274136595202327975910079635847102293810595609428633134997662847357374694&startTs=1796313151&endTs=1797004351&fidelity=60
-  - Historie 678414: HTTP 410 bei https://clob.polymarket.com/prices-history?market=28161183422242370392388296744035422249088647252796713903067039294971789722479&startTs=1796313151&endTs=1797004351&fidelity=60
-  - Historie 703257: HTTP 410 bei https://clob.polymarket.com/prices-history?market=107505882767731489358349912513945399560393482969656700824895970500493757150417&startTs=1796313151&endTs=1797004351&fidelity=60
-  - Historie 701503: HTTP 410 bei https://clob.polymarket.com/prices-history?market=19830138103155427354579425893303398904208550475895360582465715721785944321950&startTs=1796313151&endTs=1797004351&fidelity=60
-  - Historie 1144471: HTTP 410 bei https://clob.polymarket.com/prices-history?market=112007327373263623178671509828927834172092799802464528122988153704237637965568&startTs=1796313151&endTs=1797004351&fidelity=60
-  - Historie 663583: HTTP 410 bei https://clob.polymarket.com/prices-history?market=10991849228756847439673778874175365458450913336396982752046655649803657501964&startTs=1796313151&endTs=1797004351&fidelity=60
-  - Historie 6364436: HTTP 410 bei https://clob.polymarket.com/prices-history?market=106618226234420575464925687803810655149328378581404930412306724975458754634939&startTs=1796313151&endTs=1797004351&fidelity=60
-  - Historie 559651: HTTP 410 bei https://clob.polymarket.com/prices-history?market=32338220190071351435772801779725302244575775216413325951443816017994629993401&startTs=1796313151&endTs=1797004351&fidelity=60
-  - Historie 1057883: HTTP 410 bei https://clob.polymarket.com/prices-history?market=13433573766910980267981622064090484781359464703732825845886677588040916221533&startTs=1796313151&endTs=1797004351&fidelity=60
-  - Historie 1339768: HTTP 410 bei https://clob.polymarket.com/prices-history?market=4255890554350661695724949176183233033027635903850796430457642328613772591960&startTs=1796313151&endTs=1797004351&fidelity=60
+  - Historie 663583: HTTP 410 bei https://clob.polymarket.com/prices-history?market=10991849228756847439673778874175365458450913336396982752046655649803657501964&startTs=1796377564&endTs=1797068764&fidelity=60
+  - Historie 703257: HTTP 410 bei https://clob.polymarket.com/prices-history?market=107505882767731489358349912513945399560393482969656700824895970500493757150417&startTs=1796377564&endTs=1797068764&fidelity=60
+  - Historie 6364436: HTTP 410 bei https://clob.polymarket.com/prices-history?market=106618226234420575464925687803810655149328378581404930412306724975458754634939&startTs=1796377564&endTs=1797068764&fidelity=60
+  - Historie 6684984: HTTP 410 bei https://clob.polymarket.com/prices-history?market=21449974998058969470633012519434032326778555080921351600243940089382423955930&startTs=1796377564&endTs=1797068764&fidelity=60
+  - Historie 7393476: HTTP 410 bei https://clob.polymarket.com/prices-history?market=60334728322755728651948753466407142412171531973247759248865420413821215288990&startTs=1796377564&endTs=1797068764&fidelity=60
+  - Historie 1144471: HTTP 410 bei https://clob.polymarket.com/prices-history?market=112007327373263623178671509828927834172092799802464528122988153704237637965568&startTs=1796377564&endTs=1797068764&fidelity=60
+  - Historie 678416: HTTP 410 bei https://clob.polymarket.com/prices-history?market=89576274136595202327975910079635847102293810595609428633134997662847357374694&startTs=1796377564&endTs=1797068764&fidelity=60
+  - Historie 666861: HTTP 410 bei https://clob.polymarket.com/prices-history?market=59252515735652674747158950210016502214756531287333895140318848923768750410355&startTs=1796377564&endTs=1797068764&fidelity=60
+  - Historie 3399468: HTTP 410 bei https://clob.polymarket.com/prices-history?market=34732988886981510167874389845708832808627284379840131351229635795767825787404&startTs=1796377564&endTs=1797068764&fidelity=60
+  - Historie 6684998: HTTP 410 bei https://clob.polymarket.com/prices-history?market=102750932466990599935890454091674237425620694744418175396539312092543163117586&startTs=1796377564&endTs=1797068764&fidelity=60
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
