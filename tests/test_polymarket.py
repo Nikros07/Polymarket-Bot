@@ -281,28 +281,136 @@ def test_book_malformed_level_raises_data_error():
 
 # ── PolymarketClient: price history ────────────────────────────────────────
 
+HIST = "v2/prices-history"
+T0 = 1697875200
+
+
+def history_server(series: Dict[str, List[tuple]]):
+    """Fake der Data-API v2: liefert Punkte im Fenster [start, end) als eine Seite."""
+    def handler(p: dict) -> dict:
+        rows = [{"timestamp": t, "price": price, "resolution_seconds": p["bucket_seconds"]}
+                for t, price in series[p["token_id"]] if p["start"] <= t < p["end"]]
+        return {"data": rows, "pagination": {"limit": p["limit"], "offset": 0,
+                                             "has_more": False, "next_cursor": None}}
+    return handler
+
+
+def _history_client(route: Any):
+    data = FakeHttp({HIST: route})
+    return PolymarketClient(gamma=FakeHttp({}), clob=FakeHttp({}), data=data), data
+
+
 def test_price_history_filters_and_sorts():
     m = parse_market(load("markets_open.json")[0])
-    clob = FakeHttp({"prices-history": load("prices_history.json")})
-    client = PolymarketClient(gamma=FakeHttp({}), clob=clob)
-    pts = client.price_history(m, 1, 2, fidelity=60)
+    client, data = _history_client(load("prices_history.json"))
+    pts = client.price_history(m, T0, T0 + 300, fidelity=60)
     assert pts == [
-        PricePoint(1697875200, 0.52),
-        PricePoint(1697875260, 0.55),
-        PricePoint(1697875440, 0.0),
-        PricePoint(1697875500, 1.0),
+        PricePoint(T0, 0.52),
+        PricePoint(T0 + 60, 0.55),
+        PricePoint(T0 + 240, 0.0),       # ISO-Zeitstempel, Preis als String
+        PricePoint(T0 + 300, 1.0),       # Ende ist inklusiv
     ]
-    assert clob.calls == [("prices-history", {
-        "market": m.yes_token_id, "startTs": 1, "endTs": 2, "fidelity": 60})]
+    assert data.calls == [(HIST, {"token_id": m.yes_token_id, "start": T0, "end": T0 + 301,
+                                  "bucket_seconds": 1800, "limit": 10000})]
+
+
+def test_price_history_does_not_use_clob():
+    m = parse_market(load("markets_open.json")[0])
+    clob = FakeHttp({})
+    data = FakeHttp({HIST: load("prices_history.json")})
+    PolymarketClient(gamma=FakeHttp({}), clob=clob, data=data).price_history(m, T0, T0 + 300)
+    assert clob.calls == []
+
+
+def test_price_history_drops_points_outside_window_and_duplicates():
+    m = parse_market(load("markets_open.json")[0])
+    rows = [{"timestamp": T0 - 60, "price": 0.1}, {"timestamp": T0, "price": 0.2},
+            {"timestamp": T0, "price": 0.3}, {"timestamp": T0 + 120, "price": 0.4}]
+    client, _ = _history_client({"data": rows, "pagination": {"has_more": False}})
+    assert client.price_history(m, T0, T0 + 60) == [PricePoint(T0, 0.3)]
 
 
 def test_price_history_without_yes_token_raises_data_error():
     m = dataclasses.replace(parse_market(load("markets_open.json")[0]), yes_token_id="")
-    clob = FakeHttp({"prices-history": load("prices_history.json")})
-    client = PolymarketClient(gamma=FakeHttp({}), clob=clob)
+    client, data = _history_client(load("prices_history.json"))
     with pytest.raises(DataError):
         client.price_history(m, 1, 2)
-    assert clob.calls == []
+    assert data.calls == []
+
+
+def test_price_history_splits_long_range_into_15_day_windows():
+    m = parse_market(load("markets_open.json")[0])
+    start, end = T0, T0 + 40 * DAY
+    series = {m.yes_token_id: [(start + i * DAY, 0.5) for i in range(41)]}
+    client, data = _history_client(history_server(series))
+    pts = client.price_history(m, start, end, fidelity=720)
+    assert [pt.t for pt in pts] == [start + i * DAY for i in range(41)]
+    windows = [(p["start"], p["end"]) for _, p in data.calls]
+    assert windows[0][0] == start and windows[-1][1] == end + 1
+    assert all(b - a <= 15 * DAY for a, b in windows)
+    assert all(windows[i][1] == windows[i + 1][0] for i in range(len(windows) - 1))
+    assert len(windows) == 3
+    assert {p["bucket_seconds"] for _, p in data.calls} == {43200}
+
+
+def test_price_history_start_zero_becomes_one():
+    m = parse_market(load("markets_open.json")[0])
+    client, data = _history_client({"data": [], "pagination": {"has_more": False}})
+    assert client.price_history(m, 0, 100) == []
+    assert data.calls[0][1]["start"] == 1
+
+
+def test_price_history_follows_cursor_pages():
+    m = parse_market(load("markets_open.json")[0])
+    pages = {
+        None: {"data": [{"timestamp": T0, "price": 0.4}],
+               "pagination": {"has_more": True, "next_cursor": "c1"}},
+        "c1": {"data": [{"timestamp": T0 + 60, "price": 0.6}],
+               "pagination": {"has_more": False, "next_cursor": None}},
+    }
+    client, data = _history_client(lambda p: pages[p.get("cursor")])
+    pts = client.price_history(m, T0, T0 + 60)
+    assert pts == [PricePoint(T0, 0.4), PricePoint(T0 + 60, 0.6)]
+    assert [p.get("cursor") for _, p in data.calls] == [None, "c1"]
+    assert data.calls[1][1]["start"] == T0
+
+
+@pytest.mark.parametrize("pagination", [
+    {"has_more": True, "next_cursor": "same"},     # Cursor wiederholt sich
+    {"has_more": True, "next_cursor": None},       # mehr Seiten, aber kein Cursor
+])
+def test_price_history_broken_pagination_raises(pagination):
+    m = parse_market(load("markets_open.json")[0])
+    client, data = _history_client({"data": [], "pagination": pagination})
+    with pytest.raises(DataError):
+        client.price_history(m, T0, T0 + 60)
+    assert len(data.calls) <= 2
+
+
+@pytest.mark.parametrize("resp", [
+    {"history": []},                                   # altes CLOB-Format
+    {"data": None},
+    [],
+    {"data": [{"timestamp": T0}]},                     # Preis fehlt
+    {"data": [{"timestamp": "gestern", "price": 0.5}]},
+    {"data": [{"timestamp": True, "price": 0.5}]},
+])
+def test_price_history_malformed_response_raises(resp):
+    m = parse_market(load("markets_open.json")[0])
+    client, _ = _history_client(resp)
+    with pytest.raises(DataError):
+        client.price_history(m, T0, T0 + 60)
+
+
+@pytest.mark.parametrize("fidelity,bucket", [
+    (0, 60), (1, 60), (4, 60), (5, 300), (60, 1800), (180, 10800),
+    (720, 43200), (1440, 43200),
+])
+def test_price_history_bucket_mapping(fidelity, bucket):
+    m = parse_market(load("markets_open.json")[0])
+    client, data = _history_client({"data": [], "pagination": {"has_more": False}})
+    client.price_history(m, T0, T0 + 60, fidelity=fidelity)
+    assert data.calls[0][1]["bucket_seconds"] == bucket
 
 
 # ── PolymarketClient: resolved markets ─────────────────────────────────────
@@ -310,8 +418,9 @@ def test_price_history_without_yes_token_raises_data_error():
 def _resolved_client():
     gamma = FakeHttp({"markets": paged(load("markets_resolved.json"))})
     hist = load("prices_resolved.json")
-    clob = FakeHttp({"prices-history": lambda p: hist[p["market"]]})
-    return PolymarketClient(gamma=gamma, clob=clob), gamma, clob
+    series = {tok: [(row["t"], row["p"]) for row in v["history"]] for tok, v in hist.items()}
+    data = FakeHttp({HIST: history_server(series)})
+    return PolymarketClient(gamma=gamma, clob=FakeHttp({}), data=data), gamma, data
 
 
 def test_resolved_markets_filters_by_outcome_and_volume():
@@ -326,16 +435,22 @@ def test_resolved_markets_filters_by_outcome_and_volume():
 
 
 def test_resolved_markets_history_window():
-    client, _, clob = _resolved_client()
+    client, _, data = _resolved_client()
     client.resolved_markets(limit=10)
-    calls = {p["market"]: p for _, p in clob.calls}
-    # 2001: Start = createdAt, Ende = closedTime + 1 Tag
-    assert calls["2001-yes"] == {"market": "2001-yes", "startTs": ts(2024, 1, 1),
-                                 "endTs": ts(2024, 3, 31) + 12 * 3600 + DAY, "fidelity": 720}
+    by_token: Dict[str, List[dict]] = {}
+    for _, p in data.calls:
+        by_token.setdefault(p["token_id"], []).append(p)
+
+    def span(token: str) -> tuple:
+        calls = by_token[token]
+        assert {p["bucket_seconds"] for p in calls} == {43200}   # fidelity 720 min
+        return calls[0]["start"], calls[-1]["end"]
+
+    # 2001: Start = createdAt, Ende = closedTime + 1 Tag (API-Ende exklusiv -> +1)
+    assert span("2001-yes") == (ts(2024, 1, 1), ts(2024, 3, 31) + 12 * 3600 + DAY + 1)
     # 2002: ohne createdAt/startDate -> Start = endDate - 90 Tage; Ende = endDate + 1 Tag
     end_2002 = ts(2024, 4, 30)
-    assert calls["2002-yes"]["startTs"] == end_2002 - 90 * DAY
-    assert calls["2002-yes"]["endTs"] == end_2002 + DAY
+    assert span("2002-yes") == (end_2002 - 90 * DAY, end_2002 + DAY + 1)
 
 
 def test_resolved_markets_respects_limit():

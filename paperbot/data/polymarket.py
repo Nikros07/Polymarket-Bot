@@ -1,8 +1,11 @@
 """
 Polymarket-Datenquelle (öffentlich, nur lesend).
 
-Gamma-API liefert Märkte, CLOB-API liefert Preishistorie und Orderbücher.
+Gamma-API liefert Märkte, Data-API v2 liefert Preishistorie, CLOB-API Orderbücher.
 Keine Orders, keine Signaturen, keine Schlüssel.
+
+Seit 2026-12-11 antwortet CLOB `prices-history` mit 410 Gone; Ersatz ist
+`GET data-api.polymarket.com/v2/prices-history` (Fenster ≤ 15 Tage, Cursor-Seiten).
 """
 from __future__ import annotations
 
@@ -17,11 +20,39 @@ from paperbot.models import Book, BookLevel, Market, PricePoint
 
 GAMMA_URL = "https://gamma-api.polymarket.com"
 CLOB_URL = "https://clob.polymarket.com"
+DATA_URL = "https://data-api.polymarket.com"
 
 DAY = 86400
 HISTORY_LOOKBACK_S = 90 * DAY   # Fallback-Startfenster, wenn createdAt und startDate fehlen
 RESOLVED_HIGH = 0.99            # letzter Preis >= 0.99 nach Schließung -> YES gewonnen
 RESOLVED_LOW = 0.01             # letzter Preis <= 0.01 nach Schließung -> NO gewonnen
+
+# Data-API v2 /prices-history
+HISTORY_PATH = "v2/prices-history"
+MAX_WINDOW_S = 15 * DAY         # explizite start/end-Fenster sind auf 15 Tage begrenzt
+ALIGNED_BUCKETS_S = (60, 300, 1800, 10800, 43200)   # Raster, die die API direkt speichert
+PAGE_LIMIT = 10_000             # Höchstwert der API pro Seite
+MAX_PAGES_PER_WINDOW = 50       # Schutz gegen Endlos-Paginierung
+
+
+def _bucket_seconds(fidelity_min: int) -> int:
+    """Gewünschte Auflösung (Minuten) -> größtes gespeichertes Raster, das nicht gröber ist."""
+    wanted = max(60, int(fidelity_min) * 60)
+    return max(b for b in ALIGNED_BUCKETS_S if b <= wanted)
+
+
+def _history_ts(value: Any) -> int:
+    """Zeitstempel einer Data-API-Zeile: Unix-Sekunden (Zahl oder Ziffern-String) oder ISO."""
+    if isinstance(value, bool):
+        raise ValueError("Zeitstempel ungültig")
+    if isinstance(value, (int, float)):
+        return int(value)
+    if isinstance(value, str) and value.strip().lstrip("-").isdigit():
+        return int(value.strip())
+    ts = _parse_ts(value)
+    if ts is None:
+        raise ValueError("Zeitstempel fehlt")
+    return ts
 
 
 def _as_list(value: Any) -> list:
@@ -145,15 +176,18 @@ def _levels(rows: Any) -> List[BookLevel]:
 class PolymarketClient:
     source = "polymarket"
 
-    def __init__(self, gamma: Any = None, clob: Any = None) -> None:
-        if gamma is None or clob is None:
+    def __init__(self, gamma: Any = None, clob: Any = None, data: Any = None) -> None:
+        if gamma is None or clob is None or data is None:
             from paperbot.data.http import HttpClient  # lazy: Tests injizieren Fakes
         if gamma is None:
             gamma = HttpClient(GAMMA_URL)
         if clob is None:
             clob = HttpClient(CLOB_URL, min_interval_s=0.7)
+        if data is None:
+            data = HttpClient(DATA_URL, min_interval_s=0.7)
         self.gamma = gamma
         self.clob = clob
+        self.data = data
         self.skipped = 0
 
     @staticmethod
@@ -202,26 +236,50 @@ class PolymarketClient:
 
     def price_history(self, market: Market, start_ts: int, end_ts: int,
                       fidelity: int = 60) -> List[PricePoint]:
+        """YES-Kurs in [start_ts, end_ts] (beide inklusiv), aufsteigend sortiert.
+
+        fidelity ist die gewünschte Auflösung in Minuten (wie früher bei CLOB);
+        die Data-API v2 bekommt das passende gespeicherte Raster als bucket_seconds.
+        Das Zeitfenster wird in Stücke ≤ 15 Tage zerlegt, jedes Stück seitenweise geholt.
+        """
         if not market.yes_token_id:
             raise DataError(f"kein YES-Token für Markt {market.market_id}")
-        resp = self.clob.get_json("prices-history", params={
-            "market": market.yes_token_id,
-            "startTs": start_ts,
-            "endTs": end_ts,
-            "fidelity": fidelity,
-        })
-        if not isinstance(resp, dict) or not isinstance(resp.get("history", []), list):
-            raise DataError("prices-history: unerwartete Antwort")
-        points: List[PricePoint] = []
-        for item in resp.get("history", []):
-            try:
-                t, p = int(item["t"]), float(item["p"])
-            except (KeyError, TypeError, ValueError) as exc:
-                raise DataError(f"ungültiger Preispunkt: {item!r}") from exc
-            if 0.0 <= p <= 1.0:
-                points.append(PricePoint(t, p))
-        points.sort(key=lambda pt: pt.t)
-        return points
+        bucket = _bucket_seconds(fidelity)
+        lo = max(1, int(start_ts))          # start=0 lehnt die API mit 400 ab
+        hi = int(end_ts) + 1                # API-Ende ist exklusiv
+        by_ts: dict = {}
+        while lo < hi:
+            win_end = min(hi, lo + MAX_WINDOW_S)
+            for item in self._history_window(market.yes_token_id, lo, win_end, bucket):
+                try:
+                    t, p = _history_ts(item["timestamp"]), float(item["price"])
+                except (KeyError, TypeError, ValueError) as exc:
+                    raise DataError(f"ungültiger Preispunkt: {item!r}") from exc
+                if 0.0 <= p <= 1.0 and start_ts <= t <= end_ts:
+                    by_ts[t] = p
+            lo = win_end
+        return [PricePoint(t, by_ts[t]) for t in sorted(by_ts)]
+
+    def _history_window(self, token: str, start: int, end: int, bucket: int) -> List[Any]:
+        """Alle Zeilen eines Fensters (≤ 15 Tage), Cursor-Seiten zusammengefügt."""
+        rows: List[Any] = []
+        params = {"token_id": token, "start": start, "end": end,
+                  "bucket_seconds": bucket, "limit": PAGE_LIMIT}
+        seen = set()
+        for _ in range(MAX_PAGES_PER_WINDOW):
+            resp = self.data.get_json(HISTORY_PATH, params=params)
+            if not isinstance(resp, dict) or not isinstance(resp.get("data"), list):
+                raise DataError("prices-history: unerwartete Antwort")
+            rows.extend(resp["data"])
+            page = resp.get("pagination")
+            if not isinstance(page, dict) or not page.get("has_more"):
+                return rows
+            cursor = page.get("next_cursor")
+            if not cursor or cursor in seen:
+                raise DataError("prices-history: Paginierung ohne neuen Cursor")
+            seen.add(cursor)
+            params = {**params, "cursor": cursor}
+        raise DataError("prices-history: zu viele Seiten")
 
     def book(self, market: Market, side: str) -> Optional[Book]:
         token = market.token_for(side)

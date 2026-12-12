@@ -1,10 +1,11 @@
 {
-  "history": [
-    {"t": 1697875260, "p": 0.55},
-    {"t": 1697875200, "p": 0.52},
-    {"t": 1697875320, "p": 1.2},
-    {"t": 1697875380, "p": -0.1},
-    {"t": 1697875440, "p": 0.0},
-    {"t": 1697875500, "p": 1.0}
-  ]
+  "data": [
+    {"timestamp": 1697875260, "price": 0.55, "resolution_seconds": 60},
+    {"timestamp": 1697875200, "price": 0.52, "resolution_seconds": 60},
+    {"timestamp": 1697875320, "price": 1.2, "resolution_seconds": 60},
+    {"timestamp": "1697875380", "price": -0.1, "resolution_seconds": 60},
+    {"timestamp": "2023-10-21T08:04:00Z", "price": "0.0", "resolution_seconds": 60},
+    {"timestamp": 1697875500, "price": 1.0, "resolution_seconds": 0}
+  ],
+  "pagination": {"limit": 10000, "offset": 0, "has_more": false, "next_cursor": null}
 }
