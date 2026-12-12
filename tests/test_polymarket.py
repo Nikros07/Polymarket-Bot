@@ -285,11 +285,30 @@ HIST = "v2/prices-history"
 T0 = 1697875200
 
 
-def history_server(series: Dict[str, List[tuple]]):
-    """Fake der Data-API v2: liefert Punkte im Fenster [start, end) als eine Seite."""
+def history_server(series: Dict[str, List[tuple]], settlement: Dict[str, float] = None):
+    """Fake der Data-API v2: liefert Punkte im Fenster [start, end) oder per interval=max.
+
+    ``settlement`` bildet den Abrechnungspunkt aufgelöster Märkte nach, wie ihn die Doku
+    beschreibt: eine Bucket-Kante hinter der letzten Zeile, bei explizitem Fenster auf
+    dessen Ende geklemmt, ``resolution_seconds`` 0, Preis = Auszahlung.
+    """
+    settlement = settlement or {}
+
     def handler(p: dict) -> dict:
+        assert ("interval" in p) != ("start" in p or "end" in p), "genau eine Fensterform"
+        pts = series[p["token_id"]]
+        if p.get("interval") == "max":
+            rows_in = list(pts)
+        else:
+            rows_in = [(t, price) for t, price in pts if p["start"] <= t < p["end"]]
         rows = [{"timestamp": t, "price": price, "resolution_seconds": p["bucket_seconds"]}
-                for t, price in series[p["token_id"]] if p["start"] <= t < p["end"]]
+                for t, price in rows_in]
+        if p["token_id"] in settlement and pts:
+            t_settle = max(t for t, _ in pts) + p["bucket_seconds"]
+            if "end" in p:
+                t_settle = min(t_settle, p["end"] - 1)
+            rows.append({"timestamp": t_settle, "price": settlement[p["token_id"]],
+                         "resolution_seconds": 0})
         return {"data": rows, "pagination": {"limit": p["limit"], "offset": 0,
                                              "has_more": False, "next_cursor": None}}
     return handler
@@ -338,19 +357,52 @@ def test_price_history_without_yes_token_raises_data_error():
     assert data.calls == []
 
 
-def test_price_history_splits_long_range_into_15_day_windows():
+def test_price_history_long_range_uses_single_interval_max_request():
     m = parse_market(load("markets_open.json")[0])
     start, end = T0, T0 + 40 * DAY
-    series = {m.yes_token_id: [(start + i * DAY, 0.5) for i in range(41)]}
+    # Serie reicht vor und hinter das gewünschte Fenster: der Client muss selbst kürzen.
+    series = {m.yes_token_id: [(start + i * DAY, 0.5) for i in range(-5, 46)]}
     client, data = _history_client(history_server(series))
     pts = client.price_history(m, start, end, fidelity=720)
     assert [pt.t for pt in pts] == [start + i * DAY for i in range(41)]
-    windows = [(p["start"], p["end"]) for _, p in data.calls]
-    assert windows[0][0] == start and windows[-1][1] == end + 1
-    assert all(b - a <= 15 * DAY for a, b in windows)
-    assert all(windows[i][1] == windows[i + 1][0] for i in range(len(windows) - 1))
-    assert len(windows) == 3
-    assert {p["bucket_seconds"] for _, p in data.calls} == {43200}
+    assert data.calls == [(HIST, {"token_id": m.yes_token_id, "interval": "max",
+                                  "bucket_seconds": 43200, "limit": 10000})]
+
+
+def test_price_history_preset_bucket_has_floor():
+    """interval=max verlangt grobe Buckets; feine fidelity wird auf 1800 s angehoben."""
+    m = parse_market(load("markets_open.json")[0])
+    client, data = _history_client({"data": [], "pagination": {"has_more": False}})
+    client.price_history(m, T0, T0 + 20 * DAY, fidelity=1)
+    assert data.calls[0][1]["bucket_seconds"] == 1800
+
+
+def test_price_history_exactly_15_days_uses_explicit_window():
+    m = parse_market(load("markets_open.json")[0])
+    client, data = _history_client({"data": [], "pagination": {"has_more": False}})
+    client.price_history(m, T0, T0 + 15 * DAY - 1)
+    assert "interval" not in data.calls[0][1]
+    assert data.calls[0][1]["end"] - data.calls[0][1]["start"] == 15 * DAY
+
+
+@pytest.mark.parametrize("span_days", [5, 40])   # explizites Fenster und interval=max
+def test_price_history_never_returns_settlement_point(span_days):
+    """Kein Blick in die Zukunft: der Abrechnungspunkt (Preis = Auszahlung) fliegt raus."""
+    m = parse_market(load("markets_open.json")[0])
+    start, end = T0, T0 + span_days * DAY
+    # Markt läuft über das abgefragte Fenster hinaus und wird später mit JA (1.0) aufgelöst.
+    series = {m.yes_token_id: [(start + i * 3600, 0.4) for i in range(24 * (span_days + 3))]}
+    client, _ = _history_client(history_server(series, settlement={m.yes_token_id: 1.0}))
+    pts = client.price_history(m, start, end, fidelity=60)
+    assert pts and all(pt.p == 0.4 for pt in pts)
+    assert all(start <= pt.t <= end for pt in pts)
+
+
+def test_price_history_empty_range_makes_no_request():
+    m = parse_market(load("markets_open.json")[0])
+    client, data = _history_client({"data": [], "pagination": {"has_more": False}})
+    assert client.price_history(m, T0, T0 - 10) == []
+    assert data.calls == []
 
 
 def test_price_history_start_zero_becomes_one():
@@ -437,20 +489,25 @@ def test_resolved_markets_filters_by_outcome_and_volume():
 def test_resolved_markets_history_window():
     client, _, data = _resolved_client()
     client.resolved_markets(limit=10)
-    by_token: Dict[str, List[dict]] = {}
-    for _, p in data.calls:
-        by_token.setdefault(p["token_id"], []).append(p)
+    # Beide Märkte laufen > 15 Tage: genau eine interval=max-Abfrage je Token, 12-h-Buckets.
+    long_calls = [p for _, p in data.calls if p["token_id"] in ("2001-yes", "2002-yes")]
+    assert sorted(p["token_id"] for p in long_calls) == ["2001-yes", "2002-yes"]
+    for p in long_calls:
+        assert p["interval"] == "max" and p["bucket_seconds"] == 43200   # fidelity 720 min
+        assert "start" not in p and "end" not in p
 
-    def span(token: str) -> tuple:
-        calls = by_token[token]
-        assert {p["bucket_seconds"] for p in calls} == {43200}   # fidelity 720 min
-        return calls[0]["start"], calls[-1]["end"]
 
-    # 2001: Start = createdAt, Ende = closedTime + 1 Tag (API-Ende exklusiv -> +1)
-    assert span("2001-yes") == (ts(2024, 1, 1), ts(2024, 3, 31) + 12 * 3600 + DAY + 1)
-    # 2002: ohne createdAt/startDate -> Start = endDate - 90 Tage; Ende = endDate + 1 Tag
-    end_2002 = ts(2024, 4, 30)
-    assert span("2002-yes") == (end_2002 - 90 * DAY, end_2002 + DAY + 1)
+def test_resolved_markets_history_is_cut_to_market_window():
+    """Das Fenster (createdAt bzw. endDate − 90 Tage bis Ende + 1 Tag) kürzt der Client selbst."""
+    client, _, _ = _resolved_client()
+    hist = load("prices_resolved.json")
+    windows = {"2001": (ts(2024, 1, 1), ts(2024, 3, 31) + 12 * 3600 + DAY),
+               "2002": (ts(2024, 4, 30) - 90 * DAY, ts(2024, 4, 30) + DAY)}
+    for m, pts in client.resolved_markets(limit=10):
+        lo, hi = windows[m.market_id]
+        expected = sorted(r["t"] for r in hist[m.yes_token_id]["history"]
+                          if lo <= r["t"] <= hi and 0 <= r["p"] <= 1)
+        assert [pt.t for pt in pts] == expected
 
 
 def test_resolved_markets_respects_limit():

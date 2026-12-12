@@ -5,7 +5,7 @@ Gamma-API liefert Märkte, Data-API v2 liefert Preishistorie, CLOB-API Orderbüc
 Keine Orders, keine Signaturen, keine Schlüssel.
 
 Seit 2026-12-11 antwortet CLOB `prices-history` mit 410 Gone; Ersatz ist
-`GET data-api.polymarket.com/v2/prices-history` (Fenster ≤ 15 Tage, Cursor-Seiten).
+`GET data-api.polymarket.com/v2/prices-history` (≤ 15 Tage per start/end, länger per interval=max).
 """
 from __future__ import annotations
 
@@ -31,8 +31,20 @@ RESOLVED_LOW = 0.01             # letzter Preis <= 0.01 nach Schließung -> NO g
 HISTORY_PATH = "v2/prices-history"
 MAX_WINDOW_S = 15 * DAY         # explizite start/end-Fenster sind auf 15 Tage begrenzt
 ALIGNED_BUCKETS_S = (60, 300, 1800, 10800, 43200)   # Raster, die die API direkt speichert
+MIN_PRESET_BUCKET_S = 1800      # interval=max erlaubt erst ab 600 s; nächstes gespeichertes Raster
 PAGE_LIMIT = 10_000             # Höchstwert der API pro Seite
-MAX_PAGES_PER_WINDOW = 50       # Schutz gegen Endlos-Paginierung
+MAX_PAGES = 50       # Schutz gegen Endlos-Paginierung
+
+
+def _is_settlement(item: Any) -> bool:
+    """Abrechnungspunkt eines aufgelösten Markts (resolution_seconds == 0)."""
+    rs = item.get("resolution_seconds") if isinstance(item, dict) else None
+    if rs is None or isinstance(rs, bool):
+        return False
+    try:
+        return float(rs) == 0.0
+    except (TypeError, ValueError):
+        return False
 
 
 def _bucket_seconds(fidelity_min: int) -> int:
@@ -240,33 +252,44 @@ class PolymarketClient:
 
         fidelity ist die gewünschte Auflösung in Minuten (wie früher bei CLOB);
         die Data-API v2 bekommt das passende gespeicherte Raster als bucket_seconds.
-        Das Zeitfenster wird in Stücke ≤ 15 Tage zerlegt, jedes Stück seitenweise geholt.
+        Bis 15 Tage: ein explizites start/end-Fenster. Länger: interval=max (der
+        Langstrecken-Weg der API, eine Abfrage statt vieler Stücke), danach gefiltert.
+
+        Kein Blick in die Zukunft: Den Abrechnungspunkt aufgelöster Märkte
+        (resolution_seconds == 0, Preis = Auszahlung 0/1) verwirft der Client immer.
+        Die API klemmt ihn sonst ans Ende eines expliziten Fensters, also womöglich
+        vor die echte Auflösung. Den Ausgang liefert Gamma (Market.outcome).
         """
         if not market.yes_token_id:
             raise DataError(f"kein YES-Token für Markt {market.market_id}")
         bucket = _bucket_seconds(fidelity)
         lo = max(1, int(start_ts))          # start=0 lehnt die API mit 400 ab
         hi = int(end_ts) + 1                # API-Ende ist exklusiv
+        if hi <= lo:
+            return []
+        if hi - lo <= MAX_WINDOW_S:
+            params = {"token_id": market.yes_token_id, "start": lo, "end": hi,
+                      "bucket_seconds": bucket, "limit": PAGE_LIMIT}
+        else:
+            params = {"token_id": market.yes_token_id, "interval": "max",
+                      "bucket_seconds": max(bucket, MIN_PRESET_BUCKET_S), "limit": PAGE_LIMIT}
         by_ts: dict = {}
-        while lo < hi:
-            win_end = min(hi, lo + MAX_WINDOW_S)
-            for item in self._history_window(market.yes_token_id, lo, win_end, bucket):
-                try:
-                    t, p = _history_ts(item["timestamp"]), float(item["price"])
-                except (KeyError, TypeError, ValueError) as exc:
-                    raise DataError(f"ungültiger Preispunkt: {item!r}") from exc
-                if 0.0 <= p <= 1.0 and start_ts <= t <= end_ts:
-                    by_ts[t] = p
-            lo = win_end
+        for item in self._history_pages(params):
+            try:
+                t, p = _history_ts(item["timestamp"]), float(item["price"])
+            except (KeyError, TypeError, ValueError) as exc:
+                raise DataError(f"ungültiger Preispunkt: {item!r}") from exc
+            if _is_settlement(item):
+                continue
+            if 0.0 <= p <= 1.0 and lo <= t < hi:
+                by_ts[t] = p
         return [PricePoint(t, by_ts[t]) for t in sorted(by_ts)]
 
-    def _history_window(self, token: str, start: int, end: int, bucket: int) -> List[Any]:
-        """Alle Zeilen eines Fensters (≤ 15 Tage), Cursor-Seiten zusammengefügt."""
+    def _history_pages(self, params: dict) -> List[Any]:
+        """Alle Zeilen einer Abfrage, Cursor-Seiten zusammengefügt."""
         rows: List[Any] = []
-        params = {"token_id": token, "start": start, "end": end,
-                  "bucket_seconds": bucket, "limit": PAGE_LIMIT}
         seen = set()
-        for _ in range(MAX_PAGES_PER_WINDOW):
+        for _ in range(MAX_PAGES):
             resp = self.data.get_json(HISTORY_PATH, params=params)
             if not isinstance(resp, dict) or not isinstance(resp.get("data"), list):
                 raise DataError("prices-history: unerwartete Antwort")
