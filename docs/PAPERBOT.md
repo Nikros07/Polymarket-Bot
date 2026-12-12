@@ -29,6 +29,13 @@ Notaus: `PAPERBOT_ENABLED=false`. Alle Einstellungen in `paperbot/config.py`,
 2. **Scannen:** bis zu 200 aktive Märkte. Filter: Volumen, Liquidität, Ende in
    6 Stunden bis 45 Tagen, keine Stichworte für strittige Auflösungen (z. B.
    „say“, „mention“, „suit“).
+   Für Strategien mit Historie (momentum, reversion) kommt der
+   Kursverlauf der letzten 8 Tage dazu. Polymarket: seit 12.12.2026 über die
+   Data-API v2 (`data-api.polymarket.com/v2/prices-history`), die alte
+   CLOB-Route `/prices-history` antwortet mit 410 Gone. Scheitern drei Abrufe
+   in Folge, fragt der Lauf keine Historie mehr ab und meldet einmal, wie viele
+   Märkte ohne Historie blieben; diese beiden kaufen dann nichts. calibration
+   und favorite nutzen nur den aktuellen Preis und laufen normal weiter.
 3. **Strategie-Turnier:** Jede Strategie hat ein eigenes Konto mit 50 €
    Papiergeld. Eine Zufallskontrolle kauft zu denselben Zeitpunkten wie die
    Favoriten-Strategie, wählt die Seite aber per Münzwurf.

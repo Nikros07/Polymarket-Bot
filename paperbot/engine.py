@@ -34,6 +34,9 @@ from paperbot.strategies.base import Strategy
 from paperbot.view import DAY, MarketInfo, MarketView
 
 POLYMARKET_SETTLE_GRACE = 7 * DAY
+# Nach so vielen Historien-Fehlern in Folge fragt der Lauf keine Historie mehr ab: Ist die
+# Schnittstelle weg (z. B. 410 Gone), kosten weitere Abrufe nur Zeit und fluten den Bericht.
+HISTORY_MAX_FAILS = 3
 
 
 @dataclass
@@ -178,6 +181,7 @@ def run_cycle(client: MarketDataClient, cfg: BotConfig, now_ts: Optional[int] = 
             report.paused.append(led.strategy)
 
     need_history = any(s.needs_history for s in strategies)
+    history_fails, history_skipped = 0, 0
     arb_found: List[ArbOpportunity] = []
     for m in markets:
         why = eligible(m, now, cfg)
@@ -188,10 +192,14 @@ def run_cycle(client: MarketDataClient, cfg: BotConfig, now_ts: Optional[int] = 
         for led in ledgers.values():
             led.mark(m.market_id, m.last_price)
         history = [PricePoint(now, float(m.last_price), m.yes_bid, m.yes_ask)]
-        if need_history:
+        if need_history and history_fails >= HISTORY_MAX_FAILS:
+            history_skipped += 1           # Schalter offen: Strategien mit Historie setzen aus
+        elif need_history:
             try:
                 history = client.price_history(m, now - 8 * DAY, now) + history
+                history_fails = 0
             except DataError as exc:
+                history_fails += 1
                 report.errors.append(f"Historie {m.market_id}: {exc}")
         view = MarketView(MarketInfo.from_market(m, live=True), history, now)
         books: Dict[str, object] = {}
@@ -213,6 +221,9 @@ def run_cycle(client: MarketDataClient, cfg: BotConfig, now_ts: Optional[int] = 
         if cfg.arb_scan and report.arb_checked < cfg.arb_max_markets:
             _scan_arbitrage(client, cfg, fee, m, books, now, report, arb_found)
 
+    if history_skipped:
+        report.errors.append(f"Historie: nach {HISTORY_MAX_FAILS} Fehlern in Folge für diesen Lauf "
+                             f"ausgesetzt, {history_skipped} Märkte ohne Historie")
     for led in ledgers.values():
         led.snapshot(now)
     store.save(ledgers, meta={"last_cycle": report.as_dict()})

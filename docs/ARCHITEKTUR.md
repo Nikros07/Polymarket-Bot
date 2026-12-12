@@ -81,6 +81,8 @@ flowchart LR
 | Strategie sieht nichts nach `now_ts` | `view.MarketView` (physisch gekürzt) | `test_core.py`, `test_weather.py` |
 | Vorhersage erst ab Ausgabezeit | `weather.ForecastBook.get` → `LookaheadError` | `test_weather.py` |
 | Preispunkt am **Ende** der Kerzenperiode | `data/kalshi.parse_candles` | `test_kalshi.py` |
+| Kein Abrechnungspunkt (Preis = Ausgang) in der Polymarket-Historie; > 15 Tage per `interval=max`, lokal gekürzt | `data/polymarket.price_history` | `test_polymarket.py` |
+| Ausfall der Historien-Schnittstelle flutet den Lauf nicht | `engine.HISTORY_MAX_FAILS` | `test_polymarket_cycle.py` |
 | NO TRADE ist Standard, nichts erzwingt einen Kauf | `engine.py`, `risk.py` | `test_engine_cycle.py`, `test_kalshi_cycle.py` |
 | Kosten nie über Budget/Bargeld | `broker.simulate_buy` (Kalshi: 1 ct Reserve) | `test_kalshi.py`, `test_core.py` |
 | Hypothese vor Test, Varianten ehrlich zählen | `docs/HYPOTHESEN.md`, `results/trials.json` | Prozess (siehe 6.3: automatisieren) |
