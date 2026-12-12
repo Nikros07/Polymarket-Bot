@@ -110,3 +110,8 @@
 {"ts": 1796944091, "strategy": "favorite", "event": "settle", "market_id": "5262639", "outcome": 0, "payout": 5.0, "pnl": 0.42170163199999955}
 {"ts": 1796944091, "strategy": "favorite", "event": "open", "market_id": "6367369", "side": "YES", "shares": 5.0, "avg_price": 0.9709999999999999, "fee": 0.006835597250000047, "signal_price": 0.9685, "signal_prob": null, "reason": "Favorit YES zu 0.969"}
 {"ts": 1797002706, "strategy": "reversion", "event": "resume"}
+{"ts": 1797068764, "strategy": "random_control", "event": "resume"}
+{"ts": 1797068764, "strategy": "random_control", "event": "open", "market_id": "6684998", "side": "YES", "shares": 36.24, "avg_price": 0.069, "fee": 0.008031673691999768, "signal_price": 0.0695, "signal_prob": null, "reason": "Zufallsseite (Zeitpunkt von favorite)"}
+{"ts": 1797068764, "strategy": "random_control", "event": "open", "market_id": "701503", "side": "YES", "shares": 25.49, "avg_price": 0.09801924085302703, "fee": 0.01104486594658284, "signal_price": 0.0975, "signal_prob": null, "reason": "Zufallsseite (Zeitpunkt von favorite)"}
+{"ts": 1797068764, "strategy": "random_control", "event": "open", "market_id": "1105744", "side": "NO", "shares": 55.44, "avg_price": 0.04513208430021337, "fee": 0.005391745947765824, "signal_price": 0.04400000000000004, "signal_prob": null, "reason": "Zufallsseite (Zeitpunkt von favorite)"}
+{"ts": 1797068764, "strategy": "random_control", "event": "open", "market_id": "1105742", "side": "YES", "shares": 62.43, "avg_price": 0.04, "fee": 0.004794624000000116, "signal_price": 0.0385, "signal_prob": null, "reason": "Zufallsseite (Zeitpunkt von favorite)"}
