@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-13 21:59 UTC
+Stand: 2026-12-13 22:23 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-13 21:59 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 56.88 | +13.8 % | 35.40 | 28.47 | 6 | 14 | 78.6 % | 21.5 % | – |
+| momentum | 56.98 | +14.0 % | 35.40 | 28.47 | 6 | 14 | 78.6 % | 21.5 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | favorite | 47.15 | -5.7 % | 32.36 | 14.60 | 3 | 8 | 87.5 % | 9.5 % | – |
-| random_control | 30.89 | -38.2 % | 18.94 | 9.91 | 4 | 10 | 40.0 % | 48.7 % | – |
-| reversion | 17.53 | -64.9 % | 12.14 | 6.52 | 3 | 17 | 17.6 % | 66.4 % | – |
+| random_control | 30.88 | -38.2 % | 18.94 | 9.91 | 4 | 10 | 40.0 % | 48.7 % | – |
+| reversion | 17.55 | -64.9 % | 12.14 | 6.52 | 3 | 17 | 17.6 % | 66.4 % | – |
 
 ## Offene Positionen
 
@@ -60,12 +60,12 @@ Stand: 2026-12-13 21:59 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 82
+- handelbar: 85
 - Signale: 63
 - gekauft: 0 (–)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (73); Kategorie-Grenze erreicht (unbekannt) (44); zu kurz vor Ende (29); unklare Auflösung (Stichwort) (15); Mindestgröße über Obergrenze pro Markt (9); Preis über Höchstpreis (5); Spread zu groß (5); zu wenig Liquidität (1)
+- häufigste Ablehnungsgründe: Ende zu weit weg (75); Kategorie-Grenze erreicht (unbekannt) (46); zu kurz vor Ende (23); unklare Auflösung (Stichwort) (16); Mindestgröße über Obergrenze pro Markt (10); Spread zu groß (4); Preis über Höchstpreis (3); zu wenig Liquidität (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
