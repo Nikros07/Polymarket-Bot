@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-13 04:58 UTC
+Stand: 2026-12-13 21:59 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,7 +8,7 @@ Stand: 2026-12-13 04:58 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| favorite | 50.88 | +1.8 % | 45.91 | 4.82 | 1 | 3 | 100.0 % | 0.1 % | – |
+| favorite | 50.91 | +1.8 % | 50.91 | 0.00 | 0 | 4 | 100.0 % | 0.1 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
@@ -18,14 +18,13 @@ Stand: 2026-12-13 04:58 UTC
 
 ## Offene Positionen
 
-| Strategie | Markt | Seite | Anteile | Preis | Einsatz (€) | seit |
-|---|---|---|---|---|---|---|
-| favorite | Will the maximum temperature be 50-51° on Dec 12, 2026? — 50° to 51° | NO | 5.00 | 0.960 | 4.82 | 2026-12-12 |
+Keine offenen Positionen.
 
 ## Zuletzt aufgelöst
 
 | Strategie | Markt | Seite | Ergebnis | Gewinn (€) |
 |---|---|---|---|---|
+| favorite | Will the maximum temperature be 50-51° on Dec 12, 2026? — 50° to 51° | NO | NO | +0.18 |
 | favorite | Will the maximum temperature be 73-74° on Dec 11, 2026? — 73° to 74° | NO | NO | +0.37 |
 | favorite | Will the maximum temperature be 47-48° on Dec 11, 2026? — 47° to 48° | NO | NO | +0.23 |
 | favorite | Will the maximum temperature be <69° on Dec 11, 2026? — 68° or below | NO | NO | +0.13 |
@@ -40,17 +39,16 @@ Stand: 2026-12-13 04:58 UTC
 | random_control | Will the maximum temperature be 56-57° on Nov 26, 2026? — 56° to 57° | YES | NO | -1.52 |
 | random_control | Will the maximum temperature be 46-47° on Nov 26, 2026? — 46° to 47° | YES | NO | -1.49 |
 | random_control | Will the maximum temperature be 60-61° on Nov 26, 2026? — 60° to 61° | YES | NO | -1.44 |
-| random_control | Will the maximum temperature be 70-71° on Nov 18, 2026? — 70° to 71° | YES | NO | -2.55 |
 
 ## Letzter Zyklus
 
 - gescannt: 84
-- handelbar: 0
+- handelbar: 20
 - Signale: 0
 - gekauft: 0 (–)
-- abgerechnet: 0
+- abgerechnet: 1
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (63); zu kurz vor Ende (21)
+- häufigste Ablehnungsgründe: zu wenig Volumen (64)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
