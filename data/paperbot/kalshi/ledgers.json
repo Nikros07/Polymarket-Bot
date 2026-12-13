@@ -1,18 +1,14 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1797137018,
+   "ts": 1797137934,
    "source": "kalshi",
    "enabled": true,
    "scanned": 84,
    "eligible": 0,
    "signals": 0,
    "opened": [],
-   "settled": [
-    "favorite:KXHIGHLAX-26DEC11-B73.5",
-    "favorite:KXHIGHLAX-26DEC11-T69",
-    "favorite:KXHIGHNY-26DEC11-B47.5"
-   ],
+   "settled": [],
    "waiting": [],
    "skipped": {
     "zu kurz vor Ende": 21,
@@ -518,6 +514,10 @@
     ],
     [
      1797137018,
+     50.0
+    ],
+    [
+     1797137934,
      50.0
     ]
    ],
@@ -1687,6 +1687,10 @@
     ],
     [
      1797137018,
+     50.885
+    ],
+    [
+     1797137934,
      50.885
     ]
    ],
@@ -3193,6 +3197,10 @@
     ],
     [
      1797137018,
+     7.198738596483655
+    ],
+    [
+     1797137934,
      7.198738596483655
     ]
    ],
