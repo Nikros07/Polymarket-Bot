@@ -1,19 +1,17 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1797199151,
+   "ts": 1797200613,
    "source": "kalshi",
    "enabled": true,
    "scanned": 84,
-   "eligible": 20,
+   "eligible": 21,
    "signals": 0,
    "opened": [],
-   "settled": [
-    "favorite:KXHIGHNY-26DEC12-B50.5"
-   ],
+   "settled": [],
    "waiting": [],
    "skipped": {
-    "zu wenig Volumen": 64
+    "zu wenig Volumen": 63
    },
    "errors": [],
    "warnings": [
@@ -22,7 +20,7 @@
    "paused": [
     "random_control"
    ],
-   "arb_checked": 20,
+   "arb_checked": 21,
    "arb_found": []
   }
  },
@@ -523,6 +521,10 @@
     ],
     [
      1797199151,
+     50.0
+    ],
+    [
+     1797200613,
      50.0
     ]
    ],
@@ -1130,7 +1132,7 @@
     "KXHIGHNY-26DEC13-B55.5": 0.995,
     "KXHIGHMIA-26DEC13-B81.5": 0.995,
     "KXHIGHLAX-26DEC13-B68.5": 0.995,
-    "KXHIGHNY-26DEC14-B65.5": 0.295,
+    "KXHIGHNY-26DEC14-B65.5": 0.275,
     "KXHIGHCHI-26DEC13-B44.5": 0.005,
     "KXHIGHCHI-26DEC13-B46.5": 0.005,
     "KXHIGHAUS-26DEC13-B64.5": 0.005,
@@ -1138,7 +1140,8 @@
     "KXHIGHAUS-26DEC13-B60.5": 0.005,
     "KXHIGHAUS-26DEC13-B62.5": 0.995,
     "KXHIGHMIA-26DEC13-T79": 0.005,
-    "KXHIGHAUS-26DEC13-B66.5": 0.005
+    "KXHIGHAUS-26DEC13-B66.5": 0.005,
+    "KXHIGHPHIL-26DEC13-B54.5": 0.995
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -1720,6 +1723,10 @@
     ],
     [
      1797199151,
+     50.91
+    ],
+    [
+     1797200613,
      50.91
     ]
    ],
@@ -2323,7 +2330,7 @@
     "KXHIGHNY-26DEC13-B55.5": 0.995,
     "KXHIGHMIA-26DEC13-B81.5": 0.995,
     "KXHIGHLAX-26DEC13-B68.5": 0.995,
-    "KXHIGHNY-26DEC14-B65.5": 0.295,
+    "KXHIGHNY-26DEC14-B65.5": 0.275,
     "KXHIGHCHI-26DEC13-B44.5": 0.005,
     "KXHIGHCHI-26DEC13-B46.5": 0.005,
     "KXHIGHAUS-26DEC13-B64.5": 0.005,
@@ -2331,7 +2338,8 @@
     "KXHIGHAUS-26DEC13-B60.5": 0.005,
     "KXHIGHAUS-26DEC13-B62.5": 0.995,
     "KXHIGHMIA-26DEC13-T79": 0.005,
-    "KXHIGHAUS-26DEC13-B66.5": 0.005
+    "KXHIGHAUS-26DEC13-B66.5": 0.005,
+    "KXHIGHPHIL-26DEC13-B54.5": 0.995
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -3254,6 +3262,10 @@
     [
      1797199151,
      7.198738596483655
+    ],
+    [
+     1797200613,
+     7.198738596483655
     ]
    ],
    "marks": {
@@ -3839,7 +3851,7 @@
     "KXHIGHNY-26DEC13-B55.5": 0.995,
     "KXHIGHMIA-26DEC13-B81.5": 0.995,
     "KXHIGHLAX-26DEC13-B68.5": 0.995,
-    "KXHIGHNY-26DEC14-B65.5": 0.295,
+    "KXHIGHNY-26DEC14-B65.5": 0.275,
     "KXHIGHCHI-26DEC13-B44.5": 0.005,
     "KXHIGHCHI-26DEC13-B46.5": 0.005,
     "KXHIGHAUS-26DEC13-B64.5": 0.005,
@@ -3847,7 +3859,8 @@
     "KXHIGHAUS-26DEC13-B60.5": 0.005,
     "KXHIGHAUS-26DEC13-B62.5": 0.995,
     "KXHIGHMIA-26DEC13-T79": 0.005,
-    "KXHIGHAUS-26DEC13-B66.5": 0.005
+    "KXHIGHAUS-26DEC13-B66.5": 0.005,
+    "KXHIGHPHIL-26DEC13-B54.5": 0.995
    },
    "paused_until": 1797237513,
    "kill_reset_ts": 1796458002
