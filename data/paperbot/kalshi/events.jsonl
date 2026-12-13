@@ -54,3 +54,4 @@
 {"ts": 1797137018, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHLAX-26DEC11-B73.5", "outcome": 0, "payout": 5.0, "pnl": 0.3699999999999992}
 {"ts": 1797137018, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHLAX-26DEC11-T69", "outcome": 0, "payout": 5.0, "pnl": 0.13000000000000078}
 {"ts": 1797137018, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHNY-26DEC11-B47.5", "outcome": 0, "payout": 5.0, "pnl": 0.23000000000000043}
+{"ts": 1797199151, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHNY-26DEC12-B50.5", "outcome": 0, "payout": 5.0, "pnl": 0.1800000000000006}
