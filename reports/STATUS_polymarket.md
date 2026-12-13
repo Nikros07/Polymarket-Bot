@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-13 04:43 UTC
+Stand: 2026-12-13 04:58 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-13 04:43 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 56.31 | +12.6 % | 35.40 | 28.47 | 6 | 14 | 78.6 % | 21.4 % | – |
+| momentum | 56.25 | +12.5 % | 35.40 | 28.47 | 6 | 14 | 78.6 % | 21.5 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 47.11 | -5.8 % | 32.36 | 14.60 | 3 | 8 | 87.5 % | 9.5 % | – |
-| random_control | 29.48 | -41.0 % | 18.94 | 9.91 | 4 | 10 | 40.0 % | 48.7 % | – |
-| reversion | 17.98 | -64.0 % | 12.14 | 6.52 | 3 | 17 | 17.6 % | 66.4 % | – |
+| favorite | 47.10 | -5.8 % | 32.36 | 14.60 | 3 | 8 | 87.5 % | 9.5 % | – |
+| random_control | 29.54 | -40.9 % | 18.94 | 9.91 | 4 | 10 | 40.0 % | 48.7 % | – |
+| reversion | 17.87 | -64.3 % | 12.14 | 6.52 | 3 | 17 | 17.6 % | 66.4 % | – |
 
 ## Offene Positionen
 
@@ -61,11 +61,11 @@ Stand: 2026-12-13 04:43 UTC
 
 - gescannt: 200
 - handelbar: 98
-- Signale: 62
-- gekauft: 2 (reversion:7393476:YES@0.400, random_control:7657980:NO@0.064)
-- abgerechnet: 1
+- Signale: 59
+- gekauft: 0 (–)
+- abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (73); Kategorie-Grenze erreicht (unbekannt) (48); zu kurz vor Ende (17); Mindestgröße über Obergrenze pro Markt (12); unklare Auflösung (Stichwort) (11); zu wenig Liquidität (1)
+- häufigste Ablehnungsgründe: Ende zu weit weg (74); Kategorie-Grenze erreicht (unbekannt) (46); zu kurz vor Ende (17); Mindestgröße über Obergrenze pro Markt (12); unklare Auflösung (Stichwort) (10); zu wenig Liquidität (1); Spread zu groß (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
