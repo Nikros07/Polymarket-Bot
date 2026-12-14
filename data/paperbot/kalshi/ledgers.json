@@ -1,27 +1,25 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1797258843,
+   "ts": 1797260354,
    "source": "kalshi",
    "enabled": true,
    "scanned": 42,
-   "eligible": 8,
-   "signals": 2,
-   "opened": [
-    "favorite:KXHIGHMIA-26DEC14-T83:NO@0.980"
-   ],
+   "eligible": 9,
+   "signals": 1,
+   "opened": [],
    "settled": [],
    "waiting": [],
    "skipped": {
     "Mindestgröße über Obergrenze pro Markt": 1,
-    "zu wenig Volumen": 34
+    "zu wenig Volumen": 33
    },
    "errors": [],
    "warnings": [
     "weather: kein Wettermodell – erst `backtest --source kalshi` (kauft nichts)"
    ],
    "paused": [],
-   "arb_checked": 8,
+   "arb_checked": 9,
    "arb_found": []
   }
  },
@@ -530,6 +528,10 @@
     ],
     [
      1797258843,
+     50.0
+    ],
+    [
+     1797260354,
      50.0
     ]
    ],
@@ -1149,11 +1151,12 @@
     "KXHIGHPHIL-26DEC13-B54.5": 0.995,
     "KXHIGHNY-26DEC14-T61": 0.015,
     "KXHIGHMIA-26DEC14-T83": 0.025,
-    "KXHIGHNY-26DEC14-B61.5": 0.235,
-    "KXHIGHNY-26DEC14-B63.5": 0.5,
+    "KXHIGHNY-26DEC14-B61.5": 0.265,
+    "KXHIGHNY-26DEC14-B63.5": 0.435,
     "KXHIGHLAX-26DEC14-B70.5": 0.11499999999999999,
     "KXHIGHLAX-26DEC14-T70": 0.015,
-    "KXHIGHNY-26DEC14-B67.5": 0.005
+    "KXHIGHNY-26DEC14-B67.5": 0.005,
+    "KXHIGHCHI-26DEC14-T37": 0.005
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -1763,6 +1766,10 @@
     ],
     [
      1797258843,
+     50.875
+    ],
+    [
+     1797260354,
      50.875
     ]
    ],
@@ -2378,11 +2385,12 @@
     "KXHIGHPHIL-26DEC13-B54.5": 0.995,
     "KXHIGHNY-26DEC14-T61": 0.015,
     "KXHIGHMIA-26DEC14-T83": 0.025,
-    "KXHIGHNY-26DEC14-B61.5": 0.235,
-    "KXHIGHNY-26DEC14-B63.5": 0.5,
+    "KXHIGHNY-26DEC14-B61.5": 0.265,
+    "KXHIGHNY-26DEC14-B63.5": 0.435,
     "KXHIGHLAX-26DEC14-B70.5": 0.11499999999999999,
     "KXHIGHLAX-26DEC14-T70": 0.015,
-    "KXHIGHNY-26DEC14-B67.5": 0.005
+    "KXHIGHNY-26DEC14-B67.5": 0.005,
+    "KXHIGHCHI-26DEC14-T37": 0.005
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -3313,6 +3321,10 @@
     [
      1797258843,
      7.198738596483655
+    ],
+    [
+     1797260354,
+     7.198738596483655
     ]
    ],
    "marks": {
@@ -3910,11 +3922,12 @@
     "KXHIGHPHIL-26DEC13-B54.5": 0.995,
     "KXHIGHNY-26DEC14-T61": 0.015,
     "KXHIGHMIA-26DEC14-T83": 0.025,
-    "KXHIGHNY-26DEC14-B61.5": 0.235,
-    "KXHIGHNY-26DEC14-B63.5": 0.5,
+    "KXHIGHNY-26DEC14-B61.5": 0.265,
+    "KXHIGHNY-26DEC14-B63.5": 0.435,
     "KXHIGHLAX-26DEC14-B70.5": 0.11499999999999999,
     "KXHIGHLAX-26DEC14-T70": 0.015,
-    "KXHIGHNY-26DEC14-B67.5": 0.005
+    "KXHIGHNY-26DEC14-B67.5": 0.005,
+    "KXHIGHCHI-26DEC14-T37": 0.005
    },
    "paused_until": null,
    "kill_reset_ts": 1797258843
