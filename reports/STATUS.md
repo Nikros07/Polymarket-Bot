@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-13 22:23 UTC
+Stand: 2026-12-14 14:34 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,17 +8,19 @@ Stand: 2026-12-13 22:23 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| favorite | 50.91 | +1.8 % | 50.91 | 0.00 | 0 | 4 | 100.0 % | 0.1 % | – |
+| favorite | 50.88 | +1.8 % | 46.00 | 4.91 | 1 | 4 | 100.0 % | 0.1 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | reversion | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| random_control | 7.20 | -85.6 % | 7.20 | 0.00 | 0 | 21 | 0.0 % | 85.1 % | bis 2026-12-14 |
+| random_control | 7.20 | -85.6 % | 7.20 | 0.00 | 0 | 21 | 0.0 % | 85.1 % | – |
 
 ## Offene Positionen
 
-Keine offenen Positionen.
+| Strategie | Markt | Seite | Anteile | Preis | Einsatz (€) | seit |
+|---|---|---|---|---|---|---|
+| favorite | Will the maximum temperature be <83° on Dec 14, 2026? — 82° or below | NO | 5.00 | 0.980 | 4.91 | 2026-12-14 |
 
 ## Zuletzt aufgelöst
 
@@ -42,13 +44,13 @@ Keine offenen Positionen.
 
 ## Letzter Zyklus
 
-- gescannt: 84
-- handelbar: 21
-- Signale: 0
-- gekauft: 0 (–)
+- gescannt: 42
+- handelbar: 8
+- Signale: 2
+- gekauft: 1 (favorite:KXHIGHMIA-26DEC14-T83:NO@0.980)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (63)
+- häufigste Ablehnungsgründe: zu wenig Volumen (34); Mindestgröße über Obergrenze pro Markt (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.

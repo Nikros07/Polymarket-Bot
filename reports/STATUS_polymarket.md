@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-13 22:23 UTC
+Stand: 2026-12-14 14:34 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-13 22:23 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 56.98 | +14.0 % | 35.40 | 28.47 | 6 | 14 | 78.6 % | 21.5 % | – |
+| momentum | 58.99 | +18.0 % | 35.40 | 28.47 | 6 | 14 | 78.6 % | 21.5 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 47.15 | -5.7 % | 32.36 | 14.60 | 3 | 8 | 87.5 % | 9.5 % | – |
-| random_control | 30.88 | -38.2 % | 18.94 | 9.91 | 4 | 10 | 40.0 % | 48.7 % | – |
-| reversion | 17.55 | -64.9 % | 12.14 | 6.52 | 3 | 17 | 17.6 % | 66.4 % | – |
+| favorite | 47.17 | -5.7 % | 32.36 | 14.60 | 3 | 8 | 87.5 % | 9.5 % | – |
+| random_control | 33.23 | -33.5 % | 16.25 | 12.60 | 5 | 10 | 40.0 % | 48.7 % | – |
+| reversion | 17.02 | -66.0 % | 12.14 | 6.52 | 3 | 17 | 17.6 % | 66.4 % | – |
 
 ## Offene Positionen
 
@@ -36,6 +36,7 @@ Stand: 2026-12-13 22:23 UTC
 | random_control | Will Nicolás Maduro be the leader of Venezuela end of 2026? | NO | 55.44 | 0.045 | 2.51 | 2026-12-12 |
 | random_control | Will Delcy Rodríguez be the leader of Venezuela end of 2026? | YES | 62.43 | 0.040 | 2.50 | 2026-12-12 |
 | random_control | Will Santa deliver between 8,200,000,000 and 8,300,000,000 gifts for … | NO | 37.24 | 0.064 | 2.39 | 2026-12-13 |
+| random_control | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 505m? | YES | 24.54 | 0.109 | 2.69 | 2026-12-14 |
 
 ## Zuletzt aufgelöst
 
@@ -60,12 +61,12 @@ Stand: 2026-12-13 22:23 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 85
-- Signale: 63
-- gekauft: 0 (–)
+- handelbar: 90
+- Signale: 71
+- gekauft: 1 (random_control:7491744:YES@0.109)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (75); Kategorie-Grenze erreicht (unbekannt) (46); zu kurz vor Ende (23); unklare Auflösung (Stichwort) (16); Mindestgröße über Obergrenze pro Markt (10); Spread zu groß (4); Preis über Höchstpreis (3); zu wenig Liquidität (1)
+- häufigste Ablehnungsgründe: Ende zu weit weg (66); Kategorie-Grenze erreicht (unbekannt) (53); zu kurz vor Ende (27); unklare Auflösung (Stichwort) (16); Mindestgröße über Obergrenze pro Markt (12); Spread zu groß (3); Preis über Höchstpreis (2); zu wenig Liquidität (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
