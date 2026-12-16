@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1797410727,
+   "ts": 1797411211,
    "source": "kalshi",
    "enabled": true,
    "scanned": 42,
@@ -543,6 +543,10 @@
     ],
     [
      1797410727,
+     50.0
+    ],
+    [
+     1797411211,
      50.0
     ]
    ],
@@ -1174,8 +1178,8 @@
     "KXHIGHMIA-26DEC15-B81.5": 0.215,
     "KXHIGHMIA-26DEC15-B79.5": 0.785,
     "KXHIGHMIA-26DEC15-T79": 0.005,
-    "KXHIGHNY-26DEC16-T57": 0.155,
-    "KXHIGHNY-26DEC16-B57.5": 0.835,
+    "KXHIGHNY-26DEC16-T57": 0.10500000000000001,
+    "KXHIGHNY-26DEC16-B57.5": 0.88,
     "KXHIGHNY-26DEC16-B59.5": 0.005
    },
    "paused_until": null,
@@ -1823,6 +1827,10 @@
     [
      1797410727,
      51.32
+    ],
+    [
+     1797411211,
+     51.32
     ]
    ],
    "marks": {
@@ -2448,8 +2456,8 @@
     "KXHIGHMIA-26DEC15-B81.5": 0.215,
     "KXHIGHMIA-26DEC15-B79.5": 0.785,
     "KXHIGHMIA-26DEC15-T79": 0.005,
-    "KXHIGHNY-26DEC16-T57": 0.155,
-    "KXHIGHNY-26DEC16-B57.5": 0.835,
+    "KXHIGHNY-26DEC16-T57": 0.10500000000000001,
+    "KXHIGHNY-26DEC16-B57.5": 0.88,
     "KXHIGHNY-26DEC16-B59.5": 0.005
    },
    "paused_until": null,
@@ -3437,6 +3445,10 @@
     [
      1797410727,
      6.1871385964836545
+    ],
+    [
+     1797411211,
+     6.1871385964836545
     ]
    ],
    "marks": {
@@ -4046,8 +4058,8 @@
     "KXHIGHMIA-26DEC15-B81.5": 0.215,
     "KXHIGHMIA-26DEC15-B79.5": 0.785,
     "KXHIGHMIA-26DEC15-T79": 0.005,
-    "KXHIGHNY-26DEC16-T57": 0.155,
-    "KXHIGHNY-26DEC16-B57.5": 0.835,
+    "KXHIGHNY-26DEC16-T57": 0.10500000000000001,
+    "KXHIGHNY-26DEC16-B57.5": 0.88,
     "KXHIGHNY-26DEC16-B59.5": 0.005
    },
    "paused_until": null,
