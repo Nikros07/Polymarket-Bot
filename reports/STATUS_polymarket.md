@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-16 08:45 UTC
+Stand: 2026-12-16 08:53 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,12 +8,12 @@ Stand: 2026-12-16 08:45 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 63.01 | +26.0 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 21.5 % | – |
+| momentum | 63.09 | +26.2 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 21.5 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 47.17 | -5.7 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
-| random_control | 39.37 | -21.3 % | 16.25 | 12.60 | 5 | 10 | 40.0 % | 48.7 % | – |
+| favorite | 47.18 | -5.6 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
+| random_control | 39.31 | -21.4 % | 13.10 | 15.75 | 6 | 10 | 40.0 % | 48.7 % | – |
 | reversion | 12.21 | -75.6 % | 12.14 | 4.10 | 2 | 18 | 16.7 % | 75.7 % | bis 2026-12-23 |
 
 ## Offene Positionen
@@ -35,6 +35,7 @@ Stand: 2026-12-16 08:45 UTC
 | random_control | Will Delcy Rodríguez be the leader of Venezuela end of 2026? | YES | 62.43 | 0.040 | 2.50 | 2026-12-12 |
 | random_control | Will Santa deliver between 8,200,000,000 and 8,300,000,000 gifts for … | NO | 37.24 | 0.064 | 2.39 | 2026-12-13 |
 | random_control | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 505m? | YES | 24.54 | 0.109 | 2.69 | 2026-12-14 |
+| random_control | Will Bitcoin dip to $30,000 by December 31, 2026? | YES | 44.86 | 0.070 | 3.15 | 2026-12-16 |
 
 ## Zuletzt aufgelöst
 
@@ -59,12 +60,12 @@ Stand: 2026-12-16 08:45 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 119
-- Signale: 100
-- gekauft: 1 (favorite:678416:NO@0.958)
-- abgerechnet: 3
+- handelbar: 118
+- Signale: 102
+- gekauft: 1 (random_control:1339769:YES@0.070)
+- abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Kategorie-Grenze erreicht (unbekannt) (79); Ende zu weit weg (60); unklare Auflösung (Stichwort) (12); Mindestgröße über Obergrenze pro Markt (12); zu kurz vor Ende (6); Preis über Höchstpreis (6); zu wenig Liquidität (3); Spread zu groß (2)
+- häufigste Ablehnungsgründe: Kategorie-Grenze erreicht (unbekannt) (79); Ende zu weit weg (62); Mindestgröße über Obergrenze pro Markt (13); unklare Auflösung (Stichwort) (12); zu kurz vor Ende (6); Preis über Höchstpreis (6); Spread zu groß (3); zu wenig Liquidität (2)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
