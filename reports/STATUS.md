@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-16 08:53 UTC
+Stand: 2026-12-16 21:17 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,26 +8,28 @@ Stand: 2026-12-16 08:53 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| favorite | 51.32 | +2.6 % | 46.37 | 4.63 | 1 | 5 | 100.0 % | 0.2 % | – |
+| favorite | 51.35 | +2.7 % | 46.55 | 4.82 | 1 | 6 | 100.0 % | 0.2 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | reversion | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| random_control | 6.19 | -87.6 % | 6.04 | 1.16 | 2 | 21 | 0.0 % | 87.2 % | – |
+| random_control | 5.85 | -88.3 % | 5.55 | 0.49 | 1 | 23 | 0.0 % | 87.9 % | – |
 
 ## Offene Positionen
 
 | Strategie | Markt | Seite | Anteile | Preis | Einsatz (€) | seit |
 |---|---|---|---|---|---|---|
-| favorite | Will the maximum temperature be 66-67° on Dec 15, 2026? — 66° to 67° | NO | 5.00 | 0.920 | 4.63 | 2026-12-15 |
-| random_control | Will the maximum temperature be 64-65° on Dec 15, 2026? — 64° to 65° | NO | 6.76 | 0.080 | 0.58 | 2026-12-15 |
-| random_control | Will the maximum temperature be 66-67° on Dec 15, 2026? — 66° to 67° | YES | 7.64 | 0.070 | 0.57 | 2026-12-15 |
+| favorite | Will the maximum temperature be 31-32° on Dec 16, 2026? — 31° to 32° | YES | 5.00 | 0.960 | 4.82 | 2026-12-16 |
+| random_control | Will the maximum temperature be 75-76° on Dec 16, 2026? — 75° to 76° | NO | 15.09 | 0.030 | 0.49 | 2026-12-16 |
 
 ## Zuletzt aufgelöst
 
 | Strategie | Markt | Seite | Ergebnis | Gewinn (€) |
 |---|---|---|---|---|
+| favorite | Will the maximum temperature be 66-67° on Dec 15, 2026? — 66° to 67° | NO | NO | +0.37 |
+| random_control | Will the maximum temperature be 64-65° on Dec 15, 2026? — 64° to 65° | NO | YES | -0.58 |
+| random_control | Will the maximum temperature be 66-67° on Dec 15, 2026? — 66° to 67° | YES | NO | -0.57 |
 | favorite | Will the maximum temperature be <83° on Dec 14, 2026? — 82° or below | NO | NO | +0.09 |
 | favorite | Will the maximum temperature be 50-51° on Dec 12, 2026? — 50° to 51° | NO | NO | +0.18 |
 | favorite | Will the maximum temperature be 73-74° on Dec 11, 2026? — 73° to 74° | NO | NO | +0.37 |
@@ -40,19 +42,16 @@ Stand: 2026-12-16 08:53 UTC
 | random_control | Will the maximum temperature be 69-70° on Dec 5, 2026? — 69° to 70° | YES | NO | -0.98 |
 | random_control | Will the maximum temperature be 67-68° on Dec 5, 2026? — 67° to 68° | YES | NO | -0.96 |
 | random_control | Will the maximum temperature be 59-60° on Nov 27, 2026? — 59° to 60° | YES | NO | -1.24 |
-| random_control | Will the maximum temperature be 81-82° on Nov 27, 2026? — 81° to 82° | NO | YES | -1.08 |
-| random_control | Will the maximum temperature be 56-57° on Nov 26, 2026? — 56° to 57° | YES | NO | -1.52 |
-| random_control | Will the maximum temperature be 46-47° on Nov 26, 2026? — 46° to 47° | YES | NO | -1.49 |
 
 ## Letzter Zyklus
 
-- gescannt: 42
-- handelbar: 3
-- Signale: 0
-- gekauft: 0 (–)
-- abgerechnet: 0
+- gescannt: 84
+- handelbar: 17
+- Signale: 6
+- gekauft: 2 (random_control:KXHIGHLAX-26DEC16-B75.5:NO@0.030, favorite:KXHIGHCHI-26DEC16-B31.5:YES@0.960)
+- abgerechnet: 3
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (39)
+- häufigste Ablehnungsgründe: zu wenig Volumen (67); Mindestgröße über Obergrenze pro Markt (2); Preis über Höchstpreis (1); nur 4.97 Anteile ≤ 0.98 erreichbar (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
