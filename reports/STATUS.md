@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-16 21:17 UTC
+Stand: 2026-12-16 21:28 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,19 +8,20 @@ Stand: 2026-12-16 21:17 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| favorite | 51.35 | +2.7 % | 46.55 | 4.82 | 1 | 6 | 100.0 % | 0.2 % | – |
+| favorite | 51.30 | +2.6 % | 41.68 | 9.69 | 2 | 6 | 100.0 % | 0.2 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | reversion | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| random_control | 5.85 | -88.3 % | 5.55 | 0.49 | 1 | 23 | 0.0 % | 87.9 % | – |
+| random_control | 5.63 | -88.7 % | 5.55 | 0.49 | 1 | 23 | 0.0 % | 88.3 % | – |
 
 ## Offene Positionen
 
 | Strategie | Markt | Seite | Anteile | Preis | Einsatz (€) | seit |
 |---|---|---|---|---|---|---|
 | favorite | Will the maximum temperature be 31-32° on Dec 16, 2026? — 31° to 32° | YES | 5.00 | 0.960 | 4.82 | 2026-12-16 |
+| favorite | Will the maximum temperature be 67-68° on Dec 16, 2026? — 67° to 68° | NO | 5.00 | 0.970 | 4.87 | 2026-12-16 |
 | random_control | Will the maximum temperature be 75-76° on Dec 16, 2026? — 75° to 76° | NO | 15.09 | 0.030 | 0.49 | 2026-12-16 |
 
 ## Zuletzt aufgelöst
@@ -47,11 +48,11 @@ Stand: 2026-12-16 21:17 UTC
 
 - gescannt: 84
 - handelbar: 17
-- Signale: 6
-- gekauft: 2 (random_control:KXHIGHLAX-26DEC16-B75.5:NO@0.030, favorite:KXHIGHCHI-26DEC16-B31.5:YES@0.960)
-- abgerechnet: 3
+- Signale: 3
+- gekauft: 1 (favorite:KXHIGHMIA-26DEC16-B67.5:NO@0.970)
+- abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (67); Mindestgröße über Obergrenze pro Markt (2); Preis über Höchstpreis (1); nur 4.97 Anteile ≤ 0.98 erreichbar (1)
+- häufigste Ablehnungsgründe: zu wenig Volumen (67); Mindestgröße über Obergrenze pro Markt (2)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
