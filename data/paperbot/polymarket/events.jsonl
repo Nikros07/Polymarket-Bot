@@ -125,3 +125,4 @@
 {"ts": 1797410594, "strategy": "reversion", "event": "settle", "market_id": "691340", "outcome": 1, "payout": 0.0, "pnl": -2.42851744674}
 {"ts": 1797410594, "strategy": "reversion", "event": "pause", "until": 1798015394}
 {"ts": 1797411080, "strategy": "random_control", "event": "open", "market_id": "1339769", "side": "YES", "shares": 44.86, "avg_price": 0.07, "fee": 0.010221351000000073, "signal_price": 0.0685, "signal_prob": null, "reason": "Zufallsseite (Zeitpunkt von favorite)"}
+{"ts": 1797487729, "strategy": "reversion", "event": "settle", "market_id": "7393476", "outcome": 0, "payout": 0.0, "pnl": -2.024}
