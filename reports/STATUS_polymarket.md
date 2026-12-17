@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-16 21:28 UTC
+Stand: 2026-12-17 06:11 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-16 21:28 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 63.99 | +28.0 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 21.5 % | – |
+| momentum | 61.22 | +22.4 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 21.5 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 47.25 | -5.5 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
-| random_control | 42.46 | -15.1 % | 13.10 | 15.75 | 6 | 10 | 40.0 % | 48.7 % | – |
-| reversion | 12.24 | -75.5 % | 12.14 | 4.10 | 2 | 18 | 16.7 % | 75.7 % | bis 2026-12-23 |
+| favorite | 47.32 | -5.4 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
+| random_control | 40.43 | -19.1 % | 13.10 | 15.75 | 6 | 10 | 40.0 % | 48.7 % | – |
+| reversion | 12.23 | -75.5 % | 12.14 | 2.07 | 1 | 19 | 15.8 % | 75.7 % | bis 2026-12-23 |
 
 ## Offene Positionen
 
@@ -29,7 +29,6 @@ Stand: 2026-12-16 21:28 UTC
 | momentum | Will Bitcoin dip to $40,000 by December 31, 2026? | YES | 9.15 | 0.580 | 5.37 | 2026-12-05 |
 | momentum | Will Satoshi move any Bitcoin in 2026? | YES | 12.52 | 0.450 | 5.70 | 2026-12-05 |
 | reversion | Will the average Ornn H100 rental price in December 2026 be above $3.… | YES | 5.39 | 0.380 | 2.07 | 2026-12-02 |
-| reversion | Iran full airspace closure by December 15, 2026? | YES | 5.00 | 0.400 | 2.02 | 2026-12-13 |
 | random_control | Will Bitcoin dip to $35,000 by December 31, 2026? | YES | 25.49 | 0.098 | 2.51 | 2026-12-12 |
 | random_control | Will Nicolás Maduro be the leader of Venezuela end of 2026? | NO | 55.44 | 0.045 | 2.51 | 2026-12-12 |
 | random_control | Will Delcy Rodríguez be the leader of Venezuela end of 2026? | YES | 62.43 | 0.040 | 2.50 | 2026-12-12 |
@@ -41,6 +40,7 @@ Stand: 2026-12-16 21:28 UTC
 
 | Strategie | Markt | Seite | Ergebnis | Gewinn (€) |
 |---|---|---|---|---|
+| reversion | Iran full airspace closure by December 15, 2026? | YES | NO | -2.02 |
 | favorite | Israel x Iran ceasefire continues through December 15? | YES | YES | +0.14 |
 | momentum | Israel x Iran ceasefire continues through December 15? | YES | YES | +1.49 |
 | reversion | AI bubble burst in 2026? | NO | YES | -2.43 |
@@ -55,17 +55,16 @@ Stand: 2026-12-16 21:28 UTC
 | random_control | Strait of Hormuz traffic returns to normal by November 30? | NO | NO | +0.20 |
 | momentum | Will Bitcoin dip to $45,000 by December 31, 2026? | YES | YES | +4.20 |
 | momentum | Will Bitcoin dip to $50,000 by December 31, 2026? | YES | YES | +0.28 |
-| momentum | Will Bitcoin dip to $55,000 by December 31, 2026? | YES | YES | +2.11 |
 
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 113
-- Signale: 87
+- handelbar: 127
+- Signale: 80
 - gekauft: 0 (–)
-- abgerechnet: 0
+- abgerechnet: 1
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Kategorie-Grenze erreicht (unbekannt) (87); Ende zu weit weg (54); zu kurz vor Ende (24); unklare Auflösung (Stichwort) (7); zu wenig Liquidität (2)
+- häufigste Ablehnungsgründe: Kategorie-Grenze erreicht (unbekannt) (73); Ende zu weit weg (61); unklare Auflösung (Stichwort) (9); Mindestgröße über Obergrenze pro Markt (4); zu kurz vor Ende (3); Spread zu groß (2); kein Orderbuch (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
