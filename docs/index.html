@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>PolyBot — AI Betting Analyzer</title>
+  <meta name="description" content="10-agent AI analysis pipeline for sports betting & prediction markets. Runs in your browser via OpenRouter." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div id="app">
+
+  <!-- ════════════════════════════════════════════════════════════════════
+       SCREEN 1 — SETUP
+  ═════════════════════════════════════════════════════════════════════════ -->
+  <div id="screen-setup" class="screen">
+    <div class="setup-page">
+      <div class="setup-logo">
+        <span class="logo-bolt">⚡</span>
+        <span class="logo-text">Poly<span class="accent">Bot</span></span>
+      </div>
+      <h1 class="setup-heading">AI Betting Analyzer</h1>
+      <p class="setup-sub">10 AI agents debate every prediction.<br>Runs entirely in your browser via OpenRouter.</p>
+
+      <div class="card">
+        <div class="field">
+          <label class="lbl" for="s-api-key">OpenRouter API Key</label>
+          <input class="inp" type="password" id="s-api-key"
+                 placeholder="sk-or-v1-..."
+                 autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" />
+          <a class="field-link" href="https://openrouter.ai/keys" target="_blank" rel="noopener">
+            Get a free key at openrouter.ai →
+          </a>
+        </div>
+
+        <div class="field">
+          <label class="lbl" for="s-model">Model</label>
+          <select class="inp inp-select" id="s-model">
+            <option value="meta-llama/llama-3.3-70b-instruct:free">⭐ Llama 3.3 70B · Free · Recommended</option>
+            <option value="deepseek/deepseek-chat-v3-0324:free">DeepSeek Chat V3 · Free</option>
+            <option value="meta-llama/llama-3.1-8b-instruct:free">Llama 3.1 8B · Free · Fastest</option>
+            <option value="mistralai/mistral-7b-instruct:free">Mistral 7B · Free</option>
+            <option value="anthropic/claude-3-haiku">Claude 3 Haiku (paid)</option>
+            <option value="openai/gpt-4o-mini">GPT-4o Mini (paid)</option>
+            <option value="__custom__">✏️ Custom model ID...</option>
+          </select>
+        </div>
+
+        <div class="field hidden" id="s-custom-wrap">
+          <label class="lbl" for="s-custom-model">Custom Model ID</label>
+          <input class="inp" type="text" id="s-custom-model"
+                 placeholder="e.g. mistralai/mixtral-8x7b-instruct:free"
+                 autocapitalize="none" autocorrect="off" spellcheck="false" />
+        </div>
+
+        <button class="btn btn-primary btn-full" id="btn-setup-save">
+          Start Analyzing →
+        </button>
+      </div>
+
+      <p class="setup-footer">Your key is stored locally — never sent anywhere except OpenRouter.</p>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════════════════
+       SCREEN 2 — ANALYSIS FORM
+  ═════════════════════════════════════════════════════════════════════════ -->
+  <div id="screen-form" class="screen hidden">
+    <header class="topbar">
+      <div class="topbar-logo">⚡ Poly<span class="accent">Bot</span></div>
+      <button class="icon-btn" id="btn-settings" aria-label="Settings">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="3"/>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+        </svg>
+      </button>
+    </header>
+
+    <div class="screen-body">
+      <div class="field">
+        <label class="lbl" for="f-query">What do you want to analyze?</label>
+        <textarea class="inp inp-ta" id="f-query" rows="3"
+          placeholder="Will Bayern Munich beat Dortmund?&#10;Will Bitcoin reach $100k by end of 2025?&#10;Will Team A cover the -3.5 handicap?"></textarea>
+      </div>
+
+      <div class="field">
+        <label class="lbl">Bet Type</label>
+        <div class="chip-grid" id="chip-bet-type">
+          <button class="chip active" data-value="match_winner">Match Winner</button>
+          <button class="chip" data-value="over_under">Over / Under</button>
+          <button class="chip" data-value="btts">BTTS</button>
+          <button class="chip" data-value="handicap">Handicap</button>
+          <button class="chip" data-value="yes_no">Yes / No</button>
+          <button class="chip" data-value="tournament">Tournament</button>
+          <button class="chip" data-value="player_prop">Player Prop</button>
+          <button class="chip" data-value="other">Other</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="lbl">
+          Market Odds
+          <span class="lbl-hint">optional — for edge &amp; Kelly calculation</span>
+        </label>
+        <input class="inp" type="text" id="f-odds"
+               placeholder="1.75  or  -110  or  65%  or  5/2" />
+        <span class="field-hint">Decimal · American · Percentage · Fractional</span>
+      </div>
+
+      <div class="field">
+        <label class="lbl">
+          Extra Context
+          <span class="lbl-hint">optional</span>
+        </label>
+        <textarea class="inp inp-ta" id="f-context" rows="2"
+          placeholder="Recent injuries, weather, head-to-head record..."></textarea>
+      </div>
+
+      <button class="btn btn-primary btn-full btn-run" id="btn-analyze">
+        <span>🤖</span>&nbsp; Run 10-Agent Analysis
+      </button>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════════════════
+       SCREEN 3 — PIPELINE (LIVE)
+  ═════════════════════════════════════════════════════════════════════════ -->
+  <div id="screen-pipeline" class="screen hidden">
+    <header class="topbar">
+      <div class="topbar-title" id="pipe-title">Analyzing…</div>
+      <button class="icon-btn" id="btn-cancel" aria-label="Cancel">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </header>
+
+    <div class="progress-track">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+
+    <div class="screen-body">
+      <p class="pipe-status" id="pipe-status">Starting pipeline…</p>
+      <div class="agent-list" id="agent-list"></div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════════════════
+       SCREEN 4 — RESULTS
+  ═════════════════════════════════════════════════════════════════════════ -->
+  <div id="screen-results" class="screen hidden">
+    <header class="topbar">
+      <div class="topbar-title" id="results-title">Analysis Complete</div>
+      <button class="icon-btn" id="btn-new" aria-label="New analysis">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      </button>
+    </header>
+    <div class="screen-body" id="results-body">
+      <!-- populated by JS -->
+    </div>
+  </div>
+
+</div><!-- #app -->
+
+<!-- ══════════════════════════════════════════════════════════════════════
+     SETTINGS MODAL
+═══════════════════════════════════════════════════════════════════════════ -->
+<div id="modal-settings" class="modal-bg hidden" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <div class="modal-header">
+      <span class="modal-title">Settings</span>
+      <button class="icon-btn" id="btn-modal-close" aria-label="Close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div class="field">
+      <label class="lbl" for="m-api-key">OpenRouter API Key</label>
+      <input class="inp" type="password" id="m-api-key"
+             placeholder="sk-or-v1-..."
+             autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" />
+    </div>
+
+    <div class="field">
+      <label class="lbl" for="m-model">Model</label>
+      <select class="inp inp-select" id="m-model">
+        <option value="meta-llama/llama-3.3-70b-instruct:free">⭐ Llama 3.3 70B · Free · Recommended</option>
+        <option value="deepseek/deepseek-chat-v3-0324:free">DeepSeek Chat V3 · Free</option>
+        <option value="meta-llama/llama-3.1-8b-instruct:free">Llama 3.1 8B · Free · Fastest</option>
+        <option value="mistralai/mistral-7b-instruct:free">Mistral 7B · Free</option>
+        <option value="anthropic/claude-3-haiku">Claude 3 Haiku (paid)</option>
+        <option value="openai/gpt-4o-mini">GPT-4o Mini (paid)</option>
+        <option value="__custom__">✏️ Custom model ID...</option>
+      </select>
+    </div>
+
+    <div class="field hidden" id="m-custom-wrap">
+      <input class="inp" type="text" id="m-custom-model"
+             placeholder="provider/model-name"
+             autocapitalize="none" autocorrect="off" spellcheck="false" />
+    </div>
+
+    <button class="btn btn-primary btn-full" id="btn-modal-save">Save Settings</button>
+    <p class="setup-footer" style="margin-top:12px">Key stored locally — never leaves your device except to OpenRouter.</p>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
