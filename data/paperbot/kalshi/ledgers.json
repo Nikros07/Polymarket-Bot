@@ -1,25 +1,27 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1797489911,
+   "ts": 1797514253,
    "source": "kalshi",
    "enabled": true,
-   "scanned": 54,
-   "eligible": 1,
+   "scanned": 42,
+   "eligible": 4,
    "signals": 0,
    "opened": [],
-   "settled": [],
+   "settled": [
+    "favorite:KXHIGHCHI-26DEC16-B31.5",
+    "favorite:KXHIGHMIA-26DEC16-B67.5"
+   ],
    "waiting": [],
    "skipped": {
-    "zu kurz vor Ende": 5,
-    "zu wenig Volumen": 48
+    "zu wenig Volumen": 38
    },
    "errors": [],
    "warnings": [
     "weather: kein Wettermodell – erst `backtest --source kalshi` (kauft nichts)"
    ],
    "paused": [],
-   "arb_checked": 1,
+   "arb_checked": 4,
    "arb_found": []
   }
  },
@@ -564,6 +566,10 @@
     ],
     [
      1797489911,
+     50.0
+    ],
+    [
+     1797514253,
      50.0
     ]
    ],
@@ -1201,7 +1207,7 @@
     "KXHIGHLAX-26DEC16-B73.5": 0.005,
     "KXHIGHLAX-26DEC16-T78": 0.005,
     "KXHIGHLAX-26DEC16-B77.5": 0.005,
-    "KXHIGHLAX-26DEC16-B75.5": 0.995,
+    "KXHIGHLAX-26DEC16-B75.5": 0.99,
     "KXHIGHAUS-26DEC16-B67.5": 0.005,
     "KXHIGHMIA-26DEC16-B67.5": 0.01,
     "KXHIGHMIA-26DEC16-B71.5": 0.575,
@@ -1212,7 +1218,10 @@
     "KXHIGHNY-26DEC16-B61.5": 0.005,
     "KXHIGHDEN-26DEC16-B41.5": 0.005,
     "KXHIGHMIA-26DEC16-B73.5": 0.005,
-    "KXHIGHLAX-26DEC17-B78.5": 0.025
+    "KXHIGHLAX-26DEC17-B78.5": 0.015,
+    "KXHIGHNY-26DEC17-B43.5": 0.725,
+    "KXHIGHNY-26DEC17-B45.5": 0.195,
+    "KXHIGHMIA-26DEC17-B72.5": 0.005
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -1220,7 +1229,7 @@
   "favorite": {
    "strategy": "favorite",
    "start_bankroll": 50.0,
-   "cash": 36.769999999999996,
+   "cash": 46.769999999999996,
    "positions": [
     {
      "strategy": "favorite",
@@ -1355,9 +1364,9 @@
      "signal_price": 0.96,
      "signal_prob": null,
      "reason": "Favorit YES zu 0.960",
-     "closed_ts": null,
-     "outcome": null,
-     "payout": null,
+     "closed_ts": 1797514253,
+     "outcome": 1,
+     "payout": 5.0,
      "extra": {
       "synthetic_book": false
      }
@@ -1375,9 +1384,9 @@
      "signal_price": 0.965,
      "signal_prob": null,
      "reason": "Favorit NO zu 0.965",
-     "closed_ts": null,
-     "outcome": null,
-     "payout": null,
+     "closed_ts": 1797514253,
+     "outcome": 0,
+     "payout": 5.0,
      "extra": {
       "synthetic_book": false
      }
@@ -1939,6 +1948,10 @@
     [
      1797489911,
      51.495
+    ],
+    [
+     1797514253,
+     51.69499999999999
     ]
    ],
    "marks": {
@@ -2569,18 +2582,19 @@
     "KXHIGHLAX-26DEC16-B73.5": 0.005,
     "KXHIGHLAX-26DEC16-T78": 0.005,
     "KXHIGHLAX-26DEC16-B77.5": 0.005,
-    "KXHIGHLAX-26DEC16-B75.5": 0.995,
+    "KXHIGHLAX-26DEC16-B75.5": 0.99,
     "KXHIGHAUS-26DEC16-B67.5": 0.005,
-    "KXHIGHMIA-26DEC16-B67.5": 0.01,
     "KXHIGHMIA-26DEC16-B71.5": 0.575,
     "KXHIGHAUS-26DEC16-B65.5": 0.005,
     "KXHIGHAUS-26DEC16-B69.5": 0.985,
     "KXHIGHMIA-26DEC16-B69.5": 0.365,
-    "KXHIGHCHI-26DEC16-B31.5": 0.98,
     "KXHIGHNY-26DEC16-B61.5": 0.005,
     "KXHIGHDEN-26DEC16-B41.5": 0.005,
     "KXHIGHMIA-26DEC16-B73.5": 0.005,
-    "KXHIGHLAX-26DEC17-B78.5": 0.025
+    "KXHIGHLAX-26DEC17-B78.5": 0.015,
+    "KXHIGHNY-26DEC17-B43.5": 0.725,
+    "KXHIGHNY-26DEC17-B45.5": 0.195,
+    "KXHIGHMIA-26DEC17-B72.5": 0.005
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -3627,6 +3641,10 @@
     [
      1797489911,
      5.525688596483655
+    ],
+    [
+     1797514253,
+     5.4607385964836554
     ]
    ],
    "marks": {
@@ -4240,7 +4258,7 @@
     "KXHIGHLAX-26DEC16-B73.5": 0.005,
     "KXHIGHLAX-26DEC16-T78": 0.005,
     "KXHIGHLAX-26DEC16-B77.5": 0.005,
-    "KXHIGHLAX-26DEC16-B75.5": 0.995,
+    "KXHIGHLAX-26DEC16-B75.5": 0.99,
     "KXHIGHAUS-26DEC16-B67.5": 0.005,
     "KXHIGHMIA-26DEC16-B67.5": 0.01,
     "KXHIGHMIA-26DEC16-B71.5": 0.575,
@@ -4251,7 +4269,10 @@
     "KXHIGHNY-26DEC16-B61.5": 0.005,
     "KXHIGHDEN-26DEC16-B41.5": 0.005,
     "KXHIGHMIA-26DEC16-B73.5": 0.005,
-    "KXHIGHLAX-26DEC17-B78.5": 0.025
+    "KXHIGHLAX-26DEC17-B78.5": 0.015,
+    "KXHIGHNY-26DEC17-B43.5": 0.725,
+    "KXHIGHNY-26DEC17-B45.5": 0.195,
+    "KXHIGHMIA-26DEC17-B72.5": 0.005
    },
    "paused_until": null,
    "kill_reset_ts": 1797258843

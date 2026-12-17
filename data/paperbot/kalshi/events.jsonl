@@ -69,3 +69,5 @@
 {"ts": 1797456514, "strategy": "favorite", "event": "open", "market_id": "KXHIGHMIA-26DEC16-B67.5", "side": "NO", "shares": 5.0, "avg_price": 0.97, "fee": 0.02, "signal_price": 0.965, "signal_prob": null, "reason": "Favorit NO zu 0.965"}
 {"ts": 1797487866, "strategy": "favorite", "event": "open", "market_id": "KXHIGHLAX-26DEC17-B78.5", "side": "NO", "shares": 5.0, "avg_price": 0.9800000000000001, "fee": 0.01, "signal_price": 0.975, "signal_prob": null, "reason": "Favorit NO zu 0.975"}
 {"ts": 1797487866, "strategy": "random_control", "event": "open", "market_id": "KXHIGHLAX-26DEC17-B78.5", "side": "YES", "shares": 14.04, "avg_price": 0.029999999999999995, "fee": 0.03, "signal_price": 0.025, "signal_prob": null, "reason": "Zufallsseite (Zeitpunkt von favorite)"}
+{"ts": 1797514253, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHCHI-26DEC16-B31.5", "outcome": 1, "payout": 5.0, "pnl": 0.1800000000000006}
+{"ts": 1797514253, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHMIA-26DEC16-B67.5", "outcome": 0, "payout": 5.0, "pnl": 0.13000000000000078}
