@@ -1,18 +1,21 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1797573634,
+   "ts": 1797598995,
    "source": "kalshi",
    "enabled": true,
-   "scanned": 54,
-   "eligible": 0,
-   "signals": 0,
-   "opened": [],
-   "settled": [],
+   "scanned": 42,
+   "eligible": 3,
+   "signals": 1,
+   "opened": [
+    "favorite:KXHIGHNY-26DEC18-B44.5:NO@0.960"
+   ],
+   "settled": [
+    "favorite:KXHIGHNY-26DEC17-B41.5"
+   ],
    "waiting": [],
    "skipped": {
-    "zu kurz vor Ende": 9,
-    "zu wenig Volumen": 45
+    "zu wenig Volumen": 39
    },
    "errors": [],
    "warnings": [
@@ -21,7 +24,7 @@
    "paused": [
     "random_control"
    ],
-   "arb_checked": 0,
+   "arb_checked": 3,
    "arb_found": []
   }
  },
@@ -590,6 +593,10 @@
     ],
     [
      1797573634,
+     50.0
+    ],
+    [
+     1797598995,
      50.0
     ]
    ],
@@ -1238,7 +1245,7 @@
     "KXHIGHNY-26DEC16-B61.5": 0.005,
     "KXHIGHDEN-26DEC16-B41.5": 0.005,
     "KXHIGHMIA-26DEC16-B73.5": 0.005,
-    "KXHIGHLAX-26DEC17-B78.5": 0.005,
+    "KXHIGHLAX-26DEC17-B78.5": 0.01,
     "KXHIGHNY-26DEC17-B43.5": 0.995,
     "KXHIGHNY-26DEC17-B45.5": 0.005,
     "KXHIGHMIA-26DEC17-B72.5": 0.005,
@@ -1255,7 +1262,10 @@
     "KXHIGHDEN-26DEC17-B53.5": 0.995,
     "KXHIGHPHIL-26DEC17-B45.5": 0.005,
     "KXHIGHNY-26DEC17-B47.5": 0.005,
-    "KXHIGHDEN-26DEC17-B47.5": 0.005
+    "KXHIGHDEN-26DEC17-B47.5": 0.005,
+    "KXHIGHNY-26DEC18-B44.5": 0.05,
+    "KXHIGHLAX-26DEC18-B81.5": 0.015,
+    "KXHIGHMIA-26DEC18-B77.5": 0.20500000000000002
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -1263,7 +1273,7 @@
   "favorite": {
    "strategy": "favorite",
    "start_bankroll": 50.0,
-   "cash": 37.14,
+   "cash": 37.32,
    "positions": [
     {
      "strategy": "favorite",
@@ -1478,6 +1488,26 @@
      "signal_price": 0.935,
      "signal_prob": null,
      "reason": "Favorit NO zu 0.935",
+     "closed_ts": 1797598995,
+     "outcome": 0,
+     "payout": 5.0,
+     "extra": {
+      "synthetic_book": false
+     }
+    },
+    {
+     "strategy": "favorite",
+     "market_id": "KXHIGHNY-26DEC18-B44.5",
+     "question": "Will the maximum temperature be 44-45° on Dec 18, 2026? — 44° to 45°",
+     "category": "climate and weather",
+     "side": "NO",
+     "shares": 5.0,
+     "avg_price": 0.96,
+     "fee": 0.02,
+     "opened_ts": 1797598995,
+     "signal_price": 0.95,
+     "signal_prob": null,
+     "reason": "Favorit NO zu 0.950",
      "closed_ts": null,
      "outcome": null,
      "payout": null,
@@ -2046,6 +2076,10 @@
     [
      1797573634,
      52.01500000000001
+    ],
+    [
+     1797598995,
+     51.970000000000006
     ]
    ],
    "marks": {
@@ -2685,12 +2719,11 @@
     "KXHIGHNY-26DEC16-B61.5": 0.005,
     "KXHIGHDEN-26DEC16-B41.5": 0.005,
     "KXHIGHMIA-26DEC16-B73.5": 0.005,
-    "KXHIGHLAX-26DEC17-B78.5": 0.005,
+    "KXHIGHLAX-26DEC17-B78.5": 0.01,
     "KXHIGHNY-26DEC17-B43.5": 0.995,
     "KXHIGHNY-26DEC17-B45.5": 0.005,
     "KXHIGHMIA-26DEC17-B72.5": 0.005,
     "KXHIGHMIA-26DEC17-B78.5": 0.01,
-    "KXHIGHNY-26DEC17-B41.5": 0.01,
     "KXHIGHLAX-26DEC17-B76.5": 0.995,
     "KXHIGHLAX-26DEC17-B74.5": 0.005,
     "KXHIGHDEN-26DEC17-B51.5": 0.005,
@@ -2702,7 +2735,10 @@
     "KXHIGHDEN-26DEC17-B53.5": 0.995,
     "KXHIGHPHIL-26DEC17-B45.5": 0.005,
     "KXHIGHNY-26DEC17-B47.5": 0.005,
-    "KXHIGHDEN-26DEC17-B47.5": 0.005
+    "KXHIGHDEN-26DEC17-B47.5": 0.005,
+    "KXHIGHNY-26DEC18-B44.5": 0.05,
+    "KXHIGHLAX-26DEC18-B81.5": 0.015,
+    "KXHIGHMIA-26DEC18-B77.5": 0.20500000000000002
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -3773,6 +3809,10 @@
     [
      1797573634,
      5.169438596483655
+    ],
+    [
+     1797598995,
+     5.239638596483655
     ]
    ],
    "marks": {
@@ -4396,7 +4436,7 @@
     "KXHIGHNY-26DEC16-B61.5": 0.005,
     "KXHIGHDEN-26DEC16-B41.5": 0.005,
     "KXHIGHMIA-26DEC16-B73.5": 0.005,
-    "KXHIGHLAX-26DEC17-B78.5": 0.005,
+    "KXHIGHLAX-26DEC17-B78.5": 0.01,
     "KXHIGHNY-26DEC17-B43.5": 0.995,
     "KXHIGHNY-26DEC17-B45.5": 0.005,
     "KXHIGHMIA-26DEC17-B72.5": 0.005,
@@ -4413,7 +4453,10 @@
     "KXHIGHDEN-26DEC17-B53.5": 0.995,
     "KXHIGHPHIL-26DEC17-B45.5": 0.005,
     "KXHIGHNY-26DEC17-B47.5": 0.005,
-    "KXHIGHDEN-26DEC17-B47.5": 0.005
+    "KXHIGHDEN-26DEC17-B47.5": 0.005,
+    "KXHIGHNY-26DEC18-B44.5": 0.05,
+    "KXHIGHLAX-26DEC18-B81.5": 0.015,
+    "KXHIGHMIA-26DEC18-B77.5": 0.20500000000000002
    },
    "paused_until": 1798150688,
    "kill_reset_ts": 1797258843
