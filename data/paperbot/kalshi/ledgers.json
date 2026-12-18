@@ -1,20 +1,17 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1797632082,
+   "ts": 1797633122,
    "source": "kalshi",
    "enabled": true,
    "scanned": 84,
    "eligible": 22,
    "signals": 2,
    "opened": [],
-   "settled": [
-    "favorite:KXHIGHLAX-26DEC17-B78.5",
-    "random_control:KXHIGHLAX-26DEC17-B78.5"
-   ],
+   "settled": [],
    "waiting": [],
    "skipped": {
-    "kein Orderbuch": 1,
+    "Spread zu groß": 1,
     "Preis über Höchstpreis": 1,
     "zu wenig Volumen": 62
    },
@@ -606,6 +603,10 @@
     ],
     [
      1797632082,
+     50.0
+    ],
+    [
+     1797633122,
      50.0
     ]
    ],
@@ -2115,6 +2116,10 @@
     ],
     [
      1797632082,
+     52.295
+    ],
+    [
+     1797633122,
      52.295
     ]
    ],
@@ -3873,6 +3878,10 @@
     ],
     [
      1797632082,
+     5.099238596483655
+    ],
+    [
+     1797633122,
      5.099238596483655
     ]
    ],
