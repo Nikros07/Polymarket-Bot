@@ -1,17 +1,18 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1797546999,
+   "ts": 1797572411,
    "source": "kalshi",
    "enabled": true,
-   "scanned": 84,
-   "eligible": 18,
+   "scanned": 66,
+   "eligible": 0,
    "signals": 0,
    "opened": [],
    "settled": [],
    "waiting": [],
    "skipped": {
-    "zu wenig Volumen": 66
+    "zu kurz vor Ende": 12,
+    "zu wenig Volumen": 54
    },
    "errors": [],
    "warnings": [
@@ -20,7 +21,7 @@
    "paused": [
     "random_control"
    ],
-   "arb_checked": 18,
+   "arb_checked": 0,
    "arb_found": []
   }
  },
@@ -581,6 +582,10 @@
     ],
     [
      1797546999,
+     50.0
+    ],
+    [
+     1797572411,
      50.0
     ]
    ],
@@ -1233,8 +1238,8 @@
     "KXHIGHNY-26DEC17-B43.5": 0.995,
     "KXHIGHNY-26DEC17-B45.5": 0.005,
     "KXHIGHMIA-26DEC17-B72.5": 0.005,
-    "KXHIGHMIA-26DEC17-B78.5": 0.005,
-    "KXHIGHNY-26DEC17-B41.5": 0.005,
+    "KXHIGHMIA-26DEC17-B78.5": 0.01,
+    "KXHIGHNY-26DEC17-B41.5": 0.01,
     "KXHIGHLAX-26DEC17-B76.5": 0.995,
     "KXHIGHLAX-26DEC17-B74.5": 0.005,
     "KXHIGHDEN-26DEC17-B51.5": 0.005,
@@ -2029,6 +2034,10 @@
     [
      1797546999,
      52.065000000000005
+    ],
+    [
+     1797572411,
+     52.01500000000001
     ]
    ],
    "marks": {
@@ -2672,8 +2681,8 @@
     "KXHIGHNY-26DEC17-B43.5": 0.995,
     "KXHIGHNY-26DEC17-B45.5": 0.005,
     "KXHIGHMIA-26DEC17-B72.5": 0.005,
-    "KXHIGHMIA-26DEC17-B78.5": 0.005,
-    "KXHIGHNY-26DEC17-B41.5": 0.005,
+    "KXHIGHMIA-26DEC17-B78.5": 0.01,
+    "KXHIGHNY-26DEC17-B41.5": 0.01,
     "KXHIGHLAX-26DEC17-B76.5": 0.995,
     "KXHIGHLAX-26DEC17-B74.5": 0.005,
     "KXHIGHDEN-26DEC17-B51.5": 0.005,
@@ -3748,6 +3757,10 @@
     [
      1797546999,
      5.169438596483655
+    ],
+    [
+     1797572411,
+     5.169438596483655
     ]
    ],
    "marks": {
@@ -4375,8 +4388,8 @@
     "KXHIGHNY-26DEC17-B43.5": 0.995,
     "KXHIGHNY-26DEC17-B45.5": 0.005,
     "KXHIGHMIA-26DEC17-B72.5": 0.005,
-    "KXHIGHMIA-26DEC17-B78.5": 0.005,
-    "KXHIGHNY-26DEC17-B41.5": 0.005,
+    "KXHIGHMIA-26DEC17-B78.5": 0.01,
+    "KXHIGHNY-26DEC17-B41.5": 0.01,
     "KXHIGHLAX-26DEC17-B76.5": 0.995,
     "KXHIGHLAX-26DEC17-B74.5": 0.005,
     "KXHIGHDEN-26DEC17-B51.5": 0.005,
