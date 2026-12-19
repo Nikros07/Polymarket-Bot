@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-19 12:52 UTC
+Stand: 2026-12-19 17:24 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,7 +8,7 @@ Stand: 2026-12-19 12:52 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| favorite | 52.27 | +4.5 % | 47.32 | 4.82 | 1 | 11 | 100.0 % | 0.2 % | – |
+| favorite | 51.92 | +3.8 % | 33.42 | 18.90 | 4 | 12 | 100.0 % | 0.7 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
@@ -20,12 +20,16 @@ Stand: 2026-12-19 12:52 UTC
 
 | Strategie | Markt | Seite | Anteile | Preis | Einsatz (€) | seit |
 |---|---|---|---|---|---|---|
-| favorite | Will the maximum temperature be 44-45° on Dec 18, 2026? — 44° to 45° | NO | 5.00 | 0.960 | 4.82 | 2026-12-18 |
+| favorite | Will the maximum temperature be 42-43° on Dec 19, 2026? — 42° to 43° | NO | 5.00 | 0.920 | 4.63 | 2026-12-19 |
+| favorite | Will the maximum temperature be 73-74° on Dec 19, 2026? — 73° to 74° | NO | 5.00 | 0.960 | 4.82 | 2026-12-19 |
+| favorite | Will the maximum temperature be 78-79° on Dec 19, 2026? — 78° to 79° | NO | 5.00 | 0.930 | 4.68 | 2026-12-19 |
+| favorite | Will the maximum temperature be 71-72° on Dec 19, 2026? — 71° to 72° | YES | 5.00 | 0.950 | 4.77 | 2026-12-19 |
 
 ## Zuletzt aufgelöst
 
 | Strategie | Markt | Seite | Ergebnis | Gewinn (€) |
 |---|---|---|---|---|
+| favorite | Will the maximum temperature be 44-45° on Dec 18, 2026? — 44° to 45° | NO | NO | +0.18 |
 | favorite | Will the maximum temperature be 78-79° on Dec 17, 2026? — 78° to 79° | NO | NO | +0.09 |
 | random_control | Will the maximum temperature be 78-79° on Dec 17, 2026? — 78° to 79° | YES | NO | -0.45 |
 | favorite | Will the maximum temperature be 78-79° on Dec 17, 2026? — 78° to 79° | NO | NO | +0.09 |
@@ -40,17 +44,16 @@ Stand: 2026-12-19 12:52 UTC
 | favorite | Will the maximum temperature be 50-51° on Dec 12, 2026? — 50° to 51° | NO | NO | +0.18 |
 | favorite | Will the maximum temperature be 73-74° on Dec 11, 2026? — 73° to 74° | NO | NO | +0.37 |
 | favorite | Will the maximum temperature be 47-48° on Dec 11, 2026? — 47° to 48° | NO | NO | +0.23 |
-| favorite | Will the maximum temperature be <69° on Dec 11, 2026? — 68° or below | NO | NO | +0.13 |
 
 ## Letzter Zyklus
 
-- gescannt: 42
-- handelbar: 2
-- Signale: 1
-- gekauft: 0 (–)
-- abgerechnet: 0
+- gescannt: 84
+- handelbar: 13
+- Signale: 5
+- gekauft: 4 (favorite:KXHIGHNY-26DEC19-B42.5:NO@0.920, favorite:KXHIGHMIA-26DEC19-B73.5:NO@0.960, favorite:KXHIGHLAX-26DEC19-B78.5:NO@0.930, favorite:KXHIGHMIA-26DEC19-B71.5:YES@0.950)
+- abgerechnet: 1
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (40); nur 4.96 Anteile ≤ 0.98 erreichbar (1)
+- häufigste Ablehnungsgründe: zu wenig Volumen (71); Kategorie-Grenze erreicht (climate and weather) (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
