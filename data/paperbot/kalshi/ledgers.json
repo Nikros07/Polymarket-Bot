@@ -1,19 +1,18 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1797633122,
+   "ts": 1797658256,
    "source": "kalshi",
    "enabled": true,
-   "scanned": 84,
-   "eligible": 22,
-   "signals": 2,
+   "scanned": 66,
+   "eligible": 0,
+   "signals": 0,
    "opened": [],
    "settled": [],
    "waiting": [],
    "skipped": {
-    "Spread zu groß": 1,
-    "Preis über Höchstpreis": 1,
-    "zu wenig Volumen": 62
+    "zu kurz vor Ende": 14,
+    "zu wenig Volumen": 52
    },
    "errors": [],
    "warnings": [
@@ -22,7 +21,7 @@
    "paused": [
     "random_control"
    ],
-   "arb_checked": 22,
+   "arb_checked": 0,
    "arb_found": []
   }
  },
@@ -607,6 +606,10 @@
     ],
     [
      1797633122,
+     50.0
+    ],
+    [
+     1797658256,
      50.0
     ]
    ],
@@ -1273,7 +1276,7 @@
     "KXHIGHPHIL-26DEC17-B45.5": 0.005,
     "KXHIGHNY-26DEC17-B47.5": 0.005,
     "KXHIGHDEN-26DEC17-B47.5": 0.005,
-    "KXHIGHNY-26DEC18-B44.5": 0.005,
+    "KXHIGHNY-26DEC18-B44.5": 0.01,
     "KXHIGHLAX-26DEC18-B81.5": 0.005,
     "KXHIGHMIA-26DEC18-B77.5": 0.005,
     "KXHIGHMIA-26DEC18-T75": 0.985,
@@ -2121,6 +2124,10 @@
     [
      1797633122,
      52.295
+    ],
+    [
+     1797658256,
+     52.27
     ]
    ],
    "marks": {
@@ -2775,7 +2782,7 @@
     "KXHIGHPHIL-26DEC17-B45.5": 0.005,
     "KXHIGHNY-26DEC17-B47.5": 0.005,
     "KXHIGHDEN-26DEC17-B47.5": 0.005,
-    "KXHIGHNY-26DEC18-B44.5": 0.005,
+    "KXHIGHNY-26DEC18-B44.5": 0.01,
     "KXHIGHLAX-26DEC18-B81.5": 0.005,
     "KXHIGHMIA-26DEC18-B77.5": 0.005,
     "KXHIGHMIA-26DEC18-T75": 0.985,
@@ -3883,6 +3890,10 @@
     [
      1797633122,
      5.099238596483655
+    ],
+    [
+     1797658256,
+     5.099238596483655
     ]
    ],
    "marks": {
@@ -4523,7 +4534,7 @@
     "KXHIGHPHIL-26DEC17-B45.5": 0.005,
     "KXHIGHNY-26DEC17-B47.5": 0.005,
     "KXHIGHDEN-26DEC17-B47.5": 0.005,
-    "KXHIGHNY-26DEC18-B44.5": 0.005,
+    "KXHIGHNY-26DEC18-B44.5": 0.01,
     "KXHIGHLAX-26DEC18-B81.5": 0.005,
     "KXHIGHMIA-26DEC18-B77.5": 0.005,
     "KXHIGHMIA-26DEC18-T75": 0.985,
