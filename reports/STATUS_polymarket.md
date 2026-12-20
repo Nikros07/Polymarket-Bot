@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-19 21:47 UTC
+Stand: 2026-12-20 05:21 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,12 +8,12 @@ Stand: 2026-12-19 21:47 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 58.02 | +16.0 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 21.5 % | – |
+| momentum | 58.68 | +17.4 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 21.5 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | favorite | 47.41 | -5.2 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
-| random_control | 34.95 | -30.1 % | 13.10 | 15.75 | 6 | 10 | 40.0 % | 48.7 % | – |
+| random_control | 34.00 | -32.0 % | 13.10 | 15.75 | 6 | 10 | 40.0 % | 48.7 % | – |
 | reversion | 12.18 | -75.6 % | 12.14 | 2.07 | 1 | 19 | 15.8 % | 75.8 % | bis 2026-12-23 |
 
 ## Offene Positionen
@@ -59,12 +59,12 @@ Stand: 2026-12-19 21:47 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 105
-- Signale: 79
+- handelbar: 116
+- Signale: 74
 - gekauft: 0 (–)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Kategorie-Grenze erreicht (unbekannt) (60); Ende zu weit weg (58); zu kurz vor Ende (28); Mindestgröße über Obergrenze pro Markt (14); unklare Auflösung (Stichwort) (6); zu wenig Liquidität (3); Preis über Höchstpreis (3); Spread zu groß (2)
+- häufigste Ablehnungsgründe: Ende zu weit weg (62); Kategorie-Grenze erreicht (unbekannt) (58); unklare Auflösung (Stichwort) (11); Mindestgröße über Obergrenze pro Markt (11); zu kurz vor Ende (9); Preis über Höchstpreis (3); zu wenig Liquidität (2); kein Orderbuch (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
