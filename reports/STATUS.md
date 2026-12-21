@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-21 15:50 UTC
+Stand: 2026-12-21 16:22 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,7 +8,7 @@ Stand: 2026-12-21 15:50 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| favorite | 53.84 | +7.7 % | 44.14 | 9.78 | 2 | 20 | 100.0 % | 0.7 % | – |
+| favorite | 53.96 | +7.9 % | 34.41 | 19.51 | 4 | 20 | 100.0 % | 0.7 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
@@ -22,6 +22,8 @@ Stand: 2026-12-21 15:50 UTC
 |---|---|---|---|---|---|---|
 | favorite | Will the maximum temperature be >54° on Dec 21, 2026? — 55° or above | NO | 5.00 | 0.980 | 4.91 | 2026-12-21 |
 | favorite | Will the maximum temperature be 74-75° on Dec 21, 2026? — 74° to 75° | NO | 5.00 | 0.970 | 4.87 | 2026-12-21 |
+| favorite | Will the maximum temperature be 49-50° on Dec 21, 2026? — 49° to 50° | NO | 5.00 | 0.960 | 4.82 | 2026-12-21 |
+| favorite | Will the maximum temperature be >55° on Dec 21, 2026? — 56° or above | YES | 5.00 | 0.980 | 4.91 | 2026-12-21 |
 
 ## Zuletzt aufgelöst
 
@@ -46,12 +48,12 @@ Stand: 2026-12-21 15:50 UTC
 ## Letzter Zyklus
 
 - gescannt: 84
-- handelbar: 6
-- Signale: 3
-- gekauft: 2 (favorite:KXHIGHNY-26DEC21-T54:NO@0.980, favorite:KXHIGHMIA-26DEC21-B74.5:NO@0.970)
-- abgerechnet: 4
+- handelbar: 7
+- Signale: 2
+- gekauft: 2 (favorite:KXHIGHNY-26DEC21-B49.5:NO@0.960, favorite:KXHIGHPHIL-26DEC21-T55:YES@0.980)
+- abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (78); Spread zu groß (1)
+- häufigste Ablehnungsgründe: zu wenig Volumen (77)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
