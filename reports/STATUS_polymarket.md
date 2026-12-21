@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-21 06:30 UTC
+Stand: 2026-12-21 15:50 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,12 +8,12 @@ Stand: 2026-12-21 06:30 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 58.99 | +18.0 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 21.5 % | – |
+| momentum | 59.48 | +19.0 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 21.5 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 47.40 | -5.2 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
-| random_control | 32.32 | -35.4 % | 13.10 | 15.75 | 6 | 10 | 40.0 % | 48.7 % | – |
+| favorite | 47.38 | -5.2 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
+| random_control | 30.98 | -38.0 % | 13.10 | 15.75 | 6 | 10 | 40.0 % | 48.7 % | – |
 | reversion | 12.19 | -75.6 % | 12.14 | 2.07 | 1 | 19 | 15.8 % | 75.8 % | bis 2026-12-23 |
 
 ## Offene Positionen
@@ -59,12 +59,12 @@ Stand: 2026-12-21 06:30 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 102
-- Signale: 70
+- handelbar: 79
+- Signale: 48
 - gekauft: 0 (–)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (60); Kategorie-Grenze erreicht (unbekannt) (57); zu kurz vor Ende (18); unklare Auflösung (Stichwort) (17); Mindestgröße über Obergrenze pro Markt (9); zu wenig Liquidität (3); kein Orderbuch (2); Spread zu groß (1)
+- häufigste Ablehnungsgründe: Ende zu weit weg (64); zu kurz vor Ende (42); Kategorie-Grenze erreicht (unbekannt) (35); Mindestgröße über Obergrenze pro Markt (12); unklare Auflösung (Stichwort) (12); zu wenig Liquidität (3); Spread zu groß (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
