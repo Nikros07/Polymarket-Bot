@@ -1,17 +1,17 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1797900694,
+   "ts": 1797901509,
    "source": "kalshi",
    "enabled": true,
    "scanned": 84,
-   "eligible": 5,
+   "eligible": 3,
    "signals": 0,
    "opened": [],
    "settled": [],
    "waiting": [],
    "skipped": {
-    "zu kurz vor Ende": 17,
+    "zu kurz vor Ende": 19,
     "zu wenig Volumen": 62
    },
    "errors": [],
@@ -21,7 +21,7 @@
    "paused": [
     "random_control"
    ],
-   "arb_checked": 5,
+   "arb_checked": 3,
    "arb_found": []
   }
  },
@@ -678,6 +678,10 @@
     ],
     [
      1797900694,
+     50.0
+    ],
+    [
+     1797901509,
      50.0
     ]
    ],
@@ -2554,6 +2558,10 @@
     [
      1797900694,
      54.31000000000003
+    ],
+    [
+     1797901509,
+     54.31000000000003
     ]
    ],
    "marks": {
@@ -4428,6 +4436,10 @@
     ],
     [
      1797900694,
+     5.099238596483655
+    ],
+    [
+     1797901509,
      5.099238596483655
     ]
    ],
