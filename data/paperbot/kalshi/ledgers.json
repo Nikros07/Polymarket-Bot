@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1797981714,
+   "ts": 1797982725,
    "source": "kalshi",
    "enabled": true,
    "scanned": 84,
@@ -694,6 +694,10 @@
     ],
     [
      1797981714,
+     50.0
+    ],
+    [
+     1797982725,
      50.0
     ]
    ],
@@ -1447,10 +1451,10 @@
     "KXHIGHAUS-26DEC22-T72": 0.005,
     "KXHIGHLAX-26DEC22-B61.5": 0.995,
     "KXHIGHAUS-26DEC22-B76.5": 0.005,
-    "KXHIGHDEN-26DEC22-T32": 0.985,
+    "KXHIGHDEN-26DEC22-T32": 0.995,
     "KXHIGHAUS-26DEC22-B74.5": 0.995,
     "KXHIGHCHI-26DEC22-B53.5": 0.005,
-    "KXHIGHDEN-26DEC22-B32.5": 0.01
+    "KXHIGHDEN-26DEC22-B32.5": 0.005
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -2645,6 +2649,10 @@
     [
      1797981714,
      54.77000000000003
+    ],
+    [
+     1797982725,
+     54.77000000000003
     ]
    ],
    "marks": {
@@ -3373,10 +3381,10 @@
     "KXHIGHAUS-26DEC22-T72": 0.005,
     "KXHIGHLAX-26DEC22-B61.5": 0.995,
     "KXHIGHAUS-26DEC22-B76.5": 0.005,
-    "KXHIGHDEN-26DEC22-T32": 0.985,
+    "KXHIGHDEN-26DEC22-T32": 0.995,
     "KXHIGHAUS-26DEC22-B74.5": 0.995,
     "KXHIGHCHI-26DEC22-B53.5": 0.005,
-    "KXHIGHDEN-26DEC22-B32.5": 0.01
+    "KXHIGHDEN-26DEC22-B32.5": 0.005
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -4551,6 +4559,10 @@
     [
      1797981714,
      5.099238596483655
+    ],
+    [
+     1797982725,
+     5.099238596483655
     ]
    ],
    "marks": {
@@ -5278,10 +5290,10 @@
     "KXHIGHAUS-26DEC22-T72": 0.005,
     "KXHIGHLAX-26DEC22-B61.5": 0.995,
     "KXHIGHAUS-26DEC22-B76.5": 0.005,
-    "KXHIGHDEN-26DEC22-T32": 0.985,
+    "KXHIGHDEN-26DEC22-T32": 0.995,
     "KXHIGHAUS-26DEC22-B74.5": 0.995,
     "KXHIGHCHI-26DEC22-B53.5": 0.005,
-    "KXHIGHDEN-26DEC22-B32.5": 0.01
+    "KXHIGHDEN-26DEC22-B32.5": 0.005
    },
    "paused_until": 1798150688,
    "kill_reset_ts": 1797258843
