@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-22 14:24 UTC
+Stand: 2026-12-22 14:43 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,7 +8,7 @@ Stand: 2026-12-22 14:24 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| favorite | 54.38 | +8.8 % | 49.50 | 4.91 | 1 | 24 | 100.0 % | 0.7 % | – |
+| favorite | 54.27 | +8.5 % | 44.82 | 9.59 | 2 | 24 | 100.0 % | 0.7 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
@@ -21,6 +21,7 @@ Stand: 2026-12-22 14:24 UTC
 | Strategie | Markt | Seite | Anteile | Preis | Einsatz (€) | seit |
 |---|---|---|---|---|---|---|
 | favorite | Will the maximum temperature be 49-50° on Dec 22, 2026? — 49° to 50° | NO | 5.00 | 0.980 | 4.91 | 2026-12-22 |
+| favorite | Will the maximum temperature be 55-56° on Dec 22, 2026? — 55° to 56° | NO | 5.00 | 0.930 | 4.68 | 2026-12-22 |
 
 ## Zuletzt aufgelöst
 
@@ -45,12 +46,12 @@ Stand: 2026-12-22 14:24 UTC
 ## Letzter Zyklus
 
 - gescannt: 42
-- handelbar: 6
+- handelbar: 8
 - Signale: 1
-- gekauft: 1 (favorite:KXHIGHNY-26DEC22-B49.5:NO@0.980)
-- abgerechnet: 4
+- gekauft: 1 (favorite:KXHIGHCHI-26DEC22-B55.5:NO@0.930)
+- abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (36)
+- häufigste Ablehnungsgründe: zu wenig Volumen (34)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
