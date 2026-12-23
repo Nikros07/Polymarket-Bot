@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-22 23:38 UTC
+Stand: 2026-12-23 06:18 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-22 23:38 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 56.39 | +12.8 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 21.5 % | – |
+| momentum | 57.00 | +14.0 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 21.5 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 47.39 | -5.2 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
-| random_control | 28.17 | -43.7 % | 13.10 | 15.75 | 6 | 10 | 40.0 % | 51.0 % | bis 2026-12-29 |
-| reversion | 12.18 | -75.6 % | 12.14 | 2.07 | 1 | 19 | 15.8 % | 75.8 % | bis 2026-12-23 |
+| favorite | 47.42 | -5.2 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
+| random_control | 26.59 | -46.8 % | 13.10 | 13.06 | 5 | 11 | 36.4 % | 53.7 % | bis 2026-12-29 |
+| reversion | 12.17 | -75.7 % | 12.14 | 2.07 | 1 | 19 | 15.8 % | 75.8 % | bis 2026-12-23 |
 
 ## Offene Positionen
 
@@ -33,13 +33,13 @@ Stand: 2026-12-22 23:38 UTC
 | random_control | Will Nicolás Maduro be the leader of Venezuela end of 2026? | NO | 55.44 | 0.045 | 2.51 | 2026-12-12 |
 | random_control | Will Delcy Rodríguez be the leader of Venezuela end of 2026? | YES | 62.43 | 0.040 | 2.50 | 2026-12-12 |
 | random_control | Will Santa deliver between 8,200,000,000 and 8,300,000,000 gifts for … | NO | 37.24 | 0.064 | 2.39 | 2026-12-13 |
-| random_control | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 505m? | YES | 24.54 | 0.109 | 2.69 | 2026-12-14 |
 | random_control | Will Bitcoin dip to $30,000 by December 31, 2026? | YES | 44.86 | 0.070 | 3.15 | 2026-12-16 |
 
 ## Zuletzt aufgelöst
 
 | Strategie | Markt | Seite | Ergebnis | Gewinn (€) |
 |---|---|---|---|---|
+| random_control | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 505m? | YES | NO | -2.69 |
 | reversion | Iran full airspace closure by December 15, 2026? | YES | NO | -2.02 |
 | favorite | Israel x Iran ceasefire continues through December 15? | YES | YES | +0.14 |
 | momentum | Israel x Iran ceasefire continues through December 15? | YES | YES | +1.49 |
@@ -54,17 +54,16 @@ Stand: 2026-12-22 23:38 UTC
 | favorite | Strait of Hormuz traffic returns to normal by November 30? | NO | NO | +0.20 |
 | random_control | Strait of Hormuz traffic returns to normal by November 30? | NO | NO | +0.20 |
 | momentum | Will Bitcoin dip to $45,000 by December 31, 2026? | YES | YES | +4.20 |
-| momentum | Will Bitcoin dip to $50,000 by December 31, 2026? | YES | YES | +0.28 |
 
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 107
-- Signale: 41
+- handelbar: 113
+- Signale: 40
 - gekauft: 0 (–)
-- abgerechnet: 0
+- abgerechnet: 1
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (63); Kategorie-Grenze erreicht (unbekannt) (38); unklare Auflösung (Stichwort) (16); zu kurz vor Ende (10); zu wenig Liquidität (4); Preis über Höchstpreis (3)
+- häufigste Ablehnungsgründe: Ende zu weit weg (60); Kategorie-Grenze erreicht (unbekannt) (39); unklare Auflösung (Stichwort) (22); zu wenig Liquidität (3); zu kurz vor Ende (2); Preis über Höchstpreis (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
