@@ -1,21 +1,21 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1798006732,
+   "ts": 1798008026,
    "source": "kalshi",
    "enabled": true,
    "scanned": 54,
-   "eligible": 4,
+   "eligible": 5,
    "signals": 2,
    "opened": [
-    "favorite:KXHIGHNY-26DEC23-B64.5:NO@0.910"
+    "favorite:KXHIGHAUS-26DEC23-T66:NO@0.980"
    ],
    "settled": [],
    "waiting": [],
    "skipped": {
     "zu kurz vor Ende": 5,
     "nur 4.98 Anteile ≤ 0.98 erreichbar": 1,
-    "zu wenig Volumen": 45
+    "zu wenig Volumen": 44
    },
    "errors": [],
    "warnings": [
@@ -24,7 +24,7 @@
    "paused": [
     "random_control"
    ],
-   "arb_checked": 4,
+   "arb_checked": 5,
    "arb_found": []
   }
  },
@@ -705,6 +705,10 @@
     ],
     [
      1798006732,
+     50.0
+    ],
+    [
+     1798008026,
      50.0
     ]
    ],
@@ -1463,9 +1467,10 @@
     "KXHIGHCHI-26DEC22-B53.5": 0.005,
     "KXHIGHDEN-26DEC22-B32.5": 0.005,
     "KXHIGHAUS-26DEC23-T59": 0.005,
-    "KXHIGHAUS-26DEC23-B65.5": 0.91,
+    "KXHIGHAUS-26DEC23-B65.5": 0.95,
     "KXHIGHAUS-26DEC23-B59.5": 0.005,
-    "KXHIGHNY-26DEC23-B64.5": 0.095
+    "KXHIGHNY-26DEC23-B64.5": 0.055,
+    "KXHIGHAUS-26DEC23-T66": 0.03
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -1473,7 +1478,7 @@
   "favorite": {
    "strategy": "favorite",
    "start_bankroll": 50.0,
-   "cash": 40.24000000000003,
+   "cash": 35.33000000000003,
    "positions": [
     {
      "strategy": "favorite",
@@ -2008,6 +2013,26 @@
      "signal_price": 0.905,
      "signal_prob": null,
      "reason": "Favorit NO zu 0.905",
+     "closed_ts": null,
+     "outcome": null,
+     "payout": null,
+     "extra": {
+      "synthetic_book": false
+     }
+    },
+    {
+     "strategy": "favorite",
+     "market_id": "KXHIGHAUS-26DEC23-T66",
+     "question": "Will the maximum temperature be >66° on Dec 23, 2026? — 67° or above",
+     "category": "climate and weather",
+     "side": "NO",
+     "shares": 5.0,
+     "avg_price": 0.9800000000000001,
+     "fee": 0.01,
+     "opened_ts": 1798008026,
+     "signal_price": 0.97,
+     "signal_prob": null,
+     "reason": "Favorit NO zu 0.970",
      "closed_ts": null,
      "outcome": null,
      "payout": null,
@@ -2688,6 +2713,10 @@
     [
      1798006732,
      54.665000000000035
+    ],
+    [
+     1798008026,
+     54.805000000000035
     ]
    ],
    "marks": {
@@ -3421,9 +3450,10 @@
     "KXHIGHCHI-26DEC22-B53.5": 0.005,
     "KXHIGHDEN-26DEC22-B32.5": 0.005,
     "KXHIGHAUS-26DEC23-T59": 0.005,
-    "KXHIGHAUS-26DEC23-B65.5": 0.91,
+    "KXHIGHAUS-26DEC23-B65.5": 0.95,
     "KXHIGHAUS-26DEC23-B59.5": 0.005,
-    "KXHIGHNY-26DEC23-B64.5": 0.095
+    "KXHIGHNY-26DEC23-B64.5": 0.055,
+    "KXHIGHAUS-26DEC23-T66": 0.03
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -4606,6 +4636,10 @@
     [
      1798006732,
      5.099238596483655
+    ],
+    [
+     1798008026,
+     5.099238596483655
     ]
    ],
    "marks": {
@@ -5338,9 +5372,10 @@
     "KXHIGHCHI-26DEC22-B53.5": 0.005,
     "KXHIGHDEN-26DEC22-B32.5": 0.005,
     "KXHIGHAUS-26DEC23-T59": 0.005,
-    "KXHIGHAUS-26DEC23-B65.5": 0.91,
+    "KXHIGHAUS-26DEC23-B65.5": 0.95,
     "KXHIGHAUS-26DEC23-B59.5": 0.005,
-    "KXHIGHNY-26DEC23-B64.5": 0.095
+    "KXHIGHNY-26DEC23-B64.5": 0.055,
+    "KXHIGHAUS-26DEC23-T66": 0.03
    },
    "paused_until": 1798150688,
    "kill_reset_ts": 1797258843
