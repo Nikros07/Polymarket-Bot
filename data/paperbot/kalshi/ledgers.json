@@ -1,18 +1,21 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1797982725,
+   "ts": 1798006732,
    "source": "kalshi",
    "enabled": true,
-   "scanned": 84,
-   "eligible": 13,
-   "signals": 0,
-   "opened": [],
+   "scanned": 54,
+   "eligible": 4,
+   "signals": 2,
+   "opened": [
+    "favorite:KXHIGHNY-26DEC23-B64.5:NO@0.910"
+   ],
    "settled": [],
    "waiting": [],
    "skipped": {
-    "zu kurz vor Ende": 10,
-    "zu wenig Volumen": 61
+    "zu kurz vor Ende": 5,
+    "nur 4.98 Anteile ≤ 0.98 erreichbar": 1,
+    "zu wenig Volumen": 45
    },
    "errors": [],
    "warnings": [
@@ -21,7 +24,7 @@
    "paused": [
     "random_control"
    ],
-   "arb_checked": 13,
+   "arb_checked": 4,
    "arb_found": []
   }
  },
@@ -698,6 +701,10 @@
     ],
     [
      1797982725,
+     50.0
+    ],
+    [
+     1798006732,
      50.0
     ]
    ],
@@ -1438,12 +1445,12 @@
     "KXHIGHDEN-26DEC21-B62.5": 0.005,
     "KXHIGHNY-26DEC22-B47.5": 0.395,
     "KXHIGHNY-26DEC22-B45.5": 0.565,
-    "KXHIGHNY-26DEC22-B49.5": 0.005,
+    "KXHIGHNY-26DEC22-B49.5": 0.01,
     "KXHIGHNY-26DEC22-T50": 0.005,
     "KXHIGHCHI-26DEC22-B59.5": 0.005,
     "KXHIGHMIA-26DEC22-B80.5": 0.695,
     "KXHIGHMIA-26DEC22-B82.5": 0.12,
-    "KXHIGHCHI-26DEC22-B55.5": 0.005,
+    "KXHIGHCHI-26DEC22-B55.5": 0.01,
     "KXHIGHAUS-26DEC22-B72.5": 0.005,
     "KXHIGHLAX-26DEC22-T61": 0.005,
     "KXHIGHCHI-26DEC22-B57.5": 0.995,
@@ -1454,7 +1461,11 @@
     "KXHIGHDEN-26DEC22-T32": 0.995,
     "KXHIGHAUS-26DEC22-B74.5": 0.995,
     "KXHIGHCHI-26DEC22-B53.5": 0.005,
-    "KXHIGHDEN-26DEC22-B32.5": 0.005
+    "KXHIGHDEN-26DEC22-B32.5": 0.005,
+    "KXHIGHAUS-26DEC23-T59": 0.005,
+    "KXHIGHAUS-26DEC23-B65.5": 0.91,
+    "KXHIGHAUS-26DEC23-B59.5": 0.005,
+    "KXHIGHNY-26DEC23-B64.5": 0.095
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -1462,7 +1473,7 @@
   "favorite": {
    "strategy": "favorite",
    "start_bankroll": 50.0,
-   "cash": 44.82000000000003,
+   "cash": 40.24000000000003,
    "positions": [
     {
      "strategy": "favorite",
@@ -1977,6 +1988,26 @@
      "signal_price": 0.915,
      "signal_prob": null,
      "reason": "Favorit NO zu 0.915",
+     "closed_ts": null,
+     "outcome": null,
+     "payout": null,
+     "extra": {
+      "synthetic_book": false
+     }
+    },
+    {
+     "strategy": "favorite",
+     "market_id": "KXHIGHNY-26DEC23-B64.5",
+     "question": "Will the maximum temperature be 64-65° on Dec 23, 2026? — 64° to 65°",
+     "category": "climate and weather",
+     "side": "NO",
+     "shares": 5.0,
+     "avg_price": 0.9099999999999999,
+     "fee": 0.03,
+     "opened_ts": 1798006732,
+     "signal_price": 0.905,
+     "signal_prob": null,
+     "reason": "Favorit NO zu 0.905",
      "closed_ts": null,
      "outcome": null,
      "payout": null,
@@ -2653,6 +2684,10 @@
     [
      1797982725,
      54.77000000000003
+    ],
+    [
+     1798006732,
+     54.665000000000035
     ]
    ],
    "marks": {
@@ -3368,12 +3403,12 @@
     "KXHIGHDEN-26DEC21-B62.5": 0.005,
     "KXHIGHNY-26DEC22-B47.5": 0.395,
     "KXHIGHNY-26DEC22-B45.5": 0.565,
-    "KXHIGHNY-26DEC22-B49.5": 0.005,
+    "KXHIGHNY-26DEC22-B49.5": 0.01,
     "KXHIGHNY-26DEC22-T50": 0.005,
     "KXHIGHCHI-26DEC22-B59.5": 0.005,
     "KXHIGHMIA-26DEC22-B80.5": 0.695,
     "KXHIGHMIA-26DEC22-B82.5": 0.12,
-    "KXHIGHCHI-26DEC22-B55.5": 0.005,
+    "KXHIGHCHI-26DEC22-B55.5": 0.01,
     "KXHIGHAUS-26DEC22-B72.5": 0.005,
     "KXHIGHLAX-26DEC22-T61": 0.005,
     "KXHIGHCHI-26DEC22-B57.5": 0.995,
@@ -3384,7 +3419,11 @@
     "KXHIGHDEN-26DEC22-T32": 0.995,
     "KXHIGHAUS-26DEC22-B74.5": 0.995,
     "KXHIGHCHI-26DEC22-B53.5": 0.005,
-    "KXHIGHDEN-26DEC22-B32.5": 0.005
+    "KXHIGHDEN-26DEC22-B32.5": 0.005,
+    "KXHIGHAUS-26DEC23-T59": 0.005,
+    "KXHIGHAUS-26DEC23-B65.5": 0.91,
+    "KXHIGHAUS-26DEC23-B59.5": 0.005,
+    "KXHIGHNY-26DEC23-B64.5": 0.095
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -4563,6 +4602,10 @@
     [
      1797982725,
      5.099238596483655
+    ],
+    [
+     1798006732,
+     5.099238596483655
     ]
    ],
    "marks": {
@@ -5277,12 +5320,12 @@
     "KXHIGHDEN-26DEC21-B62.5": 0.005,
     "KXHIGHNY-26DEC22-B47.5": 0.395,
     "KXHIGHNY-26DEC22-B45.5": 0.565,
-    "KXHIGHNY-26DEC22-B49.5": 0.005,
+    "KXHIGHNY-26DEC22-B49.5": 0.01,
     "KXHIGHNY-26DEC22-T50": 0.005,
     "KXHIGHCHI-26DEC22-B59.5": 0.005,
     "KXHIGHMIA-26DEC22-B80.5": 0.695,
     "KXHIGHMIA-26DEC22-B82.5": 0.12,
-    "KXHIGHCHI-26DEC22-B55.5": 0.005,
+    "KXHIGHCHI-26DEC22-B55.5": 0.01,
     "KXHIGHAUS-26DEC22-B72.5": 0.005,
     "KXHIGHLAX-26DEC22-T61": 0.005,
     "KXHIGHCHI-26DEC22-B57.5": 0.995,
@@ -5293,7 +5336,11 @@
     "KXHIGHDEN-26DEC22-T32": 0.995,
     "KXHIGHAUS-26DEC22-B74.5": 0.995,
     "KXHIGHCHI-26DEC22-B53.5": 0.005,
-    "KXHIGHDEN-26DEC22-B32.5": 0.005
+    "KXHIGHDEN-26DEC22-B32.5": 0.005,
+    "KXHIGHAUS-26DEC23-T59": 0.005,
+    "KXHIGHAUS-26DEC23-B65.5": 0.91,
+    "KXHIGHAUS-26DEC23-B59.5": 0.005,
+    "KXHIGHNY-26DEC23-B64.5": 0.095
    },
    "paused_until": 1798150688,
    "kill_reset_ts": 1797258843
