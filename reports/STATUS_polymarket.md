@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-23 06:18 UTC
+Stand: 2026-12-23 06:40 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-23 06:18 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 57.00 | +14.0 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 21.5 % | – |
+| momentum | 57.03 | +14.1 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 21.5 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | favorite | 47.42 | -5.2 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
-| random_control | 26.59 | -46.8 % | 13.10 | 13.06 | 5 | 11 | 36.4 % | 53.7 % | bis 2026-12-29 |
-| reversion | 12.17 | -75.7 % | 12.14 | 2.07 | 1 | 19 | 15.8 % | 75.8 % | bis 2026-12-23 |
+| random_control | 26.56 | -46.9 % | 13.10 | 13.06 | 5 | 11 | 36.4 % | 53.8 % | bis 2026-12-29 |
+| reversion | 12.18 | -75.6 % | 12.14 | 2.07 | 1 | 19 | 15.8 % | 75.8 % | bis 2026-12-23 |
 
 ## Offene Positionen
 
@@ -58,12 +58,12 @@ Stand: 2026-12-23 06:18 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 113
-- Signale: 40
+- handelbar: 114
+- Signale: 42
 - gekauft: 0 (–)
-- abgerechnet: 1
+- abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (60); Kategorie-Grenze erreicht (unbekannt) (39); unklare Auflösung (Stichwort) (22); zu wenig Liquidität (3); zu kurz vor Ende (2); Preis über Höchstpreis (1)
+- häufigste Ablehnungsgründe: Ende zu weit weg (60); Kategorie-Grenze erreicht (unbekannt) (39); unklare Auflösung (Stichwort) (22); Preis über Höchstpreis (2); zu kurz vor Ende (2); zu wenig Liquidität (2); kein Orderbuch (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
