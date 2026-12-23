@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1798067881,
+   "ts": 1798068967,
    "source": "kalshi",
    "enabled": true,
    "scanned": 84,
@@ -718,6 +718,10 @@
     ],
     [
      1798067881,
+     50.0
+    ],
+    [
+     1798068967,
      50.0
     ]
    ],
@@ -1478,7 +1482,7 @@
     "KXHIGHAUS-26DEC23-T59": 0.005,
     "KXHIGHAUS-26DEC23-B65.5": 0.995,
     "KXHIGHAUS-26DEC23-B59.5": 0.005,
-    "KXHIGHNY-26DEC23-B64.5": 0.04,
+    "KXHIGHNY-26DEC23-B64.5": 0.03,
     "KXHIGHAUS-26DEC23-T66": 0.005,
     "KXHIGHAUS-26DEC23-B63.5": 0.005,
     "KXHIGHAUS-26DEC23-B61.5": 0.005,
@@ -2795,6 +2799,10 @@
     [
      1798067881,
      55.60500000000003
+    ],
+    [
+     1798068967,
+     55.65500000000004
     ]
    ],
    "marks": {
@@ -3528,7 +3536,7 @@
     "KXHIGHAUS-26DEC23-T59": 0.005,
     "KXHIGHAUS-26DEC23-B65.5": 0.995,
     "KXHIGHAUS-26DEC23-B59.5": 0.005,
-    "KXHIGHNY-26DEC23-B64.5": 0.04,
+    "KXHIGHNY-26DEC23-B64.5": 0.03,
     "KXHIGHAUS-26DEC23-T66": 0.005,
     "KXHIGHAUS-26DEC23-B63.5": 0.005,
     "KXHIGHAUS-26DEC23-B61.5": 0.005,
@@ -4745,6 +4753,10 @@
     [
      1798067881,
      5.099238596483655
+    ],
+    [
+     1798068967,
+     5.099238596483655
     ]
    ],
    "marks": {
@@ -5479,7 +5491,7 @@
     "KXHIGHAUS-26DEC23-T59": 0.005,
     "KXHIGHAUS-26DEC23-B65.5": 0.995,
     "KXHIGHAUS-26DEC23-B59.5": 0.005,
-    "KXHIGHNY-26DEC23-B64.5": 0.04,
+    "KXHIGHNY-26DEC23-B64.5": 0.03,
     "KXHIGHAUS-26DEC23-T66": 0.005,
     "KXHIGHAUS-26DEC23-B63.5": 0.005,
     "KXHIGHAUS-26DEC23-B61.5": 0.005,
