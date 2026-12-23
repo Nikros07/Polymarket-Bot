@@ -109,3 +109,7 @@
 {"ts": 1797950582, "strategy": "favorite", "event": "open", "market_id": "KXHIGHCHI-26DEC22-B55.5", "side": "NO", "shares": 5.0, "avg_price": 0.93, "fee": 0.03, "signal_price": 0.915, "signal_prob": null, "reason": "Favorit NO zu 0.915"}
 {"ts": 1798006732, "strategy": "favorite", "event": "open", "market_id": "KXHIGHNY-26DEC23-B64.5", "side": "NO", "shares": 5.0, "avg_price": 0.9099999999999999, "fee": 0.03, "signal_price": 0.905, "signal_prob": null, "reason": "Favorit NO zu 0.905"}
 {"ts": 1798008026, "strategy": "favorite", "event": "open", "market_id": "KXHIGHAUS-26DEC23-T66", "side": "NO", "shares": 5.0, "avg_price": 0.9800000000000001, "fee": 0.01, "signal_price": 0.97, "signal_prob": null, "reason": "Favorit NO zu 0.970"}
+{"ts": 1798034707, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHCHI-26DEC22-B55.5", "outcome": 0, "payout": 5.0, "pnl": 0.3199999999999994}
+{"ts": 1798034707, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHNY-26DEC22-B49.5", "outcome": 0, "payout": 5.0, "pnl": 0.08999999999999986}
+{"ts": 1798034707, "strategy": "favorite", "event": "open", "market_id": "KXHIGHLAX-26DEC23-T62", "side": "NO", "shares": 5.0, "avg_price": 0.95, "fee": 0.02, "signal_price": 0.945, "signal_prob": null, "reason": "Favorit NO zu 0.945"}
+{"ts": 1798034707, "strategy": "favorite", "event": "open", "market_id": "KXHIGHNY-26DEC23-B58.5", "side": "NO", "shares": 5.0, "avg_price": 0.93, "fee": 0.03, "signal_price": 0.915, "signal_prob": null, "reason": "Favorit NO zu 0.915"}
