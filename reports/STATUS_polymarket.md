@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-23 06:40 UTC
+Stand: 2026-12-23 14:05 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-23 06:40 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 57.03 | +14.1 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 21.5 % | – |
+| momentum | 57.29 | +14.6 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 21.5 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | favorite | 47.42 | -5.2 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
-| random_control | 26.56 | -46.9 % | 13.10 | 13.06 | 5 | 11 | 36.4 % | 53.8 % | bis 2026-12-29 |
-| reversion | 12.18 | -75.6 % | 12.14 | 2.07 | 1 | 19 | 15.8 % | 75.8 % | bis 2026-12-23 |
+| random_control | 27.48 | -45.0 % | 13.10 | 13.06 | 5 | 11 | 36.4 % | 53.8 % | bis 2026-12-29 |
+| reversion | 12.13 | -75.7 % | 9.80 | 4.41 | 3 | 19 | 15.8 % | 75.8 % | – |
 
 ## Offene Positionen
 
@@ -29,6 +29,8 @@ Stand: 2026-12-23 06:40 UTC
 | momentum | Will Bitcoin dip to $40,000 by December 31, 2026? | YES | 9.15 | 0.580 | 5.37 | 2026-12-05 |
 | momentum | Will Satoshi move any Bitcoin in 2026? | YES | 12.52 | 0.450 | 5.70 | 2026-12-05 |
 | reversion | Will the average Ornn H100 rental price in December 2026 be above $3.… | YES | 5.39 | 0.380 | 2.07 | 2026-12-02 |
+| reversion | Will Bitcoin dip to $42,000 December 21-27? | YES | 6.45 | 0.150 | 0.97 | 2026-12-23 |
+| reversion | Will the average Ornn H100 rental price in December 2026 be above $2.… | YES | 5.00 | 0.270 | 1.36 | 2026-12-23 |
 | random_control | Will Bitcoin dip to $35,000 by December 31, 2026? | YES | 25.49 | 0.098 | 2.51 | 2026-12-12 |
 | random_control | Will Nicolás Maduro be the leader of Venezuela end of 2026? | NO | 55.44 | 0.045 | 2.51 | 2026-12-12 |
 | random_control | Will Delcy Rodríguez be the leader of Venezuela end of 2026? | YES | 62.43 | 0.040 | 2.50 | 2026-12-12 |
@@ -58,12 +60,12 @@ Stand: 2026-12-23 06:40 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 114
-- Signale: 42
-- gekauft: 0 (–)
+- handelbar: 106
+- Signale: 40
+- gekauft: 2 (reversion:7957378:YES@0.150, reversion:7276619:YES@0.270)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (60); Kategorie-Grenze erreicht (unbekannt) (39); unklare Auflösung (Stichwort) (22); Preis über Höchstpreis (2); zu kurz vor Ende (2); zu wenig Liquidität (2); kein Orderbuch (1)
+- häufigste Ablehnungsgründe: Ende zu weit weg (52); Kategorie-Grenze erreicht (unbekannt) (34); zu kurz vor Ende (22); unklare Auflösung (Stichwort) (17); Mindestgröße über Obergrenze pro Markt (4); zu wenig Liquidität (3)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
