@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-24 14:30 UTC
+Stand: 2026-12-24 18:59 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-24 14:30 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 55.72 | +11.4 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 22.2 % | – |
+| momentum | 55.97 | +11.9 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 22.2 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | favorite | 47.42 | -5.2 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
-| random_control | 15.22 | -69.6 % | 13.10 | 13.06 | 5 | 11 | 36.4 % | 73.5 % | bis 2026-12-29 |
-| reversion | 10.54 | -78.9 % | 9.80 | 4.41 | 3 | 19 | 15.8 % | 79.0 % | – |
+| random_control | 15.14 | -69.7 % | 13.10 | 13.06 | 5 | 11 | 36.4 % | 73.6 % | bis 2026-12-29 |
+| reversion | 10.57 | -78.9 % | 9.80 | 4.41 | 3 | 19 | 15.8 % | 79.0 % | – |
 
 ## Offene Positionen
 
@@ -60,12 +60,12 @@ Stand: 2026-12-24 14:30 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 115
-- Signale: 52
+- handelbar: 127
+- Signale: 70
 - gekauft: 0 (–)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (51); Kategorie-Grenze erreicht (unbekannt) (47); zu kurz vor Ende (20); unklare Auflösung (Stichwort) (13); Mindestgröße über Obergrenze pro Markt (5); zu wenig Liquidität (1)
+- häufigste Ablehnungsgründe: Kategorie-Grenze erreicht (unbekannt) (60); Ende zu weit weg (56); unklare Auflösung (Stichwort) (10); Mindestgröße über Obergrenze pro Markt (8); zu kurz vor Ende (6); Preis über Höchstpreis (1); zu wenig Liquidität (1); Spread zu groß (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
