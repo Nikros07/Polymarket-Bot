@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-23 23:36 UTC
+Stand: 2026-12-24 06:26 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-23 23:36 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 56.53 | +13.1 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 21.5 % | – |
+| momentum | 55.97 | +11.9 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 21.9 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | favorite | 47.41 | -5.2 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
-| random_control | 16.49 | -67.0 % | 13.10 | 13.06 | 5 | 11 | 36.4 % | 71.3 % | bis 2026-12-29 |
-| reversion | 11.23 | -77.5 % | 9.80 | 4.41 | 3 | 19 | 15.8 % | 77.6 % | – |
+| random_control | 15.29 | -69.4 % | 13.10 | 13.06 | 5 | 11 | 36.4 % | 73.4 % | bis 2026-12-29 |
+| reversion | 10.77 | -78.5 % | 9.80 | 4.41 | 3 | 19 | 15.8 % | 78.6 % | – |
 
 ## Offene Positionen
 
@@ -60,12 +60,12 @@ Stand: 2026-12-23 23:36 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 114
-- Signale: 47
+- handelbar: 119
+- Signale: 45
 - gekauft: 0 (–)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (59); Kategorie-Grenze erreicht (unbekannt) (39); unklare Auflösung (Stichwort) (16); zu kurz vor Ende (11); Mindestgröße über Obergrenze pro Markt (4); Spread zu groß (3); Preis über Höchstpreis (1)
+- häufigste Ablehnungsgründe: Ende zu weit weg (63); Kategorie-Grenze erreicht (unbekannt) (40); unklare Auflösung (Stichwort) (13); zu kurz vor Ende (4); Mindestgröße über Obergrenze pro Markt (3); Spread zu groß (1); zu wenig Liquidität (1); Preis über Höchstpreis (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
