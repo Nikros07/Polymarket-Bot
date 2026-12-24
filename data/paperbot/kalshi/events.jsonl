@@ -120,3 +120,4 @@
 {"ts": 1798122646, "strategy": "favorite", "event": "open", "market_id": "KXHIGHNY-26DEC24-B66.5", "side": "NO", "shares": 5.0, "avg_price": 0.97, "fee": 0.02, "signal_price": 0.965, "signal_prob": null, "reason": "Favorit NO zu 0.965"}
 {"ts": 1798138793, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHLAX-26DEC23-T62", "outcome": 0, "payout": 5.0, "pnl": 0.23000000000000043}
 {"ts": 1798138793, "strategy": "favorite", "event": "open", "market_id": "KXHIGHDEN-26DEC24-B46.5", "side": "NO", "shares": 5.0, "avg_price": 0.95, "fee": 0.02, "signal_price": 0.94, "signal_prob": null, "reason": "Favorit NO zu 0.940"}
+{"ts": 1798154375, "strategy": "random_control", "event": "resume"}
