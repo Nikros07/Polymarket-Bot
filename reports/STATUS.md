@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-24 19:00 UTC
+Stand: 2026-12-24 23:19 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-24 19:00 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| favorite | 56.02 | +12.0 % | 41.37 | 14.51 | 3 | 30 | 100.0 % | 0.7 % | – |
+| favorite | 56.30 | +12.6 % | 41.37 | 14.51 | 3 | 30 | 100.0 % | 0.7 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | reversion | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| random_control | 5.10 | -89.8 % | 5.10 | 0.00 | 0 | 25 | 0.0 % | 89.4 % | bis 2026-12-24 |
+| random_control | 5.10 | -89.8 % | 5.10 | 0.00 | 0 | 25 | 0.0 % | 89.4 % | – |
 
 ## Offene Positionen
 
@@ -47,12 +47,12 @@ Stand: 2026-12-24 19:00 UTC
 ## Letzter Zyklus
 
 - gescannt: 84
-- handelbar: 16
-- Signale: 4
-- gekauft: 1 (favorite:KXHIGHDEN-26DEC24-B46.5:NO@0.950)
-- abgerechnet: 1
+- handelbar: 12
+- Signale: 0
+- gekauft: 0 (–)
+- abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (68); Preis über Höchstpreis (3)
+- häufigste Ablehnungsgründe: zu wenig Volumen (63); zu kurz vor Ende (9)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
