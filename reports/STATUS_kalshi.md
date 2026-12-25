@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-24 23:19 UTC
+Stand: 2026-12-25 06:31 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,7 +8,7 @@ Stand: 2026-12-24 23:19 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| favorite | 56.30 | +12.6 % | 41.37 | 14.51 | 3 | 30 | 100.0 % | 0.7 % | – |
+| favorite | 56.16 | +12.3 % | 36.46 | 19.42 | 4 | 30 | 100.0 % | 0.7 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
@@ -23,6 +23,7 @@ Stand: 2026-12-24 23:19 UTC
 | favorite | Will the maximum temperature be 83-84° on Dec 24, 2026? — 83° to 84° | NO | 5.00 | 0.970 | 4.87 | 2026-12-24 |
 | favorite | Will the maximum temperature be 66-67° on Dec 24, 2026? — 66° to 67° | NO | 5.00 | 0.970 | 4.87 | 2026-12-24 |
 | favorite | Will the maximum temperature be 46-47° on Dec 24, 2026? — 46° to 47° | NO | 5.00 | 0.950 | 4.77 | 2026-12-24 |
+| favorite | Will the maximum temperature be <67° on Dec 25, 2026? — 66° or below | YES | 5.00 | 0.980 | 4.91 | 2026-12-25 |
 
 ## Zuletzt aufgelöst
 
@@ -46,13 +47,13 @@ Stand: 2026-12-24 23:19 UTC
 
 ## Letzter Zyklus
 
-- gescannt: 84
-- handelbar: 12
-- Signale: 0
-- gekauft: 0 (–)
+- gescannt: 54
+- handelbar: 8
+- Signale: 2
+- gekauft: 1 (favorite:KXHIGHMIA-26DEC25-T67:YES@0.980)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (63); zu kurz vor Ende (9)
+- häufigste Ablehnungsgründe: zu wenig Volumen (39); zu kurz vor Ende (7); Mindestgröße über Obergrenze pro Markt (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
