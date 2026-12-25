@@ -1,28 +1,18 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1798224819,
+   "ts": 1798225639,
    "source": "kalshi",
    "enabled": true,
    "scanned": 84,
    "eligible": 14,
-   "signals": 8,
-   "opened": [
-    "favorite:KXHIGHNY-26DEC25-B53.5:NO@0.930",
-    "random_control:KXHIGHNY-26DEC25-B53.5:YES@0.080",
-    "favorite:KXHIGHNY-26DEC25-B55.5:YES@0.920",
-    "favorite:KXHIGHLAX-26DEC25-B67.5:NO@0.960",
-    "random_control:KXHIGHLAX-26DEC25-B67.5:YES@0.050"
-   ],
-   "settled": [
-    "favorite:KXHIGHDEN-26DEC24-B46.5",
-    "favorite:KXHIGHMIA-26DEC24-B83.5",
-    "favorite:KXHIGHNY-26DEC24-B66.5"
-   ],
+   "signals": 3,
+   "opened": [],
+   "settled": [],
    "waiting": [],
    "skipped": {
     "Mindestgröße über Obergrenze pro Markt": 2,
-    "nur 4.96 Anteile ≤ 0.98 erreichbar": 1,
+    "Kategorie-Grenze erreicht (climate and weather)": 1,
     "zu wenig Volumen": 70
    },
    "errors": [],
@@ -763,6 +753,10 @@
     ],
     [
      1798224819,
+     50.0
+    ],
+    [
+     1798225639,
      50.0
     ]
    ],
@@ -1562,20 +1556,20 @@
     "KXHIGHDEN-26DEC24-B42.5": 0.005,
     "KXHIGHAUS-26DEC24-B54.5": 0.995,
     "KXHIGHDEN-26DEC24-B44.5": 0.995,
-    "KXHIGHNY-26DEC25-B53.5": 0.07500000000000001,
+    "KXHIGHNY-26DEC25-B53.5": 0.08,
     "KXHIGHNY-26DEC25-T58": 0.005,
     "KXHIGHNY-26DEC25-B57.5": 0.005,
-    "KXHIGHNY-26DEC25-B55.5": 0.91,
+    "KXHIGHNY-26DEC25-B55.5": 0.915,
     "KXHIGHMIA-26DEC25-T67": 0.995,
     "KXHIGHNY-26DEC25-B51.5": 0.005,
     "KXHIGHNY-26DEC25-T51": 0.005,
     "KXHIGHMIA-26DEC25-T74": 0.005,
     "KXHIGHMIA-26DEC25-B67.5": 0.005,
     "KXHIGHMIA-26DEC25-B69.5": 0.005,
-    "KXHIGHLAX-26DEC25-T67": 0.94,
+    "KXHIGHLAX-26DEC25-T67": 0.96,
     "KXHIGHPHIL-26DEC25-B47.5": 0.995,
-    "KXHIGHCHI-26DEC25-B37.5": 0.51,
-    "KXHIGHLAX-26DEC25-B67.5": 0.045
+    "KXHIGHCHI-26DEC25-B37.5": 0.575,
+    "KXHIGHLAX-26DEC25-B67.5": 0.025
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -3050,6 +3044,10 @@
     [
      1798224819,
      56.25500000000003
+    ],
+    [
+     1798225639,
+     56.35500000000004
     ]
    ],
    "marks": {
@@ -3815,20 +3813,20 @@
     "KXHIGHDEN-26DEC24-B42.5": 0.005,
     "KXHIGHAUS-26DEC24-B54.5": 0.995,
     "KXHIGHDEN-26DEC24-B44.5": 0.995,
-    "KXHIGHNY-26DEC25-B53.5": 0.07500000000000001,
+    "KXHIGHNY-26DEC25-B53.5": 0.08,
     "KXHIGHNY-26DEC25-T58": 0.005,
     "KXHIGHNY-26DEC25-B57.5": 0.005,
-    "KXHIGHNY-26DEC25-B55.5": 0.91,
+    "KXHIGHNY-26DEC25-B55.5": 0.915,
     "KXHIGHMIA-26DEC25-T67": 0.995,
     "KXHIGHNY-26DEC25-B51.5": 0.005,
     "KXHIGHNY-26DEC25-T51": 0.005,
     "KXHIGHMIA-26DEC25-T74": 0.005,
     "KXHIGHMIA-26DEC25-B67.5": 0.005,
     "KXHIGHMIA-26DEC25-B69.5": 0.005,
-    "KXHIGHLAX-26DEC25-T67": 0.94,
+    "KXHIGHLAX-26DEC25-T67": 0.96,
     "KXHIGHPHIL-26DEC25-B47.5": 0.995,
-    "KXHIGHCHI-26DEC25-B37.5": 0.51,
-    "KXHIGHLAX-26DEC25-B67.5": 0.045
+    "KXHIGHCHI-26DEC25-B37.5": 0.575,
+    "KXHIGHLAX-26DEC25-B67.5": 0.025
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -5103,6 +5101,10 @@
     [
      1798224819,
      4.976438596483655
+    ],
+    [
+     1798225639,
+     4.850238596483655
     ]
    ],
    "marks": {
@@ -5876,20 +5878,20 @@
     "KXHIGHDEN-26DEC24-B42.5": 0.005,
     "KXHIGHAUS-26DEC24-B54.5": 0.995,
     "KXHIGHDEN-26DEC24-B44.5": 0.995,
-    "KXHIGHNY-26DEC25-B53.5": 0.07500000000000001,
+    "KXHIGHNY-26DEC25-B53.5": 0.08,
     "KXHIGHNY-26DEC25-T58": 0.005,
     "KXHIGHNY-26DEC25-B57.5": 0.005,
-    "KXHIGHNY-26DEC25-B55.5": 0.91,
+    "KXHIGHNY-26DEC25-B55.5": 0.915,
     "KXHIGHMIA-26DEC25-T67": 0.995,
     "KXHIGHNY-26DEC25-B51.5": 0.005,
     "KXHIGHNY-26DEC25-T51": 0.005,
     "KXHIGHMIA-26DEC25-T74": 0.005,
     "KXHIGHMIA-26DEC25-B67.5": 0.005,
     "KXHIGHMIA-26DEC25-B69.5": 0.005,
-    "KXHIGHLAX-26DEC25-T67": 0.94,
+    "KXHIGHLAX-26DEC25-T67": 0.96,
     "KXHIGHPHIL-26DEC25-B47.5": 0.995,
-    "KXHIGHCHI-26DEC25-B37.5": 0.51,
-    "KXHIGHLAX-26DEC25-B67.5": 0.045
+    "KXHIGHCHI-26DEC25-B37.5": 0.575,
+    "KXHIGHLAX-26DEC25-B67.5": 0.025
    },
    "paused_until": null,
    "kill_reset_ts": 1798154375
