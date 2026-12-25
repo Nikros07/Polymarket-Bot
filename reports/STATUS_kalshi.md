@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-25 06:31 UTC
+Stand: 2026-12-25 07:07 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,7 +8,7 @@ Stand: 2026-12-25 06:31 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| favorite | 56.16 | +12.3 % | 36.46 | 19.42 | 4 | 30 | 100.0 % | 0.7 % | – |
+| favorite | 56.19 | +12.4 % | 36.46 | 19.42 | 4 | 30 | 100.0 % | 0.7 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
@@ -47,13 +47,13 @@ Stand: 2026-12-25 06:31 UTC
 
 ## Letzter Zyklus
 
-- gescannt: 54
-- handelbar: 8
-- Signale: 2
-- gekauft: 1 (favorite:KXHIGHMIA-26DEC25-T67:YES@0.980)
+- gescannt: 48
+- handelbar: 9
+- Signale: 3
+- gekauft: 0 (–)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (39); zu kurz vor Ende (7); Mindestgröße über Obergrenze pro Markt (1)
+- häufigste Ablehnungsgründe: zu wenig Volumen (35); zu kurz vor Ende (4); Preis über Höchstpreis (3)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
