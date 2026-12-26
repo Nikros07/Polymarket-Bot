@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-26 22:06 UTC
+Stand: 2026-12-26 22:31 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -12,9 +12,9 @@ Stand: 2026-12-26 22:06 UTC
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 47.48 | -5.0 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
-| random_control | 14.15 | -71.7 % | 13.10 | 10.67 | 4 | 12 | 33.3 % | 75.4 % | bis 2026-12-29 |
-| reversion | 10.70 | -78.6 % | 9.80 | 4.41 | 3 | 19 | 15.8 % | 79.2 % | – |
+| favorite | 47.47 | -5.1 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
+| random_control | 14.09 | -71.8 % | 13.10 | 10.67 | 4 | 12 | 33.3 % | 75.5 % | bis 2026-12-29 |
+| reversion | 10.68 | -78.6 % | 9.80 | 4.41 | 3 | 19 | 15.8 % | 79.2 % | – |
 
 ## Offene Positionen
 
@@ -59,12 +59,13 @@ Stand: 2026-12-26 22:06 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 106
-- Signale: 56
+- handelbar: 109
+- Signale: 59
 - gekauft: 0 (–)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (60); Kategorie-Grenze erreicht (unbekannt) (49); zu kurz vor Ende (18); unklare Auflösung (Stichwort) (11); zu wenig Liquidität (5); Preis über Höchstpreis (2); Mindestgröße über Obergrenze pro Markt (2); kein Orderbuch (2)
-- keine Fehler
+- häufigste Ablehnungsgründe: Ende zu weit weg (68); Kategorie-Grenze erreicht (unbekannt) (50); unklare Auflösung (Stichwort) (12); zu wenig Liquidität (6); zu kurz vor Ende (5); Spread zu groß (4); Preis über Höchstpreis (2); kein Orderbuch (2)
+- Fehler:
+  - Orderbuch 6753654: HTTP 404 bei https://clob.polymarket.com/book?token_id=104577459727858148588031419345136695469581668346991690106772943675478705246168
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
