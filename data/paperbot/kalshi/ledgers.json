@@ -1,7 +1,7 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1798265836,
+   "ts": 1798267783,
    "source": "kalshi",
    "enabled": true,
    "scanned": 54,
@@ -760,6 +760,10 @@
     ],
     [
      1798265836,
+     50.0
+    ],
+    [
+     1798267783,
      50.0
     ]
    ],
@@ -1573,7 +1577,7 @@
     "KXHIGHPHIL-26DEC25-B47.5": 0.995,
     "KXHIGHCHI-26DEC25-B37.5": 0.575,
     "KXHIGHLAX-26DEC25-B67.5": 0.005,
-    "KXHIGHLAX-26DEC26-B73.5": 0.14500000000000002
+    "KXHIGHLAX-26DEC26-B73.5": 0.135
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -3056,6 +3060,10 @@
     [
      1798265836,
      57.155000000000044
+    ],
+    [
+     1798267783,
+     57.155000000000044
     ]
    ],
    "marks": {
@@ -3835,7 +3843,7 @@
     "KXHIGHPHIL-26DEC25-B47.5": 0.995,
     "KXHIGHCHI-26DEC25-B37.5": 0.575,
     "KXHIGHLAX-26DEC25-B67.5": 0.005,
-    "KXHIGHLAX-26DEC26-B73.5": 0.14500000000000002
+    "KXHIGHLAX-26DEC26-B73.5": 0.135
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -5118,6 +5126,10 @@
     [
      1798265836,
      4.349038596483655
+    ],
+    [
+     1798267783,
+     4.349038596483655
     ]
    ],
    "marks": {
@@ -5905,7 +5917,7 @@
     "KXHIGHPHIL-26DEC25-B47.5": 0.995,
     "KXHIGHCHI-26DEC25-B37.5": 0.575,
     "KXHIGHLAX-26DEC25-B67.5": 0.005,
-    "KXHIGHLAX-26DEC26-B73.5": 0.14500000000000002
+    "KXHIGHLAX-26DEC26-B73.5": 0.135
    },
    "paused_until": null,
    "kill_reset_ts": 1798154375
