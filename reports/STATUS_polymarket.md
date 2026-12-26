@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-26 13:29 UTC
+Stand: 2026-12-26 13:50 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -59,12 +59,12 @@ Stand: 2026-12-26 13:29 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 95
-- Signale: 51
+- handelbar: 94
+- Signale: 48
 - gekauft: 0 (–)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (60); Kategorie-Grenze erreicht (unbekannt) (40); zu kurz vor Ende (31); Spread zu groß (9); unklare Auflösung (Stichwort) (9); zu wenig Liquidität (5); kein Orderbuch (2)
+- häufigste Ablehnungsgründe: Ende zu weit weg (61); Kategorie-Grenze erreicht (unbekannt) (39); zu kurz vor Ende (32); unklare Auflösung (Stichwort) (8); Spread zu groß (6); zu wenig Liquidität (5); kein Orderbuch (2); Mindestgröße über Obergrenze pro Markt (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
