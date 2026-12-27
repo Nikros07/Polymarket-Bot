@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-27 22:30 UTC
+Stand: 2026-12-27 22:43 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,7 +8,7 @@ Stand: 2026-12-27 22:30 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| favorite | 57.78 | +15.6 % | 43.20 | 14.41 | 3 | 38 | 100.0 % | 0.7 % | – |
+| favorite | 57.73 | +15.5 % | 38.33 | 19.28 | 4 | 38 | 100.0 % | 0.7 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
@@ -23,6 +23,7 @@ Stand: 2026-12-27 22:30 UTC
 | favorite | Will the maximum temperature be 75-76° on Dec 27, 2026? — 75° to 76° | NO | 5.00 | 0.940 | 4.72 | 2026-12-27 |
 | favorite | Will the maximum temperature be 46-47° on Dec 27, 2026? — 46° to 47° | YES | 5.00 | 0.960 | 4.82 | 2026-12-27 |
 | favorite | Will the maximum temperature be 48-49° on Dec 27, 2026? — 48° to 49° | NO | 5.00 | 0.970 | 4.87 | 2026-12-27 |
+| favorite | Will the maximum temperature be 71-72° on Dec 27, 2026? — 71° to 72° | YES | 5.00 | 0.970 | 4.87 | 2026-12-27 |
 | random_control | Will the maximum temperature be 48-49° on Dec 27, 2026? — 48° to 49° | YES | 7.98 | 0.040 | 0.35 | 2026-12-27 |
 
 ## Zuletzt aufgelöst
@@ -49,11 +50,11 @@ Stand: 2026-12-27 22:30 UTC
 
 - gescannt: 84
 - handelbar: 22
-- Signale: 4
-- gekauft: 3 (favorite:KXHIGHNY-26DEC27-B46.5:YES@0.960, favorite:KXHIGHNY-26DEC27-B48.5:NO@0.970, random_control:KXHIGHNY-26DEC27-B48.5:YES@0.040)
+- Signale: 5
+- gekauft: 1 (favorite:KXHIGHLAX-26DEC27-B71.5:YES@0.970)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (62); Mindestgröße über Obergrenze pro Markt (1)
+- häufigste Ablehnungsgründe: zu wenig Volumen (62); Mindestgröße über Obergrenze pro Markt (3); Kategorie-Grenze erreicht (climate and weather) (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
