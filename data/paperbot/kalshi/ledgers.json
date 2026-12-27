@@ -1,21 +1,20 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1798410634,
+   "ts": 1798411393,
    "source": "kalshi",
    "enabled": true,
    "scanned": 84,
    "eligible": 22,
-   "signals": 4,
+   "signals": 5,
    "opened": [
-    "favorite:KXHIGHNY-26DEC27-B46.5:YES@0.960",
-    "favorite:KXHIGHNY-26DEC27-B48.5:NO@0.970",
-    "random_control:KXHIGHNY-26DEC27-B48.5:YES@0.040"
+    "favorite:KXHIGHLAX-26DEC27-B71.5:YES@0.970"
    ],
    "settled": [],
    "waiting": [],
    "skipped": {
-    "Mindestgröße über Obergrenze pro Markt": 1,
+    "Mindestgröße über Obergrenze pro Markt": 3,
+    "Kategorie-Grenze erreicht (climate and weather)": 1,
     "zu wenig Volumen": 62
    },
    "errors": [],
@@ -804,6 +803,10 @@
     ],
     [
      1798410634,
+     50.0
+    ],
+    [
+     1798411393,
      50.0
     ]
    ],
@@ -1642,8 +1645,8 @@
     "KXHIGHAUS-26DEC26-B77.5": 0.005,
     "KXHIGHCHI-26DEC27-B46.5": 0.005,
     "KXHIGHLAX-26DEC27-B75.5": 0.005,
-    "KXHIGHLAX-26DEC27-B71.5": 0.985,
-    "KXHIGHLAX-26DEC27-B73.5": 0.015,
+    "KXHIGHLAX-26DEC27-B71.5": 0.965,
+    "KXHIGHLAX-26DEC27-B73.5": 0.025,
     "KXHIGHNY-26DEC27-B46.5": 0.955,
     "KXHIGHCHI-26DEC27-B42.5": 0.005,
     "KXHIGHNY-26DEC27-T46": 0.005,
@@ -1669,7 +1672,7 @@
   "favorite": {
    "strategy": "favorite",
    "start_bankroll": 50.0,
-   "cash": 43.20000000000004,
+   "cash": 38.33000000000004,
    "positions": [
     {
      "strategy": "favorite",
@@ -2490,6 +2493,26 @@
      "extra": {
       "synthetic_book": false
      }
+    },
+    {
+     "strategy": "favorite",
+     "market_id": "KXHIGHLAX-26DEC27-B71.5",
+     "question": "Will the maximum temperature be 71-72° on Dec 27, 2026? — 71° to 72°",
+     "category": "climate and weather",
+     "side": "YES",
+     "shares": 5.0,
+     "avg_price": 0.97,
+     "fee": 0.02,
+     "opened_ts": 1798411393,
+     "signal_price": 0.965,
+     "signal_prob": null,
+     "reason": "Favorit YES zu 0.965",
+     "closed_ts": null,
+     "outcome": null,
+     "payout": null,
+     "extra": {
+      "synthetic_book": false
+     }
     }
    ],
    "equity_history": [
@@ -3264,6 +3287,10 @@
     [
      1798410634,
      57.77500000000004
+    ],
+    [
+     1798411393,
+     57.73000000000005
     ]
    ],
    "marks": {
@@ -4063,8 +4090,8 @@
     "KXHIGHAUS-26DEC26-B77.5": 0.005,
     "KXHIGHCHI-26DEC27-B46.5": 0.005,
     "KXHIGHLAX-26DEC27-B75.5": 0.005,
-    "KXHIGHLAX-26DEC27-B71.5": 0.985,
-    "KXHIGHLAX-26DEC27-B73.5": 0.015,
+    "KXHIGHLAX-26DEC27-B71.5": 0.965,
+    "KXHIGHLAX-26DEC27-B73.5": 0.025,
     "KXHIGHNY-26DEC27-B46.5": 0.955,
     "KXHIGHCHI-26DEC27-B42.5": 0.005,
     "KXHIGHNY-26DEC27-T46": 0.005,
@@ -5425,6 +5452,10 @@
     [
      1798410634,
      4.1913385964836545
+    ],
+    [
+     1798411393,
+     4.1913385964836545
     ]
    ],
    "marks": {
@@ -6235,8 +6266,8 @@
     "KXHIGHAUS-26DEC26-B77.5": 0.005,
     "KXHIGHCHI-26DEC27-B46.5": 0.005,
     "KXHIGHLAX-26DEC27-B75.5": 0.005,
-    "KXHIGHLAX-26DEC27-B71.5": 0.985,
-    "KXHIGHLAX-26DEC27-B73.5": 0.015,
+    "KXHIGHLAX-26DEC27-B71.5": 0.965,
+    "KXHIGHLAX-26DEC27-B73.5": 0.025,
     "KXHIGHNY-26DEC27-B46.5": 0.955,
     "KXHIGHCHI-26DEC27-B42.5": 0.005,
     "KXHIGHNY-26DEC27-T46": 0.005,
