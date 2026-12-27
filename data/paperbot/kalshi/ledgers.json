@@ -1,25 +1,25 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1798324288,
+   "ts": 1798351386,
    "source": "kalshi",
    "enabled": true,
-   "scanned": 84,
-   "eligible": 23,
-   "signals": 2,
+   "scanned": 54,
+   "eligible": 0,
+   "signals": 0,
    "opened": [],
    "settled": [],
    "waiting": [],
    "skipped": {
-    "kein Orderbuch": 2,
-    "zu wenig Volumen": 61
+    "zu kurz vor Ende": 7,
+    "zu wenig Volumen": 47
    },
    "errors": [],
    "warnings": [
     "weather: kein Wettermodell – erst `backtest --source kalshi` (kauft nichts)"
    ],
    "paused": [],
-   "arb_checked": 23,
+   "arb_checked": 0,
    "arb_found": []
   }
  },
@@ -780,6 +780,10 @@
     ],
     [
      1798324288,
+     50.0
+    ],
+    [
+     1798351386,
      50.0
     ]
    ],
@@ -1598,7 +1602,7 @@
     "KXHIGHLAX-26DEC26-B71.5": 0.995,
     "KXHIGHCHI-26DEC26-B41.5": 0.005,
     "KXHIGHNY-26DEC26-B44.5": 0.005,
-    "KXHIGHCHI-26DEC26-B43.5": 0.985,
+    "KXHIGHCHI-26DEC26-B43.5": 0.99,
     "KXHIGHNY-26DEC26-B48.5": 0.005,
     "KXHIGHDEN-26DEC26-T44": 0.005,
     "KXHIGHMIA-26DEC26-B73.5": 0.005,
@@ -3138,6 +3142,10 @@
     [
      1798324288,
      57.53500000000003
+    ],
+    [
+     1798351386,
+     57.56000000000004
     ]
    ],
    "marks": {
@@ -3918,7 +3926,7 @@
     "KXHIGHLAX-26DEC26-B71.5": 0.995,
     "KXHIGHCHI-26DEC26-B41.5": 0.005,
     "KXHIGHNY-26DEC26-B44.5": 0.005,
-    "KXHIGHCHI-26DEC26-B43.5": 0.985,
+    "KXHIGHCHI-26DEC26-B43.5": 0.99,
     "KXHIGHNY-26DEC26-B48.5": 0.005,
     "KXHIGHDEN-26DEC26-T44": 0.005,
     "KXHIGHMIA-26DEC26-B73.5": 0.005,
@@ -5238,6 +5246,10 @@
     [
      1798324288,
      4.261238596483655
+    ],
+    [
+     1798351386,
+     4.261238596483655
     ]
    ],
    "marks": {
@@ -6028,7 +6040,7 @@
     "KXHIGHLAX-26DEC26-B71.5": 0.995,
     "KXHIGHCHI-26DEC26-B41.5": 0.005,
     "KXHIGHNY-26DEC26-B44.5": 0.005,
-    "KXHIGHCHI-26DEC26-B43.5": 0.985,
+    "KXHIGHCHI-26DEC26-B43.5": 0.99,
     "KXHIGHNY-26DEC26-B48.5": 0.005,
     "KXHIGHDEN-26DEC26-T44": 0.005,
     "KXHIGHMIA-26DEC26-B73.5": 0.005,
