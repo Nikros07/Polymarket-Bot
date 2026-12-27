@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-27 14:04 UTC
+Stand: 2026-12-27 22:30 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,19 +8,22 @@ Stand: 2026-12-27 14:04 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| favorite | 57.57 | +15.1 % | 52.89 | 4.72 | 1 | 38 | 100.0 % | 0.7 % | – |
+| favorite | 57.78 | +15.6 % | 43.20 | 14.41 | 3 | 38 | 100.0 % | 0.7 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | reversion | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| random_control | 4.26 | -91.5 % | 4.26 | 0.00 | 0 | 27 | 0.0 % | 91.2 % | – |
+| random_control | 4.19 | -91.6 % | 3.91 | 0.35 | 1 | 27 | 0.0 % | 91.3 % | – |
 
 ## Offene Positionen
 
 | Strategie | Markt | Seite | Anteile | Preis | Einsatz (€) | seit |
 |---|---|---|---|---|---|---|
 | favorite | Will the maximum temperature be 75-76° on Dec 27, 2026? — 75° to 76° | NO | 5.00 | 0.940 | 4.72 | 2026-12-27 |
+| favorite | Will the maximum temperature be 46-47° on Dec 27, 2026? — 46° to 47° | YES | 5.00 | 0.960 | 4.82 | 2026-12-27 |
+| favorite | Will the maximum temperature be 48-49° on Dec 27, 2026? — 48° to 49° | NO | 5.00 | 0.970 | 4.87 | 2026-12-27 |
+| random_control | Will the maximum temperature be 48-49° on Dec 27, 2026? — 48° to 49° | YES | 7.98 | 0.040 | 0.35 | 2026-12-27 |
 
 ## Zuletzt aufgelöst
 
@@ -44,13 +47,13 @@ Stand: 2026-12-27 14:04 UTC
 
 ## Letzter Zyklus
 
-- gescannt: 42
-- handelbar: 2
-- Signale: 2
-- gekauft: 1 (favorite:KXHIGHLAX-26DEC27-B75.5:NO@0.940)
+- gescannt: 84
+- handelbar: 22
+- Signale: 4
+- gekauft: 3 (favorite:KXHIGHNY-26DEC27-B46.5:YES@0.960, favorite:KXHIGHNY-26DEC27-B48.5:NO@0.970, random_control:KXHIGHNY-26DEC27-B48.5:YES@0.040)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (40); Mindestgröße über Obergrenze pro Markt (1)
+- häufigste Ablehnungsgründe: zu wenig Volumen (62); Mindestgröße über Obergrenze pro Markt (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
