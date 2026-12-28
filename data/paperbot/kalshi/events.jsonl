@@ -143,3 +143,9 @@
 {"ts": 1798410634, "strategy": "favorite", "event": "open", "market_id": "KXHIGHNY-26DEC27-B48.5", "side": "NO", "shares": 5.0, "avg_price": 0.97, "fee": 0.02, "signal_price": 0.965, "signal_prob": null, "reason": "Favorit NO zu 0.965"}
 {"ts": 1798410634, "strategy": "random_control", "event": "open", "market_id": "KXHIGHNY-26DEC27-B48.5", "side": "YES", "shares": 7.98, "avg_price": 0.04, "fee": 0.03, "signal_price": 0.035, "signal_prob": null, "reason": "Zufallsseite (Zeitpunkt von favorite)"}
 {"ts": 1798411393, "strategy": "favorite", "event": "open", "market_id": "KXHIGHLAX-26DEC27-B71.5", "side": "YES", "shares": 5.0, "avg_price": 0.97, "fee": 0.02, "signal_price": 0.965, "signal_prob": null, "reason": "Favorit YES zu 0.965"}
+{"ts": 1798497962, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHLAX-26DEC27-B71.5", "outcome": 1, "payout": 5.0, "pnl": 0.13000000000000078}
+{"ts": 1798497962, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHLAX-26DEC27-B75.5", "outcome": 0, "payout": 5.0, "pnl": 0.28000000000000114}
+{"ts": 1798497962, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHNY-26DEC27-B46.5", "outcome": 1, "payout": 5.0, "pnl": 0.1800000000000006}
+{"ts": 1798497962, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHNY-26DEC27-B48.5", "outcome": 0, "payout": 5.0, "pnl": 0.13000000000000078}
+{"ts": 1798497962, "strategy": "favorite", "event": "open", "market_id": "KXHIGHNY-26DEC28-T48", "side": "YES", "shares": 5.0, "avg_price": 0.9800000000000001, "fee": 0.01, "signal_price": 0.97, "signal_prob": null, "reason": "Favorit YES zu 0.970"}
+{"ts": 1798497962, "strategy": "random_control", "event": "settle", "market_id": "KXHIGHNY-26DEC27-B48.5", "outcome": 0, "payout": 0.0, "pnl": -0.34920000000000007}
