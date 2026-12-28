@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-27 22:43 UTC
+Stand: 2026-12-28 06:59 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-27 22:43 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 55.13 | +10.3 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 23.1 % | – |
+| momentum | 55.33 | +10.7 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 23.1 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | favorite | 47.50 | -5.0 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
-| random_control | 13.85 | -72.3 % | 13.10 | 10.67 | 4 | 12 | 33.3 % | 76.0 % | bis 2026-12-29 |
-| reversion | 10.07 | -79.9 % | 9.80 | 4.41 | 3 | 19 | 15.8 % | 80.0 % | – |
+| random_control | 13.98 | -72.0 % | 13.10 | 10.67 | 4 | 12 | 33.3 % | 76.0 % | bis 2026-12-29 |
+| reversion | 10.26 | -79.5 % | 9.80 | 3.44 | 2 | 20 | 15.0 % | 80.0 % | – |
 
 ## Offene Positionen
 
@@ -29,7 +29,6 @@ Stand: 2026-12-27 22:43 UTC
 | momentum | Will Bitcoin dip to $40,000 by December 31, 2026? | YES | 9.15 | 0.580 | 5.37 | 2026-12-05 |
 | momentum | Will Satoshi move any Bitcoin in 2026? | YES | 12.52 | 0.450 | 5.70 | 2026-12-05 |
 | reversion | Will the average Ornn H100 rental price in December 2026 be above $3.… | YES | 5.39 | 0.380 | 2.07 | 2026-12-02 |
-| reversion | Will Bitcoin dip to $42,000 December 21-27? | YES | 6.45 | 0.150 | 0.97 | 2026-12-23 |
 | reversion | Will the average Ornn H100 rental price in December 2026 be above $2.… | YES | 5.00 | 0.270 | 1.36 | 2026-12-23 |
 | random_control | Will Bitcoin dip to $35,000 by December 31, 2026? | YES | 25.49 | 0.098 | 2.51 | 2026-12-12 |
 | random_control | Will Nicolás Maduro be the leader of Venezuela end of 2026? | NO | 55.44 | 0.045 | 2.51 | 2026-12-12 |
@@ -40,6 +39,7 @@ Stand: 2026-12-27 22:43 UTC
 
 | Strategie | Markt | Seite | Ergebnis | Gewinn (€) |
 |---|---|---|---|---|
+| reversion | Will Bitcoin dip to $42,000 December 21-27? | YES | NO | -0.97 |
 | random_control | Will Santa deliver between 8,200,000,000 and 8,300,000,000 gifts for … | NO | YES | -2.39 |
 | random_control | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 505m? | YES | NO | -2.69 |
 | reversion | Iran full airspace closure by December 15, 2026? | YES | NO | -2.02 |
@@ -54,17 +54,16 @@ Stand: 2026-12-27 22:43 UTC
 | random_control | Will the Fed increase interest rates by 50+ bps after the December 20… | YES | NO | -3.59 |
 | random_control | Will the Fed increase interest rates by 25 bps after the December 202… | NO | YES | -3.66 |
 | favorite | Strait of Hormuz traffic returns to normal by November 30? | NO | NO | +0.20 |
-| random_control | Strait of Hormuz traffic returns to normal by November 30? | NO | NO | +0.20 |
 
 ## Letzter Zyklus
 
 - gescannt: 200
 - handelbar: 104
-- Signale: 45
+- Signale: 48
 - gekauft: 0 (–)
-- abgerechnet: 0
+- abgerechnet: 1
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (63); Kategorie-Grenze erreicht (unbekannt) (33); unklare Auflösung (Stichwort) (18); zu kurz vor Ende (10); zu wenig Liquidität (5); kein Orderbuch (5); Mindestgröße über Obergrenze pro Markt (3); Preis über Höchstpreis (2)
+- häufigste Ablehnungsgründe: Ende zu weit weg (61); Kategorie-Grenze erreicht (unbekannt) (36); unklare Auflösung (Stichwort) (21); zu kurz vor Ende (11); Mindestgröße über Obergrenze pro Markt (5); kein Orderbuch (4); zu wenig Liquidität (3); Spread zu groß (2)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
