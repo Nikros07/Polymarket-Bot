@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-28 22:46 UTC
+Stand: 2026-12-28 23:05 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,7 +8,7 @@ Stand: 2026-12-28 22:46 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 55.13 | +10.3 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 23.1 % | – |
+| momentum | 55.10 | +10.2 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 23.1 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
@@ -58,12 +58,12 @@ Stand: 2026-12-28 22:46 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 117
+- handelbar: 109
 - Signale: 50
 - gekauft: 0 (–)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (63); Kategorie-Grenze erreicht (unbekannt) (42); unklare Auflösung (Stichwort) (12); zu kurz vor Ende (5); Mindestgröße über Obergrenze pro Markt (3); zu wenig Liquidität (3); kein Orderbuch (3); Preis über Höchstpreis (2)
+- häufigste Ablehnungsgründe: Ende zu weit weg (63); Kategorie-Grenze erreicht (unbekannt) (41); zu kurz vor Ende (13); unklare Auflösung (Stichwort) (12); zu wenig Liquidität (3); kein Orderbuch (3); Spread zu groß (2); Mindestgröße über Obergrenze pro Markt (2)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
