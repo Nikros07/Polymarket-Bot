@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-29 20:12 UTC
+Stand: 2026-12-29 20:33 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-29 20:12 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| favorite | 58.22 | +16.4 % | 48.97 | 9.45 | 2 | 43 | 100.0 % | 0.7 % | – |
+| favorite | 58.31 | +16.6 % | 44.06 | 14.36 | 3 | 43 | 100.0 % | 0.7 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | reversion | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| random_control | 3.88 | -92.2 % | 3.53 | 0.38 | 1 | 28 | 0.0 % | 92.0 % | – |
+| random_control | 3.83 | -92.3 % | 3.53 | 0.38 | 1 | 28 | 0.0 % | 92.1 % | – |
 
 ## Offene Positionen
 
@@ -22,6 +22,7 @@ Stand: 2026-12-29 20:12 UTC
 |---|---|---|---|---|---|---|
 | favorite | Will the maximum temperature be 42-43° on Dec 29, 2026? — 42° to 43° | YES | 5.05 | 0.920 | 4.68 | 2026-12-29 |
 | favorite | Will the maximum temperature be 44-45° on Dec 29, 2026? — 44° to 45° | NO | 5.00 | 0.950 | 4.77 | 2026-12-29 |
+| favorite | Will the maximum temperature be <46° on Dec 29, 2026? — 45° or below | YES | 5.00 | 0.980 | 4.91 | 2026-12-29 |
 | random_control | Will the maximum temperature be 44-45° on Dec 29, 2026? — 44° to 45° | YES | 5.00 | 0.070 | 0.38 | 2026-12-29 |
 
 ## Zuletzt aufgelöst
@@ -47,12 +48,12 @@ Stand: 2026-12-29 20:12 UTC
 ## Letzter Zyklus
 
 - gescannt: 84
-- handelbar: 12
-- Signale: 6
-- gekauft: 3 (favorite:KXHIGHCHI-26DEC29-B42.5:YES@0.920, favorite:KXHIGHCHI-26DEC29-B44.5:NO@0.950, random_control:KXHIGHCHI-26DEC29-B44.5:YES@0.070)
-- abgerechnet: 1
+- handelbar: 15
+- Signale: 3
+- gekauft: 1 (favorite:KXHIGHNY-26DEC29-T46:YES@0.980)
+- abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (72); Preis über Höchstpreis (2); Mindestgröße über Obergrenze pro Markt (1)
+- häufigste Ablehnungsgründe: zu wenig Volumen (69); Mindestgröße über Obergrenze pro Markt (2)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
