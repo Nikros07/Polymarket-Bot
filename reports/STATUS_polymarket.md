@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-29 07:27 UTC
+Stand: 2026-12-29 07:47 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -14,7 +14,7 @@ Stand: 2026-12-29 07:27 UTC
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | favorite | 47.52 | -5.0 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
 | random_control | 13.88 | -72.2 % | 13.10 | 10.67 | 4 | 12 | 33.3 % | 76.0 % | – |
-| reversion | 9.90 | -80.2 % | 9.80 | 3.44 | 2 | 20 | 15.0 % | 80.3 % | – |
+| reversion | 9.89 | -80.2 % | 9.80 | 3.44 | 2 | 20 | 15.0 % | 80.3 % | – |
 
 ## Offene Positionen
 
@@ -59,11 +59,11 @@ Stand: 2026-12-29 07:27 UTC
 
 - gescannt: 200
 - handelbar: 118
-- Signale: 70
+- Signale: 73
 - gekauft: 0 (–)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (64); Kategorie-Grenze erreicht (unbekannt) (42); Mindestgröße über Obergrenze pro Markt (19); unklare Auflösung (Stichwort) (12); kein Orderbuch (6); zu wenig Liquidität (3); zu kurz vor Ende (3); Spread zu groß (2)
+- häufigste Ablehnungsgründe: Ende zu weit weg (62); Kategorie-Grenze erreicht (unbekannt) (45); Mindestgröße über Obergrenze pro Markt (20); unklare Auflösung (Stichwort) (13); zu kurz vor Ende (4); kein Orderbuch (4); zu wenig Liquidität (3); Spread zu groß (3)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
