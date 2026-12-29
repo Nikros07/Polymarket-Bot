@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-29 07:47 UTC
+Stand: 2026-12-29 20:12 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,24 +8,27 @@ Stand: 2026-12-29 07:47 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| favorite | 58.37 | +16.7 % | 53.42 | 4.91 | 1 | 42 | 100.0 % | 0.7 % | – |
+| favorite | 58.22 | +16.4 % | 48.97 | 9.45 | 2 | 43 | 100.0 % | 0.7 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | reversion | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| random_control | 3.91 | -92.2 % | 3.91 | 0.00 | 0 | 28 | 0.0 % | 91.9 % | – |
+| random_control | 3.88 | -92.2 % | 3.53 | 0.38 | 1 | 28 | 0.0 % | 92.0 % | – |
 
 ## Offene Positionen
 
 | Strategie | Markt | Seite | Anteile | Preis | Einsatz (€) | seit |
 |---|---|---|---|---|---|---|
-| favorite | Will the maximum temperature be <48° on Dec 28, 2026? — 47° or below | YES | 5.00 | 0.980 | 4.91 | 2026-12-28 |
+| favorite | Will the maximum temperature be 42-43° on Dec 29, 2026? — 42° to 43° | YES | 5.05 | 0.920 | 4.68 | 2026-12-29 |
+| favorite | Will the maximum temperature be 44-45° on Dec 29, 2026? — 44° to 45° | NO | 5.00 | 0.950 | 4.77 | 2026-12-29 |
+| random_control | Will the maximum temperature be 44-45° on Dec 29, 2026? — 44° to 45° | YES | 5.00 | 0.070 | 0.38 | 2026-12-29 |
 
 ## Zuletzt aufgelöst
 
 | Strategie | Markt | Seite | Ergebnis | Gewinn (€) |
 |---|---|---|---|---|
+| favorite | Will the maximum temperature be <48° on Dec 28, 2026? — 47° or below | YES | YES | +0.09 |
 | favorite | Will the maximum temperature be 75-76° on Dec 27, 2026? — 75° to 76° | NO | NO | +0.28 |
 | favorite | Will the maximum temperature be 46-47° on Dec 27, 2026? — 46° to 47° | YES | YES | +0.18 |
 | favorite | Will the maximum temperature be 48-49° on Dec 27, 2026? — 48° to 49° | NO | NO | +0.13 |
@@ -40,17 +43,16 @@ Stand: 2026-12-29 07:47 UTC
 | random_control | Will the maximum temperature be 53-54° on Dec 25, 2026? — 53° to 54° | YES | NO | -0.43 |
 | favorite | Will the maximum temperature be 83-84° on Dec 24, 2026? — 83° to 84° | NO | NO | +0.13 |
 | favorite | Will the maximum temperature be 66-67° on Dec 24, 2026? — 66° to 67° | NO | NO | +0.13 |
-| favorite | Will the maximum temperature be 46-47° on Dec 24, 2026? — 46° to 47° | NO | NO | +0.23 |
 
 ## Letzter Zyklus
 
-- gescannt: 48
-- handelbar: 1
-- Signale: 0
-- gekauft: 0 (–)
-- abgerechnet: 0
+- gescannt: 84
+- handelbar: 12
+- Signale: 6
+- gekauft: 3 (favorite:KXHIGHCHI-26DEC29-B42.5:YES@0.920, favorite:KXHIGHCHI-26DEC29-B44.5:NO@0.950, random_control:KXHIGHCHI-26DEC29-B44.5:YES@0.070)
+- abgerechnet: 1
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (42); zu kurz vor Ende (5)
+- häufigste Ablehnungsgründe: zu wenig Volumen (72); Preis über Höchstpreis (2); Mindestgröße über Obergrenze pro Markt (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
