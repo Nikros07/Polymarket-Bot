@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-30 07:27 UTC
+Stand: 2026-12-30 19:47 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,27 +8,30 @@ Stand: 2026-12-30 07:27 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| favorite | 58.96 | +17.9 % | 44.06 | 14.36 | 3 | 43 | 100.0 % | 0.7 % | – |
+| favorite | 58.92 | +17.8 % | 44.42 | 14.69 | 3 | 46 | 100.0 % | 0.7 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | reversion | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| random_control | 3.58 | -92.8 % | 3.53 | 0.38 | 1 | 28 | 0.0 % | 92.6 % | – |
+| random_control | 3.53 | -92.9 % | 3.53 | 0.00 | 0 | 29 | 0.0 % | 92.7 % | bis 2027-01-06 |
 
 ## Offene Positionen
 
 | Strategie | Markt | Seite | Anteile | Preis | Einsatz (€) | seit |
 |---|---|---|---|---|---|---|
-| favorite | Will the maximum temperature be 42-43° on Dec 29, 2026? — 42° to 43° | YES | 5.05 | 0.920 | 4.68 | 2026-12-29 |
-| favorite | Will the maximum temperature be 44-45° on Dec 29, 2026? — 44° to 45° | NO | 5.00 | 0.950 | 4.77 | 2026-12-29 |
-| favorite | Will the maximum temperature be <46° on Dec 29, 2026? — 45° or below | YES | 5.00 | 0.980 | 4.91 | 2026-12-29 |
-| random_control | Will the maximum temperature be 44-45° on Dec 29, 2026? — 44° to 45° | YES | 5.00 | 0.070 | 0.38 | 2026-12-29 |
+| favorite | Will the maximum temperature be 44-45° on Dec 30, 2026? — 44° to 45° | YES | 5.00 | 0.980 | 4.91 | 2026-12-30 |
+| favorite | Will the maximum temperature be 46-47° on Dec 30, 2026? — 46° to 47° | NO | 5.00 | 0.980 | 4.91 | 2026-12-30 |
+| favorite | Will the maximum temperature be 65-66° on Dec 30, 2026? — 65° to 66° | NO | 5.00 | 0.970 | 4.87 | 2026-12-30 |
 
 ## Zuletzt aufgelöst
 
 | Strategie | Markt | Seite | Ergebnis | Gewinn (€) |
 |---|---|---|---|---|
+| favorite | Will the maximum temperature be 42-43° on Dec 29, 2026? — 42° to 43° | YES | YES | +0.37 |
+| favorite | Will the maximum temperature be 44-45° on Dec 29, 2026? — 44° to 45° | NO | NO | +0.23 |
+| favorite | Will the maximum temperature be <46° on Dec 29, 2026? — 45° or below | YES | YES | +0.09 |
+| random_control | Will the maximum temperature be 44-45° on Dec 29, 2026? — 44° to 45° | YES | NO | -0.38 |
 | favorite | Will the maximum temperature be <48° on Dec 28, 2026? — 47° or below | YES | YES | +0.09 |
 | favorite | Will the maximum temperature be 75-76° on Dec 27, 2026? — 75° to 76° | NO | NO | +0.28 |
 | favorite | Will the maximum temperature be 46-47° on Dec 27, 2026? — 46° to 47° | YES | YES | +0.18 |
@@ -40,20 +43,16 @@ Stand: 2026-12-30 07:27 UTC
 | random_control | Will the maximum temperature be 67-68° on Dec 25, 2026? — 67° to 68° | YES | NO | -0.41 |
 | favorite | Will the maximum temperature be <67° on Dec 25, 2026? — 66° or below | YES | YES | +0.09 |
 | favorite | Will the maximum temperature be 53-54° on Dec 25, 2026? — 53° to 54° | NO | NO | +0.32 |
-| favorite | Will the maximum temperature be 55-56° on Dec 25, 2026? — 55° to 56° | YES | YES | +0.37 |
-| random_control | Will the maximum temperature be 53-54° on Dec 25, 2026? — 53° to 54° | YES | NO | -0.43 |
-| favorite | Will the maximum temperature be 83-84° on Dec 24, 2026? — 83° to 84° | NO | NO | +0.13 |
-| favorite | Will the maximum temperature be 66-67° on Dec 24, 2026? — 66° to 67° | NO | NO | +0.13 |
 
 ## Letzter Zyklus
 
-- gescannt: 48
-- handelbar: 2
-- Signale: 0
-- gekauft: 0 (–)
-- abgerechnet: 0
+- gescannt: 84
+- handelbar: 13
+- Signale: 3
+- gekauft: 3 (favorite:KXHIGHNY-26DEC30-B44.5:YES@0.980, favorite:KXHIGHNY-26DEC30-B46.5:NO@0.980, favorite:KXHIGHAUS-26DEC30-B65.5:NO@0.970)
+- abgerechnet: 4
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (42); zu kurz vor Ende (4)
+- häufigste Ablehnungsgründe: zu wenig Volumen (71)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
