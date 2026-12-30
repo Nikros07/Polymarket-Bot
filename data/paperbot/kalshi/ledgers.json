@@ -1,25 +1,25 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1798613597,
+   "ts": 1798615601,
    "source": "kalshi",
    "enabled": true,
-   "scanned": 54,
-   "eligible": 1,
+   "scanned": 48,
+   "eligible": 2,
    "signals": 0,
    "opened": [],
    "settled": [],
    "waiting": [],
    "skipped": {
-    "zu kurz vor Ende": 5,
-    "zu wenig Volumen": 48
+    "zu kurz vor Ende": 4,
+    "zu wenig Volumen": 42
    },
    "errors": [],
    "warnings": [
     "weather: kein Wettermodell – erst `backtest --source kalshi` (kauft nichts)"
    ],
    "paused": [],
-   "arb_checked": 1,
+   "arb_checked": 2,
    "arb_found": []
   }
  },
@@ -840,6 +840,10 @@
     ],
     [
      1798613597,
+     50.0
+    ],
+    [
+     1798615601,
      50.0
     ]
    ],
@@ -1729,7 +1733,8 @@
     "KXHIGHPHIL-26DEC29-B46.5": 0.005,
     "KXHIGHMIA-26DEC29-B66.5": 0.005,
     "KXHIGHAUS-26DEC29-T58": 0.74,
-    "KXHIGHNY-26DEC30-B44.5": 0.365
+    "KXHIGHNY-26DEC30-B44.5": 0.33999999999999997,
+    "KXHIGHNY-26DEC30-B42.5": 0.595
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -3472,6 +3477,10 @@
     [
      1798613597,
      58.96350000000005
+    ],
+    [
+     1798615601,
+     58.96350000000005
     ]
    ],
    "marks": {
@@ -4317,7 +4326,8 @@
     "KXHIGHPHIL-26DEC29-B46.5": 0.005,
     "KXHIGHMIA-26DEC29-B66.5": 0.005,
     "KXHIGHAUS-26DEC29-T58": 0.74,
-    "KXHIGHNY-26DEC30-B44.5": 0.365
+    "KXHIGHNY-26DEC30-B44.5": 0.33999999999999997,
+    "KXHIGHNY-26DEC30-B42.5": 0.595
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -5720,6 +5730,10 @@
     [
      1798613597,
      3.5820385964836547
+    ],
+    [
+     1798615601,
+     3.5820385964836547
     ]
    ],
    "marks": {
@@ -6580,7 +6594,8 @@
     "KXHIGHPHIL-26DEC29-B46.5": 0.005,
     "KXHIGHMIA-26DEC29-B66.5": 0.005,
     "KXHIGHAUS-26DEC29-T58": 0.74,
-    "KXHIGHNY-26DEC30-B44.5": 0.365
+    "KXHIGHNY-26DEC30-B44.5": 0.33999999999999997,
+    "KXHIGHNY-26DEC30-B42.5": 0.595
    },
    "paused_until": null,
    "kill_reset_ts": 1798154375
