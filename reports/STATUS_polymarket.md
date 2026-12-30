@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-30 06:53 UTC
+Stand: 2026-12-30 07:26 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,12 +8,12 @@ Stand: 2026-12-30 06:53 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 54.89 | +9.8 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 23.4 % | – |
+| momentum | 54.88 | +9.8 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 23.4 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 47.51 | -5.0 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
-| random_control | 13.58 | -72.8 % | 13.10 | 10.67 | 4 | 12 | 33.3 % | 76.4 % | – |
+| favorite | 47.52 | -5.0 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
+| random_control | 13.52 | -73.0 % | 13.10 | 10.67 | 4 | 12 | 33.3 % | 76.5 % | – |
 | reversion | 9.91 | -80.2 % | 9.80 | 3.44 | 2 | 20 | 15.0 % | 80.3 % | – |
 
 ## Offene Positionen
@@ -59,11 +59,11 @@ Stand: 2026-12-30 06:53 UTC
 
 - gescannt: 200
 - handelbar: 113
-- Signale: 45
+- Signale: 42
 - gekauft: 0 (–)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (66); Kategorie-Grenze erreicht (unbekannt) (24); unklare Auflösung (Stichwort) (18); Mindestgröße über Obergrenze pro Markt (9); Gesamt-Einsatz-Grenze erreicht (6); Preis über Höchstpreis (4); zu kurz vor Ende (3); Spread zu groß (2)
+- häufigste Ablehnungsgründe: Ende zu weit weg (64); Kategorie-Grenze erreicht (unbekannt) (22); unklare Auflösung (Stichwort) (18); Mindestgröße über Obergrenze pro Markt (8); Gesamt-Einsatz-Grenze erreicht (6); Preis über Höchstpreis (4); zu kurz vor Ende (3); zu wenig Liquidität (2)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
