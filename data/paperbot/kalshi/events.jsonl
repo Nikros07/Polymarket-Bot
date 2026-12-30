@@ -154,3 +154,11 @@
 {"ts": 1798575163, "strategy": "favorite", "event": "open", "market_id": "KXHIGHCHI-26DEC29-B44.5", "side": "NO", "shares": 5.0, "avg_price": 0.95, "fee": 0.02, "signal_price": 0.9299999999999999, "signal_prob": null, "reason": "Favorit NO zu 0.930"}
 {"ts": 1798575163, "strategy": "random_control", "event": "open", "market_id": "KXHIGHCHI-26DEC29-B44.5", "side": "YES", "shares": 5.0, "avg_price": 0.07, "fee": 0.03, "signal_price": 0.07, "signal_prob": null, "reason": "Zufallsseite (Zeitpunkt von favorite)"}
 {"ts": 1798576381, "strategy": "favorite", "event": "open", "market_id": "KXHIGHNY-26DEC29-T46", "side": "YES", "shares": 5.0, "avg_price": 0.9800000000000001, "fee": 0.01, "signal_price": 0.975, "signal_prob": null, "reason": "Favorit YES zu 0.975"}
+{"ts": 1798659976, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHCHI-26DEC29-B42.5", "outcome": 1, "payout": 5.05, "pnl": 0.37399999999999967}
+{"ts": 1798659976, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHCHI-26DEC29-B44.5", "outcome": 0, "payout": 5.0, "pnl": 0.23000000000000043}
+{"ts": 1798659976, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHNY-26DEC29-T46", "outcome": 1, "payout": 5.0, "pnl": 0.08999999999999986}
+{"ts": 1798659976, "strategy": "favorite", "event": "open", "market_id": "KXHIGHNY-26DEC30-B44.5", "side": "YES", "shares": 5.0, "avg_price": 0.9800000000000001, "fee": 0.01, "signal_price": 0.97, "signal_prob": null, "reason": "Favorit YES zu 0.970"}
+{"ts": 1798659976, "strategy": "favorite", "event": "open", "market_id": "KXHIGHNY-26DEC30-B46.5", "side": "NO", "shares": 5.0, "avg_price": 0.9800000000000001, "fee": 0.01, "signal_price": 0.975, "signal_prob": null, "reason": "Favorit NO zu 0.975"}
+{"ts": 1798659976, "strategy": "favorite", "event": "open", "market_id": "KXHIGHAUS-26DEC30-B65.5", "side": "NO", "shares": 5.0, "avg_price": 0.97, "fee": 0.02, "signal_price": 0.955, "signal_prob": null, "reason": "Favorit NO zu 0.955"}
+{"ts": 1798659976, "strategy": "random_control", "event": "settle", "market_id": "KXHIGHCHI-26DEC29-B44.5", "outcome": 0, "payout": 0.0, "pnl": -0.38}
+{"ts": 1798659976, "strategy": "random_control", "event": "pause", "until": 1799264776}
