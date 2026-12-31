@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-31 07:31 UTC
+Stand: 2026-12-31 20:01 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-31 07:31 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 54.83 | +9.7 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 23.4 % | – |
+| momentum | 54.79 | +9.6 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 23.5 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 47.53 | -4.9 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
-| random_control | 13.34 | -73.3 % | 13.10 | 10.67 | 4 | 12 | 33.3 % | 76.8 % | – |
-| reversion | 9.83 | -80.3 % | 9.80 | 3.44 | 2 | 20 | 15.0 % | 80.4 % | – |
+| favorite | 47.54 | -4.9 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
+| random_control | 13.19 | -73.6 % | 13.10 | 10.67 | 4 | 12 | 33.3 % | 77.0 % | – |
+| reversion | 9.82 | -80.4 % | 9.80 | 3.44 | 2 | 20 | 15.0 % | 80.5 % | – |
 
 ## Offene Positionen
 
@@ -58,12 +58,12 @@ Stand: 2026-12-31 07:31 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 128
-- Signale: 75
+- handelbar: 123
+- Signale: 59
 - gekauft: 0 (–)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (57); Kategorie-Grenze erreicht (unbekannt) (41); Mindestgröße über Obergrenze pro Markt (21); unklare Auflösung (Stichwort) (11); Gesamt-Einsatz-Grenze erreicht (9); zu kurz vor Ende (4); Preis über Höchstpreis (2); kein Orderbuch (2)
+- häufigste Ablehnungsgründe: Ende zu weit weg (58); Kategorie-Grenze erreicht (unbekannt) (27); Mindestgröße über Obergrenze pro Markt (18); unklare Auflösung (Stichwort) (13); Gesamt-Einsatz-Grenze erreicht (7); zu kurz vor Ende (5); Preis über Höchstpreis (4); Spread zu groß (3)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
