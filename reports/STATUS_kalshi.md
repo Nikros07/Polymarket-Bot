@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-31 20:02 UTC
+Stand: 2026-12-31 20:19 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,7 +8,7 @@ Stand: 2026-12-31 20:02 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| favorite | 59.44 | +18.9 % | 40.45 | 19.20 | 4 | 50 | 100.0 % | 0.7 % | – |
+| favorite | 59.97 | +19.9 % | 40.45 | 19.20 | 4 | 50 | 100.0 % | 0.7 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
@@ -49,11 +49,11 @@ Stand: 2026-12-31 20:02 UTC
 
 - gescannt: 84
 - handelbar: 19
-- Signale: 5
-- gekauft: 4 (favorite:KXHIGHNY-26DEC31-B48.5:NO@0.980, favorite:KXHIGHPHIL-26DEC31-B48.5:NO@0.920, favorite:KXHIGHLAX-26DEC31-B66.5:NO@0.940, favorite:KXHIGHLAX-26DEC31-B64.5:YES@0.930)
-- abgerechnet: 4
+- Signale: 2
+- gekauft: 0 (–)
+- abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (65); Spread zu groß (1)
+- häufigste Ablehnungsgründe: zu wenig Volumen (65); Preis über Höchstpreis (1); Kategorie-Grenze erreicht (climate and weather) (1)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
