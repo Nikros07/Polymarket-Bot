@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2026-12-30 19:58 UTC
+Stand: 2026-12-31 06:54 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,13 +8,13 @@ Stand: 2026-12-30 19:58 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 54.84 | +9.7 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 23.4 % | – |
+| momentum | 54.83 | +9.7 % | 40.88 | 24.48 | 5 | 15 | 80.0 % | 23.4 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | favorite | 47.53 | -4.9 % | 32.56 | 14.54 | 3 | 9 | 88.9 % | 9.5 % | – |
-| random_control | 13.44 | -73.1 % | 13.10 | 10.67 | 4 | 12 | 33.3 % | 76.6 % | – |
-| reversion | 9.84 | -80.3 % | 9.80 | 3.44 | 2 | 20 | 15.0 % | 80.4 % | – |
+| random_control | 13.34 | -73.3 % | 13.10 | 10.67 | 4 | 12 | 33.3 % | 76.8 % | – |
+| reversion | 9.83 | -80.3 % | 9.80 | 3.44 | 2 | 20 | 15.0 % | 80.4 % | – |
 
 ## Offene Positionen
 
@@ -58,12 +58,12 @@ Stand: 2026-12-30 19:58 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 102
-- Signale: 43
+- handelbar: 126
+- Signale: 80
 - gekauft: 0 (–)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (53); zu kurz vor Ende (27); Kategorie-Grenze erreicht (unbekannt) (23); unklare Auflösung (Stichwort) (14); Mindestgröße über Obergrenze pro Markt (9); Gesamt-Einsatz-Grenze erreicht (7); zu wenig Liquidität (4); kein Orderbuch (3)
+- häufigste Ablehnungsgründe: Ende zu weit weg (59); Kategorie-Grenze erreicht (unbekannt) (37); Mindestgröße über Obergrenze pro Markt (20); Gesamt-Einsatz-Grenze erreicht (12); unklare Auflösung (Stichwort) (11); kein Orderbuch (5); zu kurz vor Ende (4); Preis über Höchstpreis (3)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
