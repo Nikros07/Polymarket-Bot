@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2026-12-31 20:19 UTC
+Stand: 2027-01-01 07:18 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,7 +8,7 @@ Stand: 2026-12-31 20:19 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| favorite | 59.97 | +19.9 % | 40.45 | 19.20 | 4 | 50 | 100.0 % | 0.7 % | – |
+| favorite | 60.54 | +21.1 % | 35.61 | 24.05 | 5 | 50 | 100.0 % | 0.7 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
@@ -24,6 +24,7 @@ Stand: 2026-12-31 20:19 UTC
 | favorite | Will the maximum temperature be 48-49° on Dec 31, 2026? — 48° to 49° | NO | 5.15 | 0.920 | 4.77 | 2026-12-31 |
 | favorite | Will the maximum temperature be 66-67° on Dec 31, 2026? — 66° to 67° | NO | 5.04 | 0.940 | 4.76 | 2026-12-31 |
 | favorite | Will the maximum temperature be 64-65° on Dec 31, 2026? — 64° to 65° | YES | 5.09 | 0.930 | 4.76 | 2026-12-31 |
+| favorite | Will the maximum temperature be 46-47° on Jan 1, 2027? — 46° to 47° | NO | 5.08 | 0.950 | 4.85 | 2027-01-01 |
 
 ## Zuletzt aufgelöst
 
@@ -47,13 +48,13 @@ Stand: 2026-12-31 20:19 UTC
 
 ## Letzter Zyklus
 
-- gescannt: 84
-- handelbar: 19
-- Signale: 2
-- gekauft: 0 (–)
+- gescannt: 48
+- handelbar: 2
+- Signale: 1
+- gekauft: 1 (favorite:KXHIGHNY-27JAN01-B46.5:NO@0.950)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: zu wenig Volumen (65); Preis über Höchstpreis (1); Kategorie-Grenze erreicht (climate and weather) (1)
+- häufigste Ablehnungsgründe: zu wenig Volumen (43); zu kurz vor Ende (3)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
