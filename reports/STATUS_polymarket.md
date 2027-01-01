@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2027-01-01 20:06 UTC
+Stand: 2027-01-01 20:36 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,12 +8,12 @@ Stand: 2027-01-01 20:06 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 56.23 | +12.5 % | 27.48 | 21.86 | 5 | 18 | 66.7 % | 23.8 % | – |
+| momentum | 57.75 | +15.5 % | 27.48 | 21.86 | 5 | 18 | 66.7 % | 23.8 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 45.87 | -8.3 % | 33.37 | 13.99 | 3 | 11 | 90.9 % | 9.7 % | – |
-| random_control | 15.58 | -68.8 % | 7.69 | 5.41 | 5 | 16 | 25.0 % | 77.7 % | – |
+| favorite | 45.27 | -9.5 % | 33.37 | 13.99 | 3 | 11 | 90.9 % | 10.9 % | – |
+| random_control | 16.67 | -66.7 % | 6.34 | 6.76 | 6 | 16 | 25.0 % | 77.7 % | – |
 | reversion | 9.81 | -80.4 % | 9.80 | 3.44 | 2 | 20 | 15.0 % | 80.5 % | – |
 
 ## Offene Positionen
@@ -35,6 +35,7 @@ Stand: 2027-01-01 20:06 UTC
 | random_control | Will the price of Bitcoin be above $52,000 on January 2? | YES | 32.30 | 0.032 | 1.04 | 2027-01-01 |
 | random_control | Will Bitcoin reach $54,000 December 28-January 3? | YES | 20.60 | 0.050 | 1.03 | 2027-01-01 |
 | random_control | Will Bitcoin dip to $30,000 in January? | YES | 37.77 | 0.033 | 1.25 | 2027-01-01 |
+| random_control | Will Bitcoin reach $52,000 December 28-January 3? | YES | 16.86 | 0.080 | 1.35 | 2027-01-01 |
 
 ## Zuletzt aufgelöst
 
@@ -59,12 +60,12 @@ Stand: 2027-01-01 20:06 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 77
-- Signale: 62
-- gekauft: 3 (momentum:8113831:NO@0.520, momentum:8123291:YES@0.900, random_control:8168303:YES@0.033)
-- abgerechnet: 2
+- handelbar: 79
+- Signale: 56
+- gekauft: 1 (random_control:8085121:YES@0.080)
+- abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (83); Kategorie-Grenze erreicht (unbekannt) (34); unklare Auflösung (Stichwort) (21); zu kurz vor Ende (19); Mindestgröße über Obergrenze pro Markt (17); Spread zu groß (5); Preis über Höchstpreis (3)
+- häufigste Ablehnungsgründe: Ende zu weit weg (78); Kategorie-Grenze erreicht (unbekannt) (32); unklare Auflösung (Stichwort) (22); zu kurz vor Ende (21); Mindestgröße über Obergrenze pro Markt (15); Spread zu groß (8)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
