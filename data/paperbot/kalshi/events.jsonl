@@ -172,3 +172,10 @@
 {"ts": 1798747313, "strategy": "favorite", "event": "open", "market_id": "KXHIGHLAX-26DEC31-B66.5", "side": "NO", "shares": 5.04, "avg_price": 0.94, "fee": 0.02, "signal_price": 0.9299999999999999, "signal_prob": null, "reason": "Favorit NO zu 0.930"}
 {"ts": 1798747313, "strategy": "favorite", "event": "open", "market_id": "KXHIGHLAX-26DEC31-B64.5", "side": "YES", "shares": 5.09, "avg_price": 0.93, "fee": 0.03, "signal_price": 0.925, "signal_prob": null, "reason": "Favorit YES zu 0.925"}
 {"ts": 1798787875, "strategy": "favorite", "event": "open", "market_id": "KXHIGHNY-27JAN01-B46.5", "side": "NO", "shares": 5.08, "avg_price": 0.95, "fee": 0.02, "signal_price": 0.945, "signal_prob": null, "reason": "Favorit NO zu 0.945"}
+{"ts": 1798833998, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHLAX-26DEC31-B64.5", "outcome": 1, "payout": 5.09, "pnl": 0.3262999999999998}
+{"ts": 1798833998, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHLAX-26DEC31-B66.5", "outcome": 0, "payout": 5.04, "pnl": 0.2824000000000009}
+{"ts": 1798833998, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHNY-26DEC31-B48.5", "outcome": 0, "payout": 5.0, "pnl": 0.08999999999999986}
+{"ts": 1798833998, "strategy": "favorite", "event": "settle", "market_id": "KXHIGHPHIL-26DEC31-B48.5", "outcome": 0, "payout": 5.15, "pnl": 0.3819999999999988}
+{"ts": 1798833998, "strategy": "favorite", "event": "open", "market_id": "KXHIGHMIA-27JAN01-B76.5", "side": "NO", "shares": 5.06, "avg_price": 0.9599999999999999, "fee": 0.02, "signal_price": 0.955, "signal_prob": null, "reason": "Favorit NO zu 0.955"}
+{"ts": 1798833998, "strategy": "favorite", "event": "open", "market_id": "KXHIGHMIA-27JAN01-B74.5", "side": "YES", "shares": 5.0, "avg_price": 0.97, "fee": 0.02, "signal_price": 0.96, "signal_prob": null, "reason": "Favorit YES zu 0.960"}
+{"ts": 1798833998, "strategy": "favorite", "event": "open", "market_id": "KXHIGHCHI-27JAN01-B45.5", "side": "NO", "shares": 5.07, "avg_price": 0.9560552865023719, "fee": 0.02, "signal_price": 0.945, "signal_prob": null, "reason": "Favorit NO zu 0.945"}
