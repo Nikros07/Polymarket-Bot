@@ -1,15 +1,13 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1798787875,
+   "ts": 1798789478,
    "source": "kalshi",
    "enabled": true,
    "scanned": 48,
    "eligible": 2,
-   "signals": 1,
-   "opened": [
-    "favorite:KXHIGHNY-27JAN01-B46.5:NO@0.950"
-   ],
+   "signals": 0,
+   "opened": [],
    "settled": [],
    "waiting": [],
    "skipped": {
@@ -876,6 +874,10 @@
     ],
     [
      1798787875,
+     50.0
+    ],
+    [
+     1798789478,
      50.0
     ]
    ],
@@ -1797,8 +1799,8 @@
     "KXHIGHPHIL-26DEC31-B46.5": 0.925,
     "KXHIGHMIA-26DEC31-T70": 0.005,
     "KXHIGHMIA-26DEC31-B70.5": 0.005,
-    "KXHIGHNY-27JAN01-B46.5": 0.055,
-    "KXHIGHNY-27JAN01-B42.5": 0.255
+    "KXHIGHNY-27JAN01-B46.5": 0.07500000000000001,
+    "KXHIGHNY-27JAN01-B42.5": 0.25
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -3753,6 +3755,10 @@
     [
      1798787875,
      60.53715000000007
+    ],
+    [
+     1798789478,
+     60.43555000000006
     ]
    ],
    "marks": {
@@ -4623,8 +4629,8 @@
     "KXHIGHPHIL-26DEC31-B46.5": 0.925,
     "KXHIGHMIA-26DEC31-T70": 0.005,
     "KXHIGHMIA-26DEC31-B70.5": 0.005,
-    "KXHIGHNY-27JAN01-B46.5": 0.055,
-    "KXHIGHNY-27JAN01-B42.5": 0.255
+    "KXHIGHNY-27JAN01-B46.5": 0.07500000000000001,
+    "KXHIGHNY-27JAN01-B42.5": 0.25
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -6059,6 +6065,10 @@
     [
      1798787875,
      3.532038596483655
+    ],
+    [
+     1798789478,
+     3.532038596483655
     ]
    ],
    "marks": {
@@ -6950,8 +6960,8 @@
     "KXHIGHPHIL-26DEC31-B46.5": 0.925,
     "KXHIGHMIA-26DEC31-T70": 0.005,
     "KXHIGHMIA-26DEC31-B70.5": 0.005,
-    "KXHIGHNY-27JAN01-B46.5": 0.055,
-    "KXHIGHNY-27JAN01-B42.5": 0.255
+    "KXHIGHNY-27JAN01-B46.5": 0.07500000000000001,
+    "KXHIGHNY-27JAN01-B42.5": 0.25
    },
    "paused_until": 1799264776,
    "kill_reset_ts": 1798154375
