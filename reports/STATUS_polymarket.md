@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2027-01-01 07:44 UTC
+Stand: 2027-01-01 20:06 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,37 +8,40 @@ Stand: 2027-01-01 07:44 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 54.57 | +9.1 % | 36.50 | 18.54 | 4 | 17 | 70.6 % | 23.8 % | – |
+| momentum | 56.23 | +12.5 % | 27.48 | 21.86 | 5 | 18 | 66.7 % | 23.8 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 47.42 | -5.2 % | 28.37 | 18.86 | 4 | 10 | 90.0 % | 9.5 % | – |
-| random_control | 12.89 | -74.2 % | 8.94 | 4.16 | 4 | 16 | 25.0 % | 77.7 % | – |
-| reversion | 9.83 | -80.3 % | 9.80 | 3.44 | 2 | 20 | 15.0 % | 80.5 % | – |
+| favorite | 45.87 | -8.3 % | 33.37 | 13.99 | 3 | 11 | 90.9 % | 9.7 % | – |
+| random_control | 15.58 | -68.8 % | 7.69 | 5.41 | 5 | 16 | 25.0 % | 77.7 % | – |
+| reversion | 9.81 | -80.4 % | 9.80 | 3.44 | 2 | 20 | 15.0 % | 80.5 % | – |
 
 ## Offene Positionen
 
 | Strategie | Markt | Seite | Anteile | Preis | Einsatz (€) | seit |
 |---|---|---|---|---|---|---|
-| favorite | Will Satoshi move any Bitcoin in 2026? | NO | 5.00 | 0.974 | 4.88 | 2026-12-09 |
 | favorite | Will Avengers: Doomsday be the top grossing movie of 2026? | NO | 5.00 | 0.958 | 4.80 | 2026-12-16 |
 | favorite | Will the Fed increase interest rates by 25 bps after the January 2027… | YES | 5.00 | 0.920 | 4.62 | 2027-01-01 |
 | favorite | Israel x Iran ceasefire continues through January 2, 2027? | YES | 5.00 | 0.910 | 4.57 | 2027-01-01 |
 | momentum | Will the average Ornn H100 rental price in December 2026 be above $3.… | NO | 8.04 | 0.510 | 4.15 | 2026-12-02 |
 | momentum | Will the average Ornn H100 rental price in December 2026 be above $3.… | NO | 5.85 | 0.730 | 4.31 | 2026-12-03 |
-| momentum | Will Satoshi move any Bitcoin in 2026? | YES | 12.52 | 0.450 | 5.70 | 2026-12-05 |
 | momentum | Israel x Iran ceasefire continues through January 31, 2027? | NO | 9.01 | 0.480 | 4.38 | 2027-01-01 |
+| momentum | Israel x Iran ceasefire continues through January 5, 2027? | NO | 8.55 | 0.520 | 4.50 | 2027-01-01 |
+| momentum | US x Cuba effective ceasefire continues through January 5, 2027? | YES | 5.00 | 0.900 | 4.52 | 2027-01-01 |
 | reversion | Will the average Ornn H100 rental price in December 2026 be above $3.… | YES | 5.39 | 0.380 | 2.07 | 2026-12-02 |
 | reversion | Will the average Ornn H100 rental price in December 2026 be above $2.… | YES | 5.00 | 0.270 | 1.36 | 2026-12-23 |
 | random_control | Israel x Iran ceasefire continues through January 2, 2027? | NO | 10.43 | 0.100 | 1.05 | 2027-01-01 |
 | random_control | Iran leadership change by January 31, 2027? | YES | 13.86 | 0.075 | 1.04 | 2027-01-01 |
 | random_control | Will the price of Bitcoin be above $52,000 on January 2? | YES | 32.30 | 0.032 | 1.04 | 2027-01-01 |
 | random_control | Will Bitcoin reach $54,000 December 28-January 3? | YES | 20.60 | 0.050 | 1.03 | 2027-01-01 |
+| random_control | Will Bitcoin dip to $30,000 in January? | YES | 37.77 | 0.033 | 1.25 | 2027-01-01 |
 
 ## Zuletzt aufgelöst
 
 | Strategie | Markt | Seite | Ergebnis | Gewinn (€) |
 |---|---|---|---|---|
+| favorite | Will Satoshi move any Bitcoin in 2026? | NO | NO | +0.12 |
+| momentum | Will Satoshi move any Bitcoin in 2026? | YES | NO | -5.70 |
 | favorite | Will the U.S. invade Iran before 2027? | NO | NO | +0.13 |
 | momentum | Will Bitcoin dip to $35,000 by December 31, 2026? | YES | NO | -4.95 |
 | momentum | Will Bitcoin dip to $40,000 by December 31, 2026? | YES | NO | -5.37 |
@@ -52,18 +55,16 @@ Stand: 2027-01-01 07:44 UTC
 | reversion | Iran full airspace closure by December 15, 2026? | YES | NO | -2.02 |
 | favorite | Israel x Iran ceasefire continues through December 15? | YES | YES | +0.14 |
 | momentum | Israel x Iran ceasefire continues through December 15? | YES | YES | +1.49 |
-| reversion | AI bubble burst in 2026? | NO | YES | -2.43 |
-| random_control | Will THE ONE (1win) Win the PGL Major Singapore 2026? | YES | NO | -2.51 |
 
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 67
-- Signale: 35
-- gekauft: 0 (–)
-- abgerechnet: 0
+- handelbar: 77
+- Signale: 62
+- gekauft: 3 (momentum:8113831:NO@0.520, momentum:8123291:YES@0.900, random_control:8168303:YES@0.033)
+- abgerechnet: 2
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (75); zu kurz vor Ende (33); unklare Auflösung (Stichwort) (25); Kategorie-Grenze erreicht (unbekannt) (22); Mindestgröße über Obergrenze pro Markt (11); Spread zu groß (2)
+- häufigste Ablehnungsgründe: Ende zu weit weg (83); Kategorie-Grenze erreicht (unbekannt) (34); unklare Auflösung (Stichwort) (21); zu kurz vor Ende (19); Mindestgröße über Obergrenze pro Markt (17); Spread zu groß (5); Preis über Höchstpreis (3)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.
