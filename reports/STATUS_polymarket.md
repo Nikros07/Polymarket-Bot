@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (polymarket)
 
-Stand: 2027-01-01 07:17 UTC
+Stand: 2027-01-01 07:44 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,12 +8,12 @@ Stand: 2027-01-01 07:17 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| momentum | 54.62 | +9.2 % | 36.50 | 18.54 | 4 | 17 | 70.6 % | 23.7 % | – |
+| momentum | 54.57 | +9.1 % | 36.50 | 18.54 | 4 | 17 | 70.6 % | 23.8 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | llm_blend | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
-| favorite | 47.47 | -5.1 % | 28.37 | 18.86 | 4 | 10 | 90.0 % | 9.5 % | – |
-| random_control | 12.80 | -74.4 % | 8.94 | 4.16 | 4 | 16 | 25.0 % | 77.7 % | – |
+| favorite | 47.42 | -5.2 % | 28.37 | 18.86 | 4 | 10 | 90.0 % | 9.5 % | – |
+| random_control | 12.89 | -74.2 % | 8.94 | 4.16 | 4 | 16 | 25.0 % | 77.7 % | – |
 | reversion | 9.83 | -80.3 % | 9.80 | 3.44 | 2 | 20 | 15.0 % | 80.5 % | – |
 
 ## Offene Positionen
@@ -58,12 +58,12 @@ Stand: 2027-01-01 07:17 UTC
 ## Letzter Zyklus
 
 - gescannt: 200
-- handelbar: 64
-- Signale: 45
-- gekauft: 7 (favorite:3215013:YES@0.920, favorite:8139997:YES@0.910, random_control:8139997:NO@0.100, momentum:7669610:NO@0.480, random_control:8114514:YES@0.075, random_control:8057186:YES@0.032, random_control:8085117:YES@0.050)
-- abgerechnet: 7
+- handelbar: 67
+- Signale: 35
+- gekauft: 0 (–)
+- abgerechnet: 0
 - wartet auf Auflösung: 0
-- häufigste Ablehnungsgründe: Ende zu weit weg (73); zu kurz vor Ende (40); unklare Auflösung (Stichwort) (23); Kategorie-Grenze erreicht (unbekannt) (22); Mindestgröße über Obergrenze pro Markt (14); Spread zu groß (2)
+- häufigste Ablehnungsgründe: Ende zu weit weg (75); zu kurz vor Ende (33); unklare Auflösung (Stichwort) (25); Kategorie-Grenze erreicht (unbekannt) (22); Mindestgröße über Obergrenze pro Markt (11); Spread zu groß (2)
 - keine Fehler
 
 Diese Übersicht beweist keinen Vorteil. Aussagekräftig wird sie erst ab etwa 100 aufgelösten Märkten pro Strategie.

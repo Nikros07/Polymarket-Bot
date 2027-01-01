@@ -1,6 +1,6 @@
 # Papier-Bot: Stand (kalshi)
 
-Stand: 2027-01-01 07:18 UTC
+Stand: 2027-01-01 07:44 UTC
 
 > Nur Papiergeld. Es wird kein echtes Geld eingesetzt und keine Order gesendet.
 
@@ -8,7 +8,7 @@ Stand: 2027-01-01 07:18 UTC
 
 | Strategie | Wert (€) | Ertrag | Bargeld | investiert | offen | aufgelöst | Trefferquote | max. Rückgang | Notbremse |
 |---|---|---|---|---|---|---|---|---|---|
-| favorite | 60.54 | +21.1 % | 35.61 | 24.05 | 5 | 50 | 100.0 % | 0.7 % | – |
+| favorite | 60.44 | +20.9 % | 35.61 | 24.05 | 5 | 50 | 100.0 % | 0.7 % | – |
 | weather | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | 0.0 % | – |
 | calibration | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
 | momentum | 50.00 | +0.0 % | 50.00 | 0.00 | 0 | 0 | – | – | – |
@@ -50,8 +50,8 @@ Stand: 2027-01-01 07:18 UTC
 
 - gescannt: 48
 - handelbar: 2
-- Signale: 1
-- gekauft: 1 (favorite:KXHIGHNY-27JAN01-B46.5:NO@0.950)
+- Signale: 0
+- gekauft: 0 (–)
 - abgerechnet: 0
 - wartet auf Auflösung: 0
 - häufigste Ablehnungsgründe: zu wenig Volumen (43); zu kurz vor Ende (3)
