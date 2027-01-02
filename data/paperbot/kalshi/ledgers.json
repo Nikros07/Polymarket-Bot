@@ -1,18 +1,18 @@
 {
  "meta": {
   "last_cycle": {
-   "ts": 1798872578,
+   "ts": 1798874282,
    "source": "kalshi",
    "enabled": true,
-   "scanned": 54,
-   "eligible": 1,
+   "scanned": 48,
+   "eligible": 4,
    "signals": 0,
    "opened": [],
    "settled": [],
    "waiting": [],
    "skipped": {
-    "zu kurz vor Ende": 8,
-    "zu wenig Volumen": 45
+    "zu kurz vor Ende": 4,
+    "zu wenig Volumen": 40
    },
    "errors": [],
    "warnings": [
@@ -21,7 +21,7 @@
    "paused": [
     "random_control"
    ],
-   "arb_checked": 1,
+   "arb_checked": 4,
    "arb_found": []
   }
  },
@@ -890,6 +890,10 @@
     ],
     [
      1798872578,
+     50.0
+    ],
+    [
+     1798874282,
      50.0
     ]
    ],
@@ -1825,7 +1829,10 @@
     "KXHIGHCHI-27JAN01-T43": 0.005,
     "KXHIGHDEN-27JAN01-B63.5": 0.825,
     "KXHIGHCHI-27JAN01-B45.5": 0.01,
-    "KXHIGHAUS-27JAN02-B79.5": 0.395
+    "KXHIGHAUS-27JAN02-B79.5": 0.39,
+    "KXHIGHLAX-27JAN02-T62": 0.125,
+    "KXHIGHCHI-27JAN02-B42.5": 0.295,
+    "KXHIGHNY-27JAN02-B42.5": 0.665
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -3856,6 +3863,10 @@
     [
      1798872578,
      61.28179969743304
+    ],
+    [
+     1798874282,
+     61.28179969743304
     ]
    ],
    "marks": {
@@ -4736,7 +4747,10 @@
     "KXHIGHCHI-27JAN01-T43": 0.005,
     "KXHIGHDEN-27JAN01-B63.5": 0.825,
     "KXHIGHCHI-27JAN01-B45.5": 0.01,
-    "KXHIGHAUS-27JAN02-B79.5": 0.395
+    "KXHIGHAUS-27JAN02-B79.5": 0.39,
+    "KXHIGHLAX-27JAN02-T62": 0.125,
+    "KXHIGHCHI-27JAN02-B42.5": 0.295,
+    "KXHIGHNY-27JAN02-B42.5": 0.665
    },
    "paused_until": null,
    "kill_reset_ts": null
@@ -6187,6 +6201,10 @@
     [
      1798872578,
      3.532038596483655
+    ],
+    [
+     1798874282,
+     3.532038596483655
     ]
    ],
    "marks": {
@@ -7092,7 +7110,10 @@
     "KXHIGHCHI-27JAN01-T43": 0.005,
     "KXHIGHDEN-27JAN01-B63.5": 0.825,
     "KXHIGHCHI-27JAN01-B45.5": 0.01,
-    "KXHIGHAUS-27JAN02-B79.5": 0.395
+    "KXHIGHAUS-27JAN02-B79.5": 0.39,
+    "KXHIGHLAX-27JAN02-T62": 0.125,
+    "KXHIGHCHI-27JAN02-B42.5": 0.295,
+    "KXHIGHNY-27JAN02-B42.5": 0.665
    },
    "paused_until": 1799264776,
    "kill_reset_ts": 1798154375

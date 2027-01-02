@@ -163,3 +163,8 @@
 {"ts": 1798872470, "strategy": "random_control", "event": "settle", "market_id": "8139997", "outcome": 0, "payout": 10.43, "pnl": 9.3823065}
 {"ts": 1798872470, "strategy": "random_control", "event": "open", "market_id": "8031337", "side": "YES", "shares": 81.29, "avg_price": 0.028, "fee": 0.0030973440960000054, "signal_price": 0.023, "signal_prob": null, "reason": "Zufallsseite (Zeitpunkt von favorite)"}
 {"ts": 1798872470, "strategy": "random_control", "event": "open", "market_id": "8040897", "side": "YES", "shares": 31.98, "avg_price": 0.07, "fee": 0.0072866430000000535, "signal_price": 0.065, "signal_prob": null, "reason": "Zufallsseite (Zeitpunkt von favorite)"}
+{"ts": 1798874173, "strategy": "momentum", "event": "settle", "market_id": "7276615", "outcome": 0, "payout": 5.85, "pnl": 1.5374142225000007}
+{"ts": 1798874173, "strategy": "momentum", "event": "open", "market_id": "8085129", "side": "YES", "shares": 8.29, "avg_price": 0.6, "fee": 0.059687999999999866, "signal_price": 0.6, "signal_prob": null, "reason": "Momentum +0.26 in 3 Tagen"}
+{"ts": 1798874173, "strategy": "reversion", "event": "settle", "market_id": "7276616", "outcome": 0, "payout": 0.0, "pnl": -2.072327796}
+{"ts": 1798874173, "strategy": "reversion", "event": "open", "market_id": "8057182", "side": "YES", "shares": 6.5, "avg_price": 0.12, "fee": 0.004118399999999987, "signal_price": 0.115, "signal_prob": null, "reason": "Gegenbewegung auf -0.73 in 1 Tagen"}
+{"ts": 1798874173, "strategy": "reversion", "event": "open", "market_id": "8161768", "side": "YES", "shares": 6.47, "avg_price": 0.12, "fee": 0.004099391999999987, "signal_price": 0.125, "signal_prob": null, "reason": "Gegenbewegung auf -0.62 in 1 Tagen"}
